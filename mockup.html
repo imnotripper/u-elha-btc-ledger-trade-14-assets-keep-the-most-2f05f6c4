@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BTC Ledger — Mockup (concept frame)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #0f1115; color: #e8eaf0; margin: 0; padding: 24px; }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: #9aa3b2; font-size: 13px; margin-bottom: 20px; }
+  .badge { display: inline-block; background: #1d2735; border: 1px solid #2c3a4f; color: #8fd3ff; border-radius: 999px; padding: 2px 10px; font-size: 12px; margin-right: 6px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #171b22; border: 1px solid #262d38; border-radius: 12px; padding: 16px; }
+  .card h2 { font-size: 14px; margin: 0 0 10px; color: #ffd479; text-transform: uppercase; letter-spacing: .06em; }
+  .card p, .card li { font-size: 13.5px; line-height: 1.55; color: #c9d1de; }
+  .card ul { margin: 0; padding-left: 18px; }
+  .flow { display: flex; align-items: stretch; gap: 8px; margin: 6px 0 2px; }
+  .node { flex: 1; background: #1d2735; border: 1px solid #33445c; border-radius: 8px; padding: 10px 8px; text-align: center; font-size: 12.5px; }
+  .node b { display: block; font-size: 13px; color: #fff; margin-bottom: 2px; }
+  .arrow { align-self: center; color: #5b6b82; font-size: 18px; }
+  .metric { display: flex; justify-content: space-between; border-bottom: 1px dashed #2a3342; padding: 6px 0; font-size: 13.5px; }
+  .metric span:last-child { font-weight: 700; color: #8fd3ff; }
+  .metric .dim { color: #9aa3b2; font-weight: 400; }
+  .curve { width: 100%; height: auto; display: block; }
+  .note { font-size: 12px; color: #8a94a6; margin-top: 8px; }
+  .summary { background: #12241a; border: 1px solid #234a33; border-radius: 12px; padding: 14px 16px; margin-top: 16px; }
+  .summary h2 { font-size: 14px; margin: 0 0 6px; color: #7ee2a8; text-transform: uppercase; letter-spacing: .06em; }
+  .summary p { font-size: 14px; line-height: 1.6; margin: 0; color: #d7efe0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>BTC Ledger — Trading Bot (btc-ledger/v1)</h1>
+  <div class="sub">MOCKUP — concept frame, not a backtest result. Pot $50 · 3 paid ($30/$14/$6) · fee $0 · deadline 19:00 WIB 11 Dec 2026 · final window 11–14 Dec (recorded after close).</div>
+  <div style="margin-bottom:16px">
+    <span class="badge">metric · live leaderboard</span>
+    <span class="badge">2049 entries (practice)</span>
+    <span class="badge">score = final BTC × (1 − worst drawdown)</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Architecture</h2>
+      <div class="flow">
+        <div class="node"><b>stdin</b>15-min candles<br>ETH / SOL / RAY<br>in pBTC</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Signal engine</b>EMA fast/slow<br>+ breakout confirm<br>per asset</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Drawdown governor</b>flatten to BTC<br>if DD &gt; 0.8%</div>
+        <div class="arrow">→</div>
+        <div class="node"><b>Orders</b>buy/sell/hold<br>20–100% of E</div>
+      </div>
+      <p class="note">One file <code>main.ts</code> (Node 22, no deps), exact BigInt price math, deterministic (seeded, no randomness), answers every line, exits on EOF. STRATEGY.md at repo root.</p>
+    </div>
+
+    <div class="card">
+      <h2>Winner bar (numeric)</h2>
+      <div class="metric"><span>Practice score — target</span><span>≥ 1.33 BTC</span></div>
+      <div class="metric"><span>Practice final BTC — target</span><span>≥ 1.34 BTC</span></div>
+      <div class="metric"><span>Worst drawdown — cap</span><span>≤ 1.2%</span></div>
+      <div class="metric"><span>Split-half check (144 steps each)</span><span>score ≥ 1.10 each</span></div>
+      <div class="metric"><span class="dim">Rank 1 practice (breinzzy, DP legs)</span><span class="dim">1.386 · F 1.397 · DD 0.83%</span></div>
+      <div class="metric"><span class="dim">Rank 2 practice</span><span class="dim">1.328 · F 1.344 · DD 1.19%</span></div>
+      <div class="metric"><span class="dim">Rank 3 practice</span><span class="dim">1.277 · F 1.281 · DD 0.35%</span></div>
+      <p class="note">Practice ≠ final: the final window (11–14 Dec) is unseen data. The bar must be met on the full practice window AND on both halves — a leg-schedule fitted to one window must not pass.</p>
+    </div>
+
+    <div class="card">
+      <h2>Strategy — the angle</h2>
+      <ul>
+        <li><b>Concentrated rotation:</b> hold only the single strongest trending asset (EMA cross + breakout), not a basket — fees (0.3%/trade) punish churn.</li>
+        <li><b>Regime filter:</b> trade only when the asset trends vs BTC; flat in BTC when no asset trends (BTC is the safe leg).</li>
+        <li><b>Drawdown governor:</b> score multiplies by (1 − D), so 1% of drawdown costs as much as 1% of final BTC — flatten early, re-enter on confirmation.</li>
+        <li><b>Gap vs field:</b> top entries are "DP leg schedules" tuned on the public practice window; ours optimizes for transfer to unseen data (split-half + perturbation checks, only 2–3 tuned parameters).</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Target equity shape (concept)</h2>
+      <svg class="curve" viewBox="0 0 420 150" xmlns="http://www.w3.org/2000/svg">
+        <line x1="40" y1="10" x2="40" y2="130" stroke="#2a3342"/>
+        <line x1="40" y1="130" x2="410" y2="130" stroke="#2a3342"/>
+        <text x="8" y="34" fill="#8a94a6" font-size="10">1.40</text>
+        <text x="8" y="84" fill="#8a94a6" font-size="10">1.20</text>
+        <text x="8" y="132" fill="#8a94a6" font-size="10">1.00</text>
+        <polyline points="40,128 90,122 130,112 170,116 210,100 250,92 290,96 330,74 370,60 410,52" fill="none" stroke="#7ee2a8" stroke-width="2.5"/>
+        <polyline points="40,128 90,126 130,124 170,125 210,122 250,120 290,121 330,118 370,116 410,114" fill="none" stroke="#5b6b82" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="300" y="40" fill="#7ee2a8" font-size="11">target: F ≥ 1.34, DD ≤ 1.2%</text>
+        <text x="300" y="108" fill="#8a94a6" font-size="11">hold = 1.00 (no prize)</text>
+      </svg>
+      <p class="note">Illustrative shape only — real curve comes from grade-local on the practice window during the build. A bot with zero filled trades ranks below every trader and takes no prize.</p>
+    </div>
+  </div>
+
+  <div class="summary">
+    <h2>Design summary</h2>
+    <p>Bot trend-following terkonsentrasi pada ETH/SOL/RAY vs BTC: rotasi ke satu aset tren terkuat, filter regime, dan governor drawdown yang meratakan posisi ke BTC saat drawdown mendekati 0,8% — karena skor = BTC akhir × (1 − drawdown). Bar kemenangan: skor practice ≥ 1,33 BTC dengan drawdown ≤ 1,2% dan lolos uji split-half, agar strategi transfer ke window final 11–14 Des yang belum terlihat (bukan jadwal leg yang di-fit ke data practice seperti entri teratas saat ini).</p>
+  </div>
+</div>
+</body>
+</html>
