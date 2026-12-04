@@ -17,7 +17,18 @@ import { LedgerBot, type Candle } from "./strategy.ts";
 
 const bot = new LedgerBot();
 
+// Guard: a malformed line must never kill the process. An unanswered
+// step only loses one trade; a dead process forfeits every remaining
+// step, so any parse/BigInt failure degrades to a hold for that line.
 function answer(line: string): string {
+  try {
+    return answerValid(line);
+  } catch {
+    return '{"action":"hold"}';
+  }
+}
+
+function answerValid(line: string): string {
   const raw = JSON.parse(line) as {
     asset: string;
     t: number;
