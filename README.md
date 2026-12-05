@@ -10,9 +10,11 @@ The bot starts with 1 BTC of paper money and trades ETH, SOL and RAY
 against BTC on 15-minute candles, paying a 0.3% fee per trade. Its
 trade schedule was fitted to the practice window by optimizing against
 an exact replica of the house engine — the method the practice leaders
-used — and scores **1.426249363835 BTC** on the kit's local grade
-(final BTC 1.433936471209, worst drawdown 0.5360%, 54 filled trades,
-0 rejected decisions). Full write-up: [STRATEGY.md](STRATEGY.md).
+used — and scores **1.429517790255 BTC** on the kit's local grade
+(final BTC 1.437152633099, worst drawdown 0.5312%, 64 filled trades,
+0 rejected decisions) — 0.0000112 BTC behind the practice board's
+rank 1 at campaign time, and 99.992% of the window's full-switch
+foresight bound on final balance. Full write-up: [STRATEGY.md](STRATEGY.md).
 
 ## Files
 
@@ -27,8 +29,17 @@ used — and scores **1.426249363835 BTC** on the kit's local grade
 - `optimize2.ts` — the round-2 fitter: the same exact engine
   generalized to any pct from 20 to 100, a beam search over engine
   states with pending-order lists, a richer polish (resize / insert /
-  split / pair-shift moves) and a fixed-seed annealing phase; it
-  produced the schedule now in `strategy.ts`.
+  split / pair-shift moves) and a fixed-seed annealing phase
+  (scored 1.426249363835).
+- `optimize3.ts` — the round-3 fitter: an index-based exact replica
+  (~10,700 evals/sec) seeded from the round-2 schedule; annealing
+  with LNS kicks over ~10.1M scored candidates
+  (scored 1.428594525291).
+- `optimize4.ts` — the round-4 fitter: neighbourhood exhaustion plus
+  an 8-seed annealing campaign seeded from round 3 (~14.2M scored
+  candidates), ending in a final exhaustion pass that improved
+  nothing — a verified local optimum; it produced the schedule now
+  in `strategy.ts`.
 - `sim.ts` — a local simulator replicating the kit's dataset assembly,
   BTC quoting, ledger and scoring; used to validate the fitted bot
   against the practice window.

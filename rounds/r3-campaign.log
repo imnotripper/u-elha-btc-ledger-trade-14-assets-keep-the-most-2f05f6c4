@@ -1,0 +1,32 @@
+incumbent: score=1.426249363835 final=1.433936471209 ddPpm=5360 trades=54 (ETH 9, SOL 9, RAY 36) fees=0.159717229429 rejected=0 decisions=54
+incumbent validation OK
+restart 1 [incumbent] slice=300s seed=20269124 evals=1
+  anneal seed=20269124: 4049071 iters, best score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=435 evals=2067976
+  climb pass 1: score=1.428594525291 decisions=500 evals=2084640
+restart 1 finished: score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=64 evals=2085205
+  ** new global best: score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=0 evals=2085205
+restart 2 [perturbed-best] slice=200s seed=20277043 evals=2085205
+  anneal seed=20277043: 2694819 iters, best score=1.415159286500 final=1.423562982309 ddPpm=5903 trades=62 (ETH 14, SOL 9, RAY 39) fees=0.151762279571 rejected=466 evals=3373847
+  climb pass 1: score=1.415159286500 decisions=529 evals=3390320
+restart 2 finished: score=1.415159286500 final=1.423562982309 ddPpm=5903 trades=62 (ETH 14, SOL 9, RAY 39) fees=0.151762279571 rejected=0 decisions=62 evals=3390912
+  climb pass 1: score=1.347470640256 decisions=47 evals=3413095
+  climb pass 2: score=1.347470640256 decisions=47 evals=3435256
+restart 3 [pruned-to-49+climb(1.347470640256)] slice=200s seed=20284962 evals=3435256
+  anneal seed=20284962: 2717552 iters, best score=1.426041330500 final=1.435020159109 ddPpm=6256 trades=61 (ETH 13, SOL 6, RAY 42) fees=0.159354281462 rejected=445 evals=4769263
+  climb pass 1: score=1.426041330500 decisions=507 evals=4785851
+restart 3 finished: score=1.426041330500 final=1.435020159109 ddPpm=6256 trades=61 (ETH 13, SOL 6, RAY 42) fees=0.159354281462 rejected=0 decisions=61 evals=4786420
+restart 4 [perturbed-incumbent] slice=200s seed=20292881 evals=4786420
+  anneal seed=20292881: 2706059 iters, best score=1.421410323101 final=1.429104764188 ddPpm=5384 trades=62 (ETH 9, SOL 12, RAY 41) fees=0.151690344355 rejected=398 evals=6100794
+  climb pass 1: score=1.421410323101 decisions=461 evals=6117770
+restart 4 finished: score=1.421410323101 final=1.429104764188 ddPpm=5384 trades=62 (ETH 9, SOL 12, RAY 41) fees=0.151690344355 rejected=0 decisions=62 evals=6118294
+restart 5 [incumbent] slice=200s seed=20300800 evals=6118294
+  anneal seed=20300800: 2735420 iters, best score=1.426697956335 final=1.434317738864 ddPpm=5312 trades=62 (ETH 9, SOL 9, RAY 44) fees=0.159929834319 rejected=452 evals=7540088
+  climb pass 1: score=1.426697956335 decisions=514 evals=7556664
+restart 5 finished: score=1.426697956335 final=1.434317738864 ddPpm=5312 trades=62 (ETH 9, SOL 9, RAY 44) fees=0.159929834319 rejected=0 decisions=62 evals=7557241
+restart 6 [perturbed-best] slice=200s seed=20308719 evals=7557241
+  anneal seed=20308719: 2681076 iters, best score=1.409531304327 final=1.417263849449 ddPpm=5455 trades=61 (ETH 13, SOL 6, RAY 42) fees=0.146867906394 rejected=444 evals=8847705
+  climb pass 1: score=1.409531304327 decisions=506 evals=8864377
+restart 6 finished: score=1.409531304327 final=1.417263849449 ddPpm=5455 trades=61 (ETH 13, SOL 6, RAY 42) fees=0.146867906394 rejected=0 decisions=61 evals=8864945
+  climb pass 1: score=1.387334025488 decisions=46 evals=8887204
+  climb pass 2: score=1.387334025488 decisions=46 evals=8909438
+restart 7 [pruned-to-48+climb(1.387334025488)] slice=200s seed=20316638 evals=8909438

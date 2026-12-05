@@ -1,0 +1,63 @@
+incumbent strategy.ts: score=1.426249363835 final=1.433936471209 ddPpm=5360 trades=54 (ETH 9, SOL 9, RAY 36) fees=0.159717229429 rejected=0 decisions=54
+  incumbent OK (1426249363835)
+rounds/r3-best.json:   score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=64
+  r3-best OK (1428594525291)
+  r3-best drawdown window: peak at mark 240, trough at mark 242
+CEILING (rigorous, foresight + feeless + free reallocation): final <= 2.132835 BTC over 247 growth steps
+  => score <= 2.132835 for ANY strategy (score = final x (1-dd) <= final)
+CEILING (indicative, if the 5312 ppm drawdown is forced): score <= 2.121505
+  headroom over rank 1 (1.429529): rigorous 0.703306 BTC, indicative 0.691976 BTC
+PHASE 2 — neighborhood exhaustion from the seed
+  exhaust start: score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=64
+  exhaust pass: score=1.428594525292 decisions=63 evals=258559 improved=true
+  exhaust pass: score=1.428594525292 decisions=63 evals=517115 improved=false
+  exhaust done (2 passes): score=1.428594525292 final=1.436224437116 ddPpm=5312 trades=63 (ETH 10, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=63 evals=517179
+  ** new global best: score=1.428594525292 final=1.436224437116 ddPpm=5312 trades=63 (ETH 10, SOL 8, RAY 45) fees=0.169437624215 rejected=0 evals=517179
+restart 1 [global-best] slice=240s seed=2026225233 t0=1200000000 evals=517179
+  anneal seed=2026225233: 3112462 iters, best score=1.428594525292 final=1.436224437116 ddPpm=5312 trades=63 (ETH 10, SOL 8, RAY 45) fees=0.169437624215 rejected=0 evals=2251369
+restart 1 finished: score=1.428594525292 final=1.436224437116 ddPpm=5312 trades=63 (ETH 10, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=63 evals=2273165
+restart 2 [perturbed-best] slice=240s seed=2026329962 t0=300000000 evals=2273165
+  anneal seed=2026329962: 3139448 iters, best score=1.427779626597 final=1.435599621822 ddPpm=5447 trades=66 (ETH 11, SOL 10, RAY 45) fees=0.168504187506 rejected=466 evals=3875638
+restart 2 finished: score=1.427779626597 final=1.435599621822 ddPpm=5447 trades=66 (ETH 11, SOL 10, RAY 45) fees=0.168504187506 rejected=0 decisions=66 evals=3892019
+restart 3 [r3-seed] slice=240s seed=2026434691 t0=1200000000 evals=3892019
+  ** new global best: score=1.428653320586 final=1.436283546428 ddPpm=5312 trades=66 (ETH 12, SOL 6, RAY 48) fees=0.162579381433 rejected=454 evals=5209632
+  ** new global best: score=1.428734354656 final=1.436365013289 ddPpm=5312 trades=65 (ETH 12, SOL 6, RAY 47) fees=0.162584029972 rejected=448 evals=5245533
+  ** new global best: score=1.428734354657 final=1.436365013290 ddPpm=5312 trades=64 (ETH 12, SOL 6, RAY 46) fees=0.162584029972 rejected=430 evals=5255848
+  ** new global best: score=1.428734354658 final=1.436365013291 ddPpm=5312 trades=61 (ETH 11, SOL 5, RAY 45) fees=0.162584029972 rejected=402 evals=5265715
+  ** new global best: score=1.428734354659 final=1.436365013292 ddPpm=5312 trades=61 (ETH 11, SOL 4, RAY 46) fees=0.162584029971 rejected=427 evals=5348057
+  ** new global best: score=1.429278991732 final=1.436912559191 ddPpm=5312 trades=66 (ETH 12, SOL 6, RAY 48) fees=0.167421818168 rejected=413 evals=5384909
+  ** new global best: score=1.429278991733 final=1.436912559192 ddPpm=5312 trades=65 (ETH 12, SOL 6, RAY 47) fees=0.167421818168 rejected=417 evals=5390778
+  ** new global best: score=1.429286772259 final=1.436920381271 ddPpm=5312 trades=67 (ETH 11, SOL 6, RAY 50) fees=0.167490929428 rejected=415 evals=5406366
+  ** new global best: score=1.429395699673 final=1.437029890451 ddPpm=5312 trades=68 (ETH 11, SOL 6, RAY 51) fees=0.168458487067 rejected=447 evals=5408672
+  ** new global best: score=1.429395699675 final=1.437029890453 ddPpm=5312 trades=65 (ETH 12, SOL 5, RAY 48) fees=0.168458487068 rejected=434 evals=5418174
+  ** new global best: score=1.429473504971 final=1.437108111295 ddPpm=5312 trades=66 (ETH 11, SOL 6, RAY 49) fees=0.169149599667 rejected=450 evals=5434639
+  ** new global best: score=1.429512407618 final=1.437147221715 ddPpm=5312 trades=67 (ETH 11, SOL 6, RAY 50) fees=0.169495155966 rejected=456 evals=5473275
+  ** new global best: score=1.429512407622 final=1.437147221720 ddPpm=5312 trades=65 (ETH 12, SOL 6, RAY 47) fees=0.169495155967 rejected=428 evals=5492224
+  ** new global best: score=1.429512407624 final=1.437147221722 ddPpm=5312 trades=64 (ETH 12, SOL 6, RAY 46) fees=0.169495155967 rejected=420 evals=5543938
+  anneal seed=2026434691: 3118239 iters, best score=1.429512407624 final=1.437147221722 ddPpm=5312 trades=64 (ETH 12, SOL 6, RAY 46) fees=0.169495155967 rejected=420 evals=5600546
+restart 3 finished: score=1.429512407624 final=1.437147221722 ddPpm=5312 trades=64 (ETH 12, SOL 6, RAY 46) fees=0.169495155967 rejected=0 decisions=64 evals=5617226
+restart 4 [perturbed-r3] slice=240s seed=2026539420 t0=300000000 evals=5617226
+  anneal seed=2026539420: 3098536 iters, best score=1.424298742411 final=1.432008819218 ddPpm=5384 trades=61 (ETH 9, SOL 8, RAY 44) fees=0.148025642009 rejected=464 evals=7191270
+restart 4 finished: score=1.424298742411 final=1.432008819218 ddPpm=5384 trades=61 (ETH 9, SOL 8, RAY 44) fees=0.148025642009 rejected=0 decisions=61 evals=7207791
+restart 5 [global-best] slice=240s seed=2026644149 t0=1200000000 evals=7207791
+  ** new global best: score=1.429517790251 final=1.437152633095 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169495664834 rejected=452 evals=8271344
+  ** new global best: score=1.429517790252 final=1.437152633096 ddPpm=5312 trades=67 (ETH 12, SOL 6, RAY 49) fees=0.169495664837 rejected=418 evals=8275741
+  ** new global best: score=1.429517790254 final=1.437152633098 ddPpm=5312 trades=65 (ETH 11, SOL 6, RAY 48) fees=0.169495664836 rejected=404 evals=8277706
+  ** new global best: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=440 evals=8390220
+  anneal seed=2026644149: 3150475 iters, best score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=440 evals=8841629
+restart 5 finished: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=8858196
+restart 6 [perturbed-best] slice=240s seed=2026748878 t0=300000000 evals=8858196
+  anneal seed=2026748878: 3214566 iters, best score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=407 evals=10530142
+restart 6 finished: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=10546950
+restart 7 [r3-seed] slice=240s seed=2026853607 t0=1200000000 evals=10546950
+  anneal seed=2026853607: 3155978 iters, best score=1.428594525291 final=1.436224437115 ddPpm=5312 trades=64 (ETH 11, SOL 8, RAY 45) fees=0.169437624215 rejected=0 evals=12305820
+restart 7 finished: score=1.428594525292 final=1.436224437116 ddPpm=5312 trades=63 (ETH 10, SOL 8, RAY 45) fees=0.169437624215 rejected=0 decisions=63 evals=12349408
+restart 8 [perturbed-r3] slice=240s seed=2026958336 t0=300000000 evals=12349408
+  anneal seed=2026958336: 3148064 iters, best score=1.421879340625 final=1.431487022167 ddPpm=6711 trades=59 (ETH 9, SOL 7, RAY 43) fees=0.155253524006 rejected=416 evals=13954876
+restart 8 finished: score=1.424870768206 final=1.434187244211 ddPpm=6495 trades=58 (ETH 9, SOL 7, RAY 42) fees=0.157206046746 rejected=0 decisions=58 evals=13987737
+FINAL — short exhaustion on the global best
+  exhaust start: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=440 decisions=506
+  exhaust pass: score=1.429517790255 decisions=506 evals=14170334 improved=false
+  exhaust done (1 passes): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=14170905
+CAMPAIGN DONE evals=14170905 best: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=440 decisions=506
+gate not cleared (need > 1.4296): best 1.429517790255

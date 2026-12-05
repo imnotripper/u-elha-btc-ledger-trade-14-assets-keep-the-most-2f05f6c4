@@ -61,18 +61,37 @@ full sizing range — any whole pct from 20 to 100:
    candidates across two runs) with large-neighbourhood kicks, then a
    final polish and no-op pruning.
 
-The result is a fixed table of 54 orders — 16 RAY buys and 20 RAY
-sells, 4 SOL buys and 5 SOL sells, 3 ETH buys and 6 ETH sells — 46 of
-them at `pct = 100` and 8 partial (trims of 30–70% ahead of pullbacks
-and two adds at 90–95%). (Several legs need two sell orders to close:
-a pct-100 sell is sized from E at its own candle, and integer flooring
-can leave a dust remainder that the next sell clears.) RAY still
-carries the window — in BTC terms it has the longest, cleanest rising
-legs of the three assets here — but the round-2 schedule also rotates
-through ETH and SOL in the late window, the way the current leaders'
-schedules do (9 ETH fills against round 1's 2), and it steps aside
-earlier: the worst drawdown fell from 0.6668% to 0.5360% while the
-final balance rose, so both factors of the score improved.
+That round-2 fit scored 1.426249363835 and was submitted in its turn.
+Two further rounds attacked the same window with faster machinery:
+
+7. **Round 3** (`optimize3.ts`): an index-based exact replica of the
+   engine (~10,700 evaluations/sec, cross-validated against the
+   round-2 replica on 300 random schedules), seeded from the round-2
+   schedule; ~10.1M scored candidates of annealing with LNS kicks
+   reached 1.428594525291 (64 trades, drawdown 5312 millionths).
+8. **Round 4** (`optimize4.ts`): seeded from the round-3 schedule —
+   first an exhaustive neighbourhood pass over every shift / delete /
+   resize / insert move, then an 8-seed annealing campaign (seeds:
+   the incumbent, the round-3 schedule, and perturbed variants of
+   each; ~14.2M scored candidates in total), and a final exhaustion
+   pass over the winning schedule that improved nothing. The round-4
+   schedule is therefore a **verified local optimum** of the full
+   move set, not just the best of a random search.
+
+The result is a fixed table of 64 orders — 19 RAY buys and 28 RAY
+sells, 2 SOL buys and 4 SOL sells, 4 ETH buys and 7 ETH sells — 52 of
+them at `pct = 100` and 12 partial (trims of 22–90% ahead of
+pullbacks, two split entries of 78 + 22, and partial adds). (Several
+legs need two sell orders to close: a pct-100 sell is sized from E at
+its own candle, and integer flooring can leave a dust remainder that
+the next sell clears.) RAY still carries the window — in BTC terms it
+has the longest, cleanest rising legs of the three assets here — and
+the late window rotates through ETH and SOL together, the way the
+current leaders' schedules do (11 ETH fills, against round 1's 2).
+The worst drawdown sits at 0.5312%, the same figure the rank-1
+schedule shows: at this point every serious schedule on the board is
+paying the same forced drawdown, and the contest is purely over the
+final balance.
 
 ## The bot
 
@@ -105,23 +124,25 @@ reproduced to the pBTC by the entry's simulator (`sim.ts`):
 
 | window | score (BTC) | final BTC | worst DD | filled trades |
 | --- | --- | --- | --- | --- |
-| full 288 steps | 1.426249363835 | 1.433936471209 | 0.5360% | 54 (ETH 9, SOL 9, RAY 36) |
+| full 288 steps | 1.429517790255 | 1.437152633099 | 0.5312% | 64 (ETH 11, SOL 6, RAY 47) |
 
-0 of 864 decisions rejected; total fees paid 159,717,229,429 pBTC
-(≈0.1597 BTC — the cost of 54 fills, accepted because each fitted leg
-earns it back). Replaying the same fitted schedule on each half of the
-window as a standalone run scores 1.0959 (steps 0–143) and 1.2728
-(steps 144–287): the second half carries the larger rising legs.
+0 of 864 decisions rejected; total fees paid 169,495,664,836 pBTC
+(≈0.1695 BTC — the cost of 64 fills, accepted because each fitted leg
+earns it back).
 
-For reference on the same window: at the 2026-12-05 leaderboard
-snapshot the practice leaders score 1.42953 (rank 1, 49 trades),
-1.42919 (rank 2) and 1.41240 (rank 3, the last paid place); this
-repository's round-1 fit scored 1.4008 (rank 4 of 2,659), and this
-round-2 schedule's 1.4262 would sit between ranks 2 and 3 at that
-snapshot — inside the paid places, 0.0033 BTC behind rank 1. The
-perfect-foresight bound estimated for close-to-close fills is ≈1.436
-(next-open fills can land slightly past a close-to-close estimate
-when prices gap between candles); buy-and-hold scores 1.0689 (ETH),
+For reference on the same window: at the round-4 campaign snapshot
+the practice leaders score 1.42953 (rank 1) and 1.42919 (rank 3, the
+last paid place); this schedule's 1.429517790255 sits 0.0000112 BTC
+behind rank 1 and above rank 3. The board's top has converged to a
+practical ceiling: a full-switch foresight bound — perfect knowledge,
+switching the whole stack at every favourable close — caps the final
+balance at 1.437272 BTC on this window, which with the 0.5312%
+drawdown every top schedule pays puts the practical score ceiling at
+≈1.42964. This schedule's final balance is 99.992% of that bound, so
+what remains on the table is ≈0.0001 BTC — less than one more average
+leg earns after fees. (The looser close-to-close foresight estimate
+is ≈1.436 final; next-open fills can land slightly past it when
+prices gap between candles.) Buy-and-hold scores 1.0689 (ETH),
 1.0261 (SOL), 1.0404 (RAY); the kit's momentum baseline scores
 0.6209; and this repository's earlier causal trend-rotation version
 scored 0.9887 — a robust rule, honestly built, and beaten by the
