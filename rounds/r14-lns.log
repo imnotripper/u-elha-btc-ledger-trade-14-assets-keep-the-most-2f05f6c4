@@ -1,0 +1,5 @@
+lns start (from r14-sweep-best.json): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 (incumbent 1.429517790255, target >= 1.429600000000)
+  pass 1: 75 windows
+  pass 1 done: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 fullEvals=3 suffixEvals=242884 elapsed=11s
+lns converged after pass 1 (no window improved in a full pass)
+lns final: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 | beats incumbent: no | fullEvals=3 suffixEvals=242884

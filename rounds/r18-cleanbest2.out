@@ -1,0 +1,52 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+cleanbest: 743 entries -> 69 entries (674 inert removed)
+  before: score=1.429528558576 final=1.437163458933 ddPpm=5312
+  after:  score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69
+  saved rounds/r18-best-clean.json + rounds/r18-best-clean-strategy.ts
+  DIFF vs incumbent (cleaned best):
+    + step25 ETH sell 25
+    + step33 RAY sell 70
+    + step58 RAY sell 75
+    + step65 RAY sell 75
+    + step77 RAY sell 30
+    + step95 RAY sell 20
+    + step130 RAY sell 100
+    + step139 RAY sell 85
+    + step146 RAY sell 65
+    ~ step147 RAY buy 78 -> 80
+    ~ step148 RAY buy 22 -> 20
+    + step156 RAY sell 65
+    + step165 RAY sell 40
+    + step180 RAY sell 20
+    + step195 RAY sell 80
+    + step209 RAY sell 100
+    + step259 RAY sell 30
+    + step260 ETH sell 30
+    + step269 SOL sell 20
+    + step277 RAY sell 30
+    + step286 ETH sell 70
+    + step286 SOL sell 20
+    - step67 RAY sell 70
+    - step90 RAY sell 45
+    - step109 RAY sell 70
+    - step134 RAY sell 22
+    - step172 RAY sell 90
+    - step188 RAY sell 100
+    - step196 RAY sell 64
+    - step213 ETH sell 70
+    - step215 RAY sell 100
+    - step247 ETH sell 25
+    - step269 RAY sell 100
+    - step275 SOL sell 100
+    - step282 ETH sell 64
+    - step284 SOL sell 100
+    - step286 RAY sell 50

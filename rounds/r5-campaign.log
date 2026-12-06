@@ -1,0 +1,117 @@
+incumbent strategy.ts: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  incumbent OK (1429517790255)
+  incumbent drawdown window: peak at mark 240, trough at mark 242
+rounds/r4-best.json:   score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  r4-best OK (1429517790255)
+CEILING (rigorous, foresight + feeless + free reallocation): final <= 2.132835 BTC over 247 growth steps
+  => score <= 2.132835 for ANY strategy (score = final x (1-dd) <= final)
+CEILING (indicative, if the 5312 ppm drawdown is forced): score <= 2.121505
+  headroom over rank 1 (1.429529): rigorous 0.703306 BTC, indicative 0.691976 BTC
+PHASE 1 — drawdown-window analysis
+analyze: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0
+  traceEval score match: true
+  worst DD pairs (peak mark -> trough mark):
+    mark 240 -> mark 242: 5312 ppm
+    mark 13 -> mark 29: 5269 ppm
+    mark 180 -> mark 193: 5215 ppm
+    mark 146 -> mark 149: 5046 ppm
+    mark 65 -> mark 70: 4418 ppm
+    mark 236 -> mark 237: 4374 ppm
+  DD window: peak mark 240 (after step 239) -> trough mark 242 (after step 241)
+    mark 238: equity=1.233376439628
+    mark 239: equity=1.233448088705
+    mark 240: equity=1.240690944242
+    mark 241: equity=1.237014505519
+    mark 242: equity=1.234099799948
+    mark 243: equity=1.239528008294
+    mark 244: equity=1.244226011295
+  exposure after fills (position value at that step's close, BTC):
+    step 238: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.233448088705
+    step 239: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.240690944242
+    step 240: btc=1.237014505519 ETH=0.000000000000 SOL=0 RAY=0.000000000000
+    step 241: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.234099799948
+    step 242: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.239528008294
+  decisions in steps 231..249:
+    step 239 t=1796299200000 RAY sell pct=100
+    step 240 t=1796300100000 RAY buy pct=100
+    step 247 t=1796306400000 ETH sell pct=25
+PHASE 2 — DD surgery
+  surgery window: peak mark 240 (step 239) -> trough mark 242 (step 241), dd=5312 ppm, score=1.429517790255
+  spanning assets: ETH, RAY
+  surgery round 1: score=1.429517790255 dd=5312 ppm evals=29024 improved=false
+  surgery done: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=29024
+PHASE 3 — neighborhood exhaustion
+  exhaust start: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  exhaust pass: score=1.429517790255 decisions=64 evals=287370 improved=false
+  exhaust done (1 passes): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=287435
+restart 1 [global-best] slice=300s seed=2026225234 t0=1200000000 evals=287435
+  anneal seed=2026225234: 3997744 iters, best score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=2318067
+restart 1 finished: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=2339861
+restart 2 [perturbed-best] slice=300s seed=2026329963 t0=300000000 evals=2339861
+  anneal seed=2026329963: 4013040 iters, best score=1.426648394848 final=1.435846217908 ddPpm=6405 trades=55 (ETH 9, SOL 4, RAY 42) fees=0.149715620995 rejected=485 evals=4188780
+restart 2 finished: score=1.426648394848 final=1.435846217908 ddPpm=6405 trades=55 (ETH 9, SOL 4, RAY 42) fees=0.149715620995 rejected=0 decisions=55 evals=4205011
+restart 3 [r4-seed] slice=300s seed=2026434692 t0=1200000000 evals=4205011
+incumbent strategy.ts: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  incumbent OK (1429517790255)
+  incumbent drawdown window: peak at mark 240, trough at mark 242
+rounds/r4-best.json:   score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  r4-best OK (1429517790255)
+CEILING (rigorous, foresight + feeless + free reallocation): final <= 2.132835 BTC over 247 growth steps
+  => score <= 2.132835 for ANY strategy (score = final x (1-dd) <= final)
+CEILING (indicative, if the 5312 ppm drawdown is forced): score <= 2.121505
+  headroom over rank 1 (1.429529): rigorous 0.703306 BTC, indicative 0.691976 BTC
+PHASE 1 — drawdown-window analysis
+analyze: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0
+  traceEval score match: true
+  worst DD pairs (peak mark -> trough mark):
+    mark 240 -> mark 242: 5312 ppm
+    mark 13 -> mark 29: 5269 ppm
+    mark 180 -> mark 193: 5215 ppm
+    mark 146 -> mark 149: 5046 ppm
+    mark 65 -> mark 70: 4418 ppm
+    mark 236 -> mark 237: 4374 ppm
+  DD window: peak mark 240 (after step 239) -> trough mark 242 (after step 241)
+    mark 238: equity=1.233376439628
+    mark 239: equity=1.233448088705
+    mark 240: equity=1.240690944242
+    mark 241: equity=1.237014505519
+    mark 242: equity=1.234099799948
+    mark 243: equity=1.239528008294
+    mark 244: equity=1.244226011295
+  exposure after fills (position value at that step's close, BTC):
+    step 238: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.233448088705
+    step 239: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.240690944242
+    step 240: btc=1.237014505519 ETH=0.000000000000 SOL=0 RAY=0.000000000000
+    step 241: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.234099799948
+    step 242: btc=0.000000000000 ETH=0.000000000000 SOL=0 RAY=1.239528008294
+  decisions in steps 231..249:
+    step 239 t=1796299200000 RAY sell pct=100
+    step 240 t=1796300100000 RAY buy pct=100
+    step 247 t=1796306400000 ETH sell pct=25
+PHASE 2 — DD surgery
+  surgery window: peak mark 240 (step 239) -> trough mark 242 (step 241), dd=5312 ppm, score=1.429517790255
+  spanning assets: ETH, RAY
+  surgery round 1: score=1.429517790255 dd=5312 ppm evals=29024 improved=false
+  surgery done: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=29024
+PHASE 3 — neighborhood exhaustion
+  exhaust start: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  exhaust pass: score=1.429517790255 decisions=64 evals=287370 improved=false
+  exhaust done (1 passes): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=287435
+restart 1 [global-best] slice=300s seed=2026225235 t0=1200000000 evals=287435
+  anneal seed=2026225235: 4009992 iters, best score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=2328205
+restart 1 finished: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=2349999
+restart 2 [perturbed-best] slice=300s seed=2026329964 t0=300000000 evals=2349999
+  anneal seed=2026329964: 4114921 iters, best score=1.420634768554 final=1.428833885141 ddPpm=5738 trades=56 (ETH 9, SOL 5, RAY 42) fees=0.143017862125 rejected=450 evals=4248963
+restart 2 finished: score=1.420634768554 final=1.428833885141 ddPpm=5738 trades=56 (ETH 9, SOL 5, RAY 42) fees=0.143017862125 rejected=0 decisions=56 evals=4265427
+restart 3 [r4-seed] slice=300s seed=2026434693 t0=1200000000 evals=4265427
+  anneal seed=2026434693: 4069790 iters, best score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=6331029
+restart 3 finished: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=6352823
+restart 4 [perturbed-r4] slice=193s seed=2026539422 t0=300000000 evals=6352823
+  anneal seed=2026539422: 2692222 iters, best score=1.429293107838 final=1.436926750686 ddPpm=5312 trades=63 (ETH 9, SOL 4, RAY 50) fees=0.159805361896 rejected=496 evals=7604582
+restart 4 finished: score=1.429293107838 final=1.436926750686 ddPpm=5312 trades=63 (ETH 9, SOL 4, RAY 50) fees=0.159805361896 rejected=0 decisions=63 evals=7620806
+FINAL — short exhaustion on the global best
+  exhaust start: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  exhaust pass: score=1.429517790255 decisions=64 evals=7879152 improved=false
+  exhaust done (1 passes): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64 evals=7879217
+CAMPAIGN DONE evals=7879217 best: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+gate not cleared (need > 1.4297): best 1.429517790255

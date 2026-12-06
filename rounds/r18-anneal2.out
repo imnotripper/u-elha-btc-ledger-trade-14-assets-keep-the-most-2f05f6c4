@@ -1,0 +1,41 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+ATTACK B: anneal seed=rounds/r18-best-clean.json rng=777 start score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=0
+  anneal iter=50000 accepted=34157 pairs=17447 cur=1.429528558575 best=1.429528558575 T=2.5e+7
+  anneal iter=100000 accepted=67999 pairs=34883 cur=1.429476249463 best=1.429528558575 T=2.1e+7
+  anneal iter=150000 accepted=101814 pairs=52495 cur=1.429528558575 best=1.429528558575 T=1.8e+7
+  anneal iter=300000 accepted=196783 pairs=105072 cur=1.429528558575 best=1.429528558575 T=1.1e+7
+  anneal iter=450000 accepted=297295 pairs=157539 cur=1.429528558575 best=1.429528558575 T=6.4e+6
+  anneal iter=550000 accepted=364635 pairs=192538 cur=1.429528558575 best=1.429528558575 T=4.5e+6
+  anneal iter=600000 accepted=398126 pairs=209958 cur=1.429528558575 best=1.429528558575 T=3.8e+6
+  anneal iter=700000 accepted=465249 pairs=244882 cur=1.429528558575 best=1.429528558575 T=2.7e+6
+  anneal iter=750000 accepted=498830 pairs=262316 cur=1.429528558575 best=1.429528558575 T=2.2e+6
+  anneal iter=800000 accepted=532313 pairs=279975 cur=1.429528558575 best=1.429528558575 T=1.9e+6
+  anneal iter=850000 accepted=566107 pairs=297506 cur=1.429528558575 best=1.429528558575 T=1.6e+6
+  anneal iter=900000 accepted=599697 pairs=315165 cur=1.429528558575 best=1.429528558575 T=1.3e+6
+  anneal iter=950000 accepted=633196 pairs=332645 cur=1.429528558575 best=1.429528558575 T=1.1e+6
+  anneal iter=1000000 accepted=666874 pairs=350065 cur=1.429528558575 best=1.429528558575 T=9.2e+5
+  anneal iter=1100000 accepted=716830 pairs=385015 cur=1.429528558575 best=1.429528558575 T=7.0e+5
+  anneal iter=1150000 accepted=750577 pairs=402632 cur=1.429528558575 best=1.429528558575 T=5.9e+5
+  anneal iter=1200000 accepted=784190 pairs=420024 cur=1.429528558575 best=1.429528558575 T=4.9e+5
+  anneal iter=1250000 accepted=818016 pairs=437527 cur=1.429528558575 best=1.429528558575 T=4.1e+5
+  anneal iter=1300000 accepted=851794 pairs=455065 cur=1.429528558575 best=1.429528558575 T=3.5e+5
+  anneal iter=1350000 accepted=885408 pairs=472591 cur=1.429528558575 best=1.429528558575 T=2.9e+5
+  anneal iter=1400000 accepted=919153 pairs=490001 cur=1.429528558575 best=1.429528558575 T=2.4e+5
+  anneal new best @iter 1488561: score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  anneal iter=1500000 accepted=986671 pairs=524933 cur=1.429528558575 best=1.429528558576 T=1.7e+5
+  anneal iter=1550000 accepted=1020111 pairs=542225 cur=1.429528558575 best=1.429528558576 T=1.4e+5
+  anneal iter=1700000 accepted=1121011 pairs=594863 cur=1.429528558575 best=1.429528558576 T=8.5e+4
+  anneal done: iters=1716013 accepted=1131715 pairMoves=600408 best=score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  hillclimb pass 1: best=score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  anneal+hillclimb FINAL: score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674 (full-eval confirmed)
+  *** ABOVE INCUMBENT — saved rounds/r18-best.json + rounds/r18-best-strategy.ts (grade-local confirmation required)
+EXIT:0

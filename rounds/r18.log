@@ -1,0 +1,314 @@
+ATTACK A: exact constrained-DD Pareto DP — cap=5312ppm grid=20/30/40/50/60/70/80/90/100 frontierCap=24 layerCap=6000 budget=40min
+  dp cap=5312 step 0: kept=4 keys=4 trans=28 cand=28 histPool=5 rss=107MB elapsed=0s
+  dp cap=5312 step 24: kept=186 keys=14 trans=126488 cand=57029 histPool=2449 rss=196MB elapsed=1s
+  dp cap=5312 step 48: kept=236 keys=10 trans=371729 cand=186529 histPool=6953 rss=261MB elapsed=1s
+  dp cap=5312 step 72: kept=226 keys=10 trans=649442 cand=357075 histPool=12053 rss=262MB elapsed=2s
+  dp cap=5312 step 96: kept=140 keys=6 trans=890624 cand=485517 histPool=16339 rss=264MB elapsed=3s
+  dp cap=5312 step 120: kept=258 keys=16 trans=1139429 cand=613391 histPool=20983 rss=264MB elapsed=3s
+  dp cap=5312 step 144: kept=194 keys=10 trans=1391600 cand=745172 histPool=25513 rss=266MB elapsed=4s
+  dp cap=5312 step 168: kept=240 keys=10 trans=1647533 cand=882991 histPool=30229 rss=266MB elapsed=4s
+  dp cap=5312 step 192: kept=192 keys=8 trans=1904951 cand=1017873 histPool=34881 rss=267MB elapsed=5s
+  dp cap=5312 step 216: kept=144 keys=6 trans=2187911 cand=1205219 histPool=40049 rss=270MB elapsed=6s
+  dp cap=5312 step 240: kept=238 keys=14 trans=2496908 cand=1436779 histPool=45885 rss=273MB elapsed=7s
+  dp cap=5312 step 264: kept=220 keys=14 trans=2819567 cand=1690377 histPool=51885 rss=315MB elapsed=8s
+  dp cap=5312 step 287: kept=242 keys=14 trans=3088625 cand=1877730 histPool=56863 rss=316MB elapsed=9s
+  transitions=3088625 candidates=1877730 layers kept: first=1 mid=184 last=242 max=336
+  cap=5312 BEST: score=1.429101006329 final=1.436733623194 ddPpm=5312
+  reconstructed schedule check via fastEval: score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0
+  saved rounds/r18-dp-cap5312.json (48 decisions)
+ATTACK A: exact constrained-DD Pareto DP — cap=5312ppm grid=20/22/25/30/35/40/45/50/55/60/64/65/70/75/78/80/85/90/95/100 frontierCap=60 layerCap=12000 budget=25min
+  dp cap=5312 step 0: kept=4 keys=4 trans=61 cand=61 histPool=5 rss=109MB elapsed=0s
+  dp cap=5312 step 24: kept=350 keys=12 trans=517575 cand=189464 histPool=4269 rss=327MB elapsed=2s
+  dp cap=5312 step 48: kept=609 keys=25 trans=1815427 cand=904485 histPool=14176 rss=494MB elapsed=6s
+  dp cap=5312 step 72: kept=455 keys=18 trans=3485972 cand=2003224 histPool=26271 rss=599MB elapsed=11s
+  dp cap=5312 step 96: kept=307 keys=8 trans=4799039 cand=2704802 histPool=35916 rss=600MB elapsed=15s
+  dp cap=5312 step 120: kept=481 keys=22 trans=6038472 cand=3367311 histPool=45145 rss=600MB elapsed=18s
+  dp cap=5312 step 144: kept=402 keys=14 trans=7331138 cand=4053035 histPool=54584 rss=600MB elapsed=21s
+  dp cap=5312 step 168: kept=555 keys=32 trans=8848647 cand=4928805 histPool=66042 rss=600MB elapsed=25s
+  dp cap=5312 step 192: kept=369 keys=13 trans=10433714 cand=5815374 histPool=77507 rss=600MB elapsed=30s
+  dp cap=5312 step 216: kept=332 keys=13 trans=11880336 cand=6741994 histPool=88074 rss=606MB elapsed=34s
+  dp cap=5312 step 240: kept=4217 keys=194 trans=16784139 cand=10431806 histPool=126090 rss=1514MB elapsed=57s
+ATTACK A: exact constrained-DD Pareto DP — cap=5312ppm grid=20/22/25/30/35/40/45/50/55/60/64/65/70/75/78/80/85/90/95/100 frontierCap=40 layerCap=3000 budget=25min
+  dp cap=5312 step 0: kept=4 keys=4 trans=61 cand=61 histPool=5 rss=110MB elapsed=0s
+  dp cap=5312 step 24: kept=248 keys=12 trans=392731 cand=157635 histPool=3253 rss=299MB elapsed=1s
+  dp cap=5312 step 48: kept=373 keys=20 trans=1247810 cand=627174 histPool=9779 rss=439MB elapsed=3s
+  dp cap=5312 step 72: kept=321 keys=18 trans=2289814 cand=1299942 histPool=17589 rss=529MB elapsed=7s
+  dp cap=5312 step 96: kept=207 keys=6 trans=3175231 cand=1775336 histPool=24142 rss=529MB elapsed=9s
+  dp cap=5312 step 120: kept=347 keys=22 trans=4015517 cand=2223905 histPool=30516 rss=529MB elapsed=11s
+  dp cap=5312 step 144: kept=276 keys=14 trans=4902039 cand=2695096 histPool=37053 rss=529MB elapsed=13s
+  dp cap=5312 step 168: kept=331 keys=16 trans=5871735 cand=3252247 histPool=44416 rss=529MB elapsed=16s
+  dp cap=5312 step 192: kept=246 keys=8 trans=6788407 cand=3751246 histPool=51173 rss=529MB elapsed=18s
+  dp cap=5312 step 216: kept=211 keys=6 trans=7728769 cand=4372185 histPool=58084 rss=540MB elapsed=21s
+  dp cap=5312 step 240: kept=353 keys=14 trans=8800725 cand=5166229 histPool=66232 rss=612MB elapsed=24s
+  dp cap=5312 step 264: kept=442 keys=18 trans=10066441 cand=6183318 histPool=75741 rss=644MB elapsed=28s
+  dp cap=5312 step 287: kept=406 keys=16 trans=11168014 cand=6984430 histPool=83970 rss=648MB elapsed=32s
+  transitions=11168014 candidates=6984430 preTrunc=3778321 layers kept: first=1 mid=262 last=406 max=493
+  cap=5312 BEST: score=1.429101006329 final=1.436733623194 ddPpm=5312
+  reconstructed schedule check via fastEval: score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0
+  saved rounds/r18-dp-cap5312.json (48 decisions)
+DIAG step 67->68: inMenu=false repro=true exactSurvivor=false dominatedByKept=false sameKeyKept=0 layerSize=332 incAction=[{"a":2,"act":2,"pct":70}]
+DIAG step 68->69: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=276 incAction=[{"a":2,"act":1,"pct":100}]
+   dominator: btc=1.043677044947 qty=[4,0,862] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=1.043677044947 qty=[4,0,0] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 69->70: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=331 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 70->71: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=311 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 71->72: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=361 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG step 72->73: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=321 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG done
+R18 DIAG: incumbent first leaves the DP at step 67->68 — its step-67 action (RAY sell 70) targeted the SMALLER of two post-fill holdings; genActions only offered actions on the single largest holding. FIXED: menu now covers every post-fill held asset + paired exits (sell both). Dust-level dominance (862 pico) at steps 68+ is an echo of that divergence, not the cause.
+DIAG step 67->68: inMenu=false repro=true exactSurvivor=false dominatedByKept=false sameKeyKept=0 layerSize=332 incAction=[{"a":2,"act":2,"pct":70}]
+DIAG step 68->69: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=276 incAction=[{"a":2,"act":1,"pct":100}]
+   dominator: btc=1.043677044947 qty=[4,0,862] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=1.043677044947 qty=[4,0,0] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 69->70: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=331 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 70->71: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=311 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 71->72: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=361 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG step 72->73: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=321 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG done
+DEBUG67 boundary: btc=1043677044947 qty=[4,0,862] pA=[] pSide=[] pSpend=[] pQty=[] latest=[27781592166,1208189697,22424427]
+DEBUG67 postfill: btc=1043677044947 qty=[4,0,862] opens=[27782513551,1208229768,22424427] menuSize=61 hasSell70RAY=false
+DIAG step 67->68: inMenu=false repro=true exactSurvivor=false dominatedByKept=false sameKeyKept=0 layerSize=332 incAction=[{"a":2,"act":2,"pct":70}]
+DIAG step 68->69: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=276 incAction=[{"a":2,"act":1,"pct":100}]
+   dominator: btc=1.043677044947 qty=[4,0,862] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=1.043677044947 qty=[4,0,0] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 69->70: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=331 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 70->71: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=311 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 71->72: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=361 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG step 72->73: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=321 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG done
+R18 DIAG2 (debug67): step-67 'gap' is a red herring — incumbent holds only 862 RAY pico-units (dust, ~0 BTC) there; its sell-70 is a dust exit. At step 68+ the incumbent IS dominated by a dust-twin (+862 units) — its basin is effectively inside the DP. The DP's 0.00042 final gap comes from elsewhere (cap/proxy regime), not the step-67 menu. Proceeding: caps 5320/5304 picture + one wide run, then Attack B.
+ATTACK A: exact constrained-DD Pareto DP — cap=5320ppm grid=20/30/40/50/60/70/80/90/100 frontierCap=24 layerCap=6000 budget=10min
+  dp cap=5320 step 0: kept=4 keys=4 trans=28 cand=28 histPool=5 rss=109MB elapsed=0s
+  dp cap=5320 step 24: kept=186 keys=14 trans=127211 cand=57823 histPool=2461 rss=189MB elapsed=1s
+  dp cap=5320 step 48: kept=236 keys=10 trans=372120 cand=187411 histPool=6947 rss=255MB elapsed=1s
+  dp cap=5320 step 72: kept=228 keys=10 trans=648685 cand=357449 histPool=12008 rss=257MB elapsed=2s
+  dp cap=5320 step 96: kept=140 keys=6 trans=889546 cand=485837 histPool=16279 rss=257MB elapsed=3s
+  dp cap=5320 step 120: kept=254 keys=16 trans=1140869 cand=615897 histPool=20969 rss=258MB elapsed=3s
+  dp cap=5320 step 144: kept=194 keys=10 trans=1392633 cand=747439 histPool=25490 rss=259MB elapsed=4s
+  dp cap=5320 step 168: kept=240 keys=10 trans=1648398 cand=885202 histPool=30200 rss=259MB elapsed=4s
+  dp cap=5320 step 192: kept=192 keys=8 trans=1905648 cand=1020756 histPool=34846 rss=260MB elapsed=5s
+  dp cap=5320 step 216: kept=144 keys=6 trans=2187796 cand=1207824 histPool=39985 rss=262MB elapsed=6s
+  dp cap=5320 step 240: kept=238 keys=14 trans=2496401 cand=1439244 histPool=45807 rss=263MB elapsed=7s
+  dp cap=5320 step 264: kept=220 keys=14 trans=2818780 cand=1693442 histPool=51797 rss=282MB elapsed=8s
+  dp cap=5320 step 287: kept=242 keys=14 trans=3087670 cand=1880683 histPool=56769 rss=285MB elapsed=9s
+  transitions=3087670 candidates=1880683 preTrunc=320292 layers kept: first=1 mid=184 last=242 max=336
+  cap=5320 BEST: score=1.429101006329 final=1.436733623194 ddPpm=5312
+  reconstructed schedule check via fastEval: score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0
+  saved rounds/r18-dp-cap5320.json (48 decisions)
+ATTACK A: exact constrained-DD Pareto DP — cap=5304ppm grid=20/30/40/50/60/70/80/90/100 frontierCap=24 layerCap=6000 budget=10min
+  dp cap=5304 step 0: kept=4 keys=4 trans=28 cand=28 histPool=5 rss=110MB elapsed=0s
+  dp cap=5304 step 24: kept=188 keys=14 trans=126320 cand=57018 histPool=2445 rss=188MB elapsed=0s
+  dp cap=5304 step 48: kept=236 keys=10 trans=370988 cand=186322 histPool=6925 rss=256MB elapsed=1s
+  dp cap=5304 step 72: kept=226 keys=10 trans=647581 cand=356403 histPool=11985 rss=257MB elapsed=2s
+  dp cap=5304 step 96: kept=140 keys=6 trans=888315 cand=483421 histPool=16255 rss=258MB elapsed=2s
+  dp cap=5304 step 120: kept=250 keys=16 trans=1134094 cand=608739 histPool=20829 rss=259MB elapsed=3s
+  dp cap=5304 step 144: kept=194 keys=10 trans=1385462 cand=740139 histPool=25346 rss=260MB elapsed=3s
+  dp cap=5304 step 168: kept=240 keys=10 trans=1638851 cand=876198 histPool=30008 rss=260MB elapsed=4s
+  dp cap=5304 step 192: kept=192 keys=8 trans=1896101 cand=1011080 histPool=34654 rss=261MB elapsed=4s
+  dp cap=5304 step 216: kept=144 keys=6 trans=2178249 cand=1198006 histPool=39793 rss=263MB elapsed=5s
+  dp cap=5304 step 240: kept=238 keys=14 trans=2486854 cand=1429314 histPool=45615 rss=264MB elapsed=6s
+  dp cap=5304 step 264: kept=246 keys=16 trans=2826816 cand=1695864 histPool=51981 rss=318MB elapsed=7s
+  dp cap=5304 step 287: kept=244 keys=12 trans=3103727 cand=1889669 histPool=57088 rss=319MB elapsed=8s
+  transitions=3103727 candidates=1889669 preTrunc=312911 layers kept: first=1 mid=184 last=244 max=396
+  cap=5304 BEST: score=1.427618118260 final=1.435180515604 ddPpm=5269
+  reconstructed schedule check via fastEval: score=1.427618118260 final=1.435180515604 ddPpm=5269 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169408723166 rejected=0
+  saved rounds/r18-dp-cap5304.json (48 decisions)
+ATTACK A: exact constrained-DD Pareto DP — cap=5312ppm grid=20/22/25/30/35/40/45/50/55/60/64/65/70/75/78/80/85/90/95/100 frontierCap=100 layerCap=8000 budget=12min
+  dp cap=5312 step 0: kept=4 keys=4 trans=61 cand=61 histPool=5 rss=113MB elapsed=0s
+  dp cap=5312 step 24: kept=434 keys=27 trans=575799 cand=207720 histPool=4795 rss=375MB elapsed=2s
+  dp cap=5312 step 48: kept=1983 keys=204 trans=2469265 cand=1262144 histPool=22036 rss=592MB elapsed=7s
+  dp cap=5312 step 72: kept=7701 keys=231 trans=12363750 cand=6707978 histPool=155439 rss=1340MB elapsed=40s
+  dp cap=5312 step 96: kept=5279 keys=212 trans=25329208 cand=13779969 histPool=319095 rss=2094MB elapsed=93s
+  dp cap=5312 step 120: kept=8000 keys=262 trans=35236091 cand=18925738 histPool=448999 rss=2391MB elapsed=127s
+  dp cap=5312 step 144: kept=7493 keys=246 trans=49001283 cand=26486612 histPool=625224 rss=2581MB elapsed=174s
+  dp cap=5312 step 168: kept=7935 keys=262 trans=62599118 cand=34213091 histPool=800081 rss=2581MB elapsed=221s
+  dp cap=5312 step 192: kept=2175 keys=89 trans=73778715 cand=39706030 histPool=938138 rss=2584MB elapsed=257s
+  dp cap=5312 step 216: kept=3519 keys=156 trans=82949837 cand=44791724 histPool=1057604 rss=2584MB elapsed=288s
+  dp cap=5312 step 240: kept=7535 keys=219 trans=95361788 cand=54103143 histPool=1220951 rss=2687MB elapsed=343s
+  dp cap=5312 step 264: kept=8000 keys=261 trans=108195006 cand=64140135 histPool=1385030 rss=2728MB elapsed=405s
+  dp cap=5312 step 287: kept=8000 keys=264 trans=119431732 cand=72014053 histPool=1528248 rss=2724MB elapsed=453s
+  transitions=119431732 candidates=72014053 preTrunc=42177553 layers kept: first=1 mid=6351 last=8000 max=8000
+  cap=5312 BEST: score=1.429101006329 final=1.436733623194 ddPpm=5312
+  reconstructed schedule check via fastEval: score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0
+  saved rounds/r18-dp-cap5312.json (48 decisions)
+R18 ATTACK A VERDICT: 3 DP configs (3.1M / 11.2M / 119.4M transitions; g10-narrow, g5-medium, g5-wide 8000/layer) ALL converge to the identical best 1.429101006329 (final 1.436733623194, DD 5312, 48 trades). Rank-1 1.429528558583 NOT reproduced; DP best is BELOW the incumbent by 0.000417. Cap picture: 5320 -> same winner (DD 5312, cap non-binding); 5304 -> best 1.427618118260 at DD 5269 (complete sub-5312 paths exist in DP space but score lower). Structural read: within-bucket (5%) dominance is not score-sound — states in one bucket differ in cash fraction/exposure, so a dominator's forward peak can grow faster and its score-ratio end worse; the incumbent's +0.00042 final edge lives inside that pruning shadow. A leaders-grade exact DP would need far finer keys / different formulation than this VM sustains. Attack A closed; Attack B (annealing in the incumbent's own basin) is the remaining avenue.
+ATTACK B: anneal seed=incumbent rng=12345 start score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0
+  anneal new best @iter 13520: score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  anneal iter=50000 accepted=33896 pairs=17425 cur=1.429470776533 best=1.429528558575 T=2.5e+7
+  anneal iter=150000 accepted=101604 pairs=52487 cur=1.429519177887 best=1.429528558575 T=1.9e+7
+  anneal iter=350000 accepted=236864 pairs=122541 cur=1.429521342661 best=1.429528558575 T=1.1e+7
+  anneal iter=400000 accepted=270424 pairs=139964 cur=1.429522785843 best=1.429528558575 T=9.2e+6
+  anneal iter=500000 accepted=337553 pairs=174979 cur=1.429524950617 best=1.429528558575 T=6.8e+6
+  anneal iter=550000 accepted=370959 pairs=192351 cur=1.429528558575 best=1.429528558575 T=5.8e+6
+  anneal iter=700000 accepted=471827 pairs=244920 cur=1.429528558575 best=1.429528558575 T=3.8e+6
+  anneal iter=750000 accepted=505426 pairs=262311 cur=1.429528558575 best=1.429528558575 T=3.3e+6
+  anneal iter=850000 accepted=572978 pairs=297300 cur=1.429525672208 best=1.429528558575 T=2.5e+6
+  anneal iter=900000 accepted=606644 pairs=314827 cur=1.429528558575 best=1.429528558575 T=2.1e+6
+  anneal iter=950000 accepted=640168 pairs=332167 cur=1.429528558575 best=1.429528558575 T=1.8e+6
+  anneal iter=1000000 accepted=673909 pairs=349666 cur=1.429528558575 best=1.429528558575 T=1.6e+6
+  anneal iter=1100000 accepted=741376 pairs=384854 cur=1.429528558575 best=1.429528558575 T=1.2e+6
+  anneal iter=1150000 accepted=775021 pairs=402274 cur=1.429528558575 best=1.429528558575 T=1.0e+6
+  anneal iter=1200000 accepted=808684 pairs=419718 cur=1.429528558575 best=1.429528558575 T=9.0e+5
+  anneal iter=1250000 accepted=842386 pairs=437234 cur=1.429528558575 best=1.429528558575 T=7.8e+5
+  anneal iter=1300000 accepted=876131 pairs=454728 cur=1.429528558575 best=1.429528558575 T=6.7e+5
+  anneal iter=1350000 accepted=909790 pairs=472100 cur=1.429528558575 best=1.429528558575 T=5.8e+5
+  anneal iter=1400000 accepted=943294 pairs=489569 cur=1.429528558575 best=1.429528558575 T=5.1e+5
+  anneal iter=1450000 accepted=976860 pairs=507155 cur=1.429528558575 best=1.429528558575 T=4.4e+5
+  anneal iter=1500000 accepted=1010653 pairs=524649 cur=1.429528558575 best=1.429528558575 T=3.8e+5
+  anneal iter=1550000 accepted=1044244 pairs=542131 cur=1.429528558575 best=1.429528558575 T=3.3e+5
+  anneal iter=1650000 accepted=1111773 pairs=577009 cur=1.429528558575 best=1.429528558575 T=2.5e+5
+  anneal iter=1700000 accepted=1145366 pairs=594310 cur=1.429528558575 best=1.429528558575 T=2.1e+5
+  anneal iter=1800000 accepted=1212558 pairs=629397 cur=1.429528558575 best=1.429528558575 T=1.6e+5
+  anneal iter=1850000 accepted=1246214 pairs=647040 cur=1.429528558575 best=1.429528558575 T=1.4e+5
+  anneal iter=1900000 accepted=1279887 pairs=664467 cur=1.429528558575 best=1.429528558575 T=1.2e+5
+  anneal iter=2000000 accepted=1346398 pairs=699408 cur=1.429528558575 best=1.429528558575 T=8.9e+4
+  anneal done: iters=2038099 accepted=1371864 pairMoves=712724 best=score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  hillclimb pass 1: best=score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  anneal+hillclimb FINAL: score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678 (full-eval confirmed)
+  *** ABOVE INCUMBENT — saved rounds/r18-best.json + rounds/r18-best-strategy.ts (grade-local confirmation required)
+cleanbest: 748 entries -> 70 entries (678 inert removed)
+  before: score=1.429528558575 final=1.437163458932 ddPpm=5312
+  after:  score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70
+  saved rounds/r18-best-clean.json + rounds/r18-best-clean-strategy.ts
+  DIFF vs incumbent (cleaned best):
+    + step25 ETH sell 90
+    + step33 RAY sell 45
+    + step58 RAY sell 80
+    + step65 RAY sell 55
+    + step77 RAY sell 80
+    + step95 RAY sell 55
+    + step130 RAY sell 30
+    + step139 RAY sell 20
+    + step146 RAY sell 65
+    ~ step147 RAY buy 78 -> 80
+    ~ step148 RAY buy 22 -> 20
+    + step156 RAY sell 75
+    + step165 RAY sell 45
+    + step180 RAY sell 70
+    + step195 RAY sell 65
+    + step209 RAY sell 70
+    + step220 ETH sell 85
+    + step259 ETH sell 85
+    + step262 RAY sell 40
+    + step270 SOL sell 65
+    + step278 RAY sell 100
+    + step285 SOL sell 75
+    + step286 ETH sell 75
+    - step67 RAY sell 70
+    - step90 RAY sell 45
+    - step109 RAY sell 70
+    - step134 RAY sell 22
+    - step172 RAY sell 90
+    - step188 RAY sell 100
+    - step196 RAY sell 64
+    - step213 ETH sell 70
+    - step215 RAY sell 100
+    - step247 ETH sell 25
+    - step269 RAY sell 100
+    - step275 SOL sell 100
+    - step282 ETH sell 64
+    - step284 SOL sell 100
+    - step286 RAY sell 50
+R18 GRADE-LOCAL CONFIRMED: candidate (cleaned) score=1429528558575 pBTC final=1437163458932 dd=5312, 70 trades, 0 rejected, L1 regrade byte-identical — matches fastEval to the pico. Control: incumbent grade-local=1429517790255 = fastEval exactly. Evaluator differentially verified on both schedules. Candidate = +10768320 pico (+0.000010768320) over incumbent; rank-1 is 1429528558583 — gap now 8 pico. One more low-temp anneal seeded from the cleaned best to hunt the last 8 pico.
+ATTACK B: anneal seed=rounds/r18-best-clean.json rng=777 start score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=0
+  anneal iter=50000 accepted=34157 pairs=17447 cur=1.429528558575 best=1.429528558575 T=2.5e+7
+  anneal iter=100000 accepted=67999 pairs=34883 cur=1.429476249463 best=1.429528558575 T=2.1e+7
+  anneal iter=150000 accepted=101814 pairs=52495 cur=1.429528558575 best=1.429528558575 T=1.8e+7
+  anneal iter=300000 accepted=196783 pairs=105072 cur=1.429528558575 best=1.429528558575 T=1.1e+7
+  anneal iter=450000 accepted=297295 pairs=157539 cur=1.429528558575 best=1.429528558575 T=6.4e+6
+  anneal iter=550000 accepted=364635 pairs=192538 cur=1.429528558575 best=1.429528558575 T=4.5e+6
+  anneal iter=600000 accepted=398126 pairs=209958 cur=1.429528558575 best=1.429528558575 T=3.8e+6
+  anneal iter=700000 accepted=465249 pairs=244882 cur=1.429528558575 best=1.429528558575 T=2.7e+6
+  anneal iter=750000 accepted=498830 pairs=262316 cur=1.429528558575 best=1.429528558575 T=2.2e+6
+  anneal iter=800000 accepted=532313 pairs=279975 cur=1.429528558575 best=1.429528558575 T=1.9e+6
+  anneal iter=850000 accepted=566107 pairs=297506 cur=1.429528558575 best=1.429528558575 T=1.6e+6
+  anneal iter=900000 accepted=599697 pairs=315165 cur=1.429528558575 best=1.429528558575 T=1.3e+6
+  anneal iter=950000 accepted=633196 pairs=332645 cur=1.429528558575 best=1.429528558575 T=1.1e+6
+  anneal iter=1000000 accepted=666874 pairs=350065 cur=1.429528558575 best=1.429528558575 T=9.2e+5
+  anneal iter=1100000 accepted=716830 pairs=385015 cur=1.429528558575 best=1.429528558575 T=7.0e+5
+  anneal iter=1150000 accepted=750577 pairs=402632 cur=1.429528558575 best=1.429528558575 T=5.9e+5
+  anneal iter=1200000 accepted=784190 pairs=420024 cur=1.429528558575 best=1.429528558575 T=4.9e+5
+  anneal iter=1250000 accepted=818016 pairs=437527 cur=1.429528558575 best=1.429528558575 T=4.1e+5
+  anneal iter=1300000 accepted=851794 pairs=455065 cur=1.429528558575 best=1.429528558575 T=3.5e+5
+  anneal iter=1350000 accepted=885408 pairs=472591 cur=1.429528558575 best=1.429528558575 T=2.9e+5
+  anneal iter=1400000 accepted=919153 pairs=490001 cur=1.429528558575 best=1.429528558575 T=2.4e+5
+  anneal new best @iter 1488561: score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  anneal iter=1500000 accepted=986671 pairs=524933 cur=1.429528558575 best=1.429528558576 T=1.7e+5
+  anneal iter=1550000 accepted=1020111 pairs=542225 cur=1.429528558575 best=1.429528558576 T=1.4e+5
+  anneal iter=1700000 accepted=1121011 pairs=594863 cur=1.429528558575 best=1.429528558576 T=8.5e+4
+  anneal done: iters=1716013 accepted=1131715 pairMoves=600408 best=score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  hillclimb pass 1: best=score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674
+  anneal+hillclimb FINAL: score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69 (ETH 11, SOL 6, RAY 52) fees=0.169496693434 rejected=674 (full-eval confirmed)
+  *** ABOVE INCUMBENT — saved rounds/r18-best.json + rounds/r18-best-strategy.ts (grade-local confirmation required)
+cleanbest: 743 entries -> 69 entries (674 inert removed)
+  before: score=1.429528558576 final=1.437163458933 ddPpm=5312
+  after:  score=1.429528558576 final=1.437163458933 ddPpm=5312 trades=69
+  saved rounds/r18-best-clean.json + rounds/r18-best-clean-strategy.ts
+  DIFF vs incumbent (cleaned best):
+    + step25 ETH sell 25
+    + step33 RAY sell 70
+    + step58 RAY sell 75
+    + step65 RAY sell 75
+    + step77 RAY sell 30
+    + step95 RAY sell 20
+    + step130 RAY sell 100
+    + step139 RAY sell 85
+    + step146 RAY sell 65
+    ~ step147 RAY buy 78 -> 80
+    ~ step148 RAY buy 22 -> 20
+    + step156 RAY sell 65
+    + step165 RAY sell 40
+    + step180 RAY sell 20
+    + step195 RAY sell 80
+    + step209 RAY sell 100
+    + step259 RAY sell 30
+    + step260 ETH sell 30
+    + step269 SOL sell 20
+    + step277 RAY sell 30
+    + step286 ETH sell 70
+    + step286 SOL sell 20
+    - step67 RAY sell 70
+    - step90 RAY sell 45
+    - step109 RAY sell 70
+    - step134 RAY sell 22
+    - step172 RAY sell 90
+    - step188 RAY sell 100
+    - step196 RAY sell 64
+    - step213 ETH sell 70
+    - step215 RAY sell 100
+    - step247 ETH sell 25
+    - step269 RAY sell 100
+    - step275 SOL sell 100
+    - step282 ETH sell 64
+    - step284 SOL sell 100
+    - step286 RAY sell 50
+R18 FINAL SUMMARY (2026-12-06, subagent r18-builder):
+- ATTACK A (exact constrained-DD Pareto DP, BigInt): caps 5312 (x3 configs: 3,088,625 + 11,168,014 + 119,431,732 transitions), 5320 (3,087,670), 5304 (3,103,727) — total DP transitions 139,879,768. ALL configs converge to best 1.429101006329 (final 1.436733623194, DD 5312, 48 trades) < incumbent. Cap 5304 best 1.427618118260 @ DD 5269. Rank-1 NOT reproduced by DP. Diagnosis: incumbent survives in DP space only as dust-twins (step-67 sell is a dust exit); within-5%-bucket dominance is not score-sound for this objective — the incumbent's edge sits in the pruning shadow.
+- ATTACK B (global partial-sizing annealing, DD<=5312 hard, segments 0-225 + 259-286, pair moves 35%): run1 seed=incumbent rng=12345, 2,038,099 iters (+712,724 pair moves counted within) -> best 1.429528558575 (final 1.437163458932, 70 trades) found @iter 13,520. Run2 seed=run1-cleaned rng=777, 1,716,013 iters -> best 1.429528558576 (final 1.437163458933, 69 trades) @iter 1,488,561. Total anneal iters 3,754,112.
+- BEST OVERALL: 1.429528558576 — fastEval AND kit grade-local AGREE EXACTLY (1429528558576 pBTC, final 1437163458933, DD 5312 ppm, 69 trades ETH 11 / SOL 6 / RAY 52, 0 rejected, L1 regrade byte-identical). Control: incumbent grade-local 1429517790255 = fastEval. Gain vs incumbent: +10,768,321 pico (+0.000010768321). Gap to rank-1 (1.429528558583): 7 pico — NOT an exact reproduction, but the leaders' basin (DD 5312 at final ~1.4371624, as predicted) is confirmed reached.
+- FILES: rounds/r18-best-clean.json + rounds/r18-best-clean-strategy.ts (69 orders, cleaned of 674 provably inert junk decisions, trajectory-identical), rounds/r18-best.json (raw run2), rounds/r18-best-run1*.json (run1 backups), grade candidate dir rounds/grade-r18best/, grade outputs rounds/r18-gradelocal-{best,best2,incumbent}.out, full log rounds/r18.log.
+- NOT SUBMITTED (per instructions). strategy.ts in bot root untouched.

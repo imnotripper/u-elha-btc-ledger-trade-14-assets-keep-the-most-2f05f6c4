@@ -1,0 +1,2 @@
+score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 evals=30441234 elapsed=3175s
+beats_incumbent=no beats_rank1=no gate_cleared=no source=final

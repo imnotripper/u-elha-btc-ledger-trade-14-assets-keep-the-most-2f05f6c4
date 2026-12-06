@@ -1,0 +1,28 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+ATTACK A: exact constrained-DD Pareto DP — cap=5320ppm grid=20/30/40/50/60/70/80/90/100 frontierCap=24 layerCap=6000 budget=10min
+  dp cap=5320 step 0: kept=4 keys=4 trans=28 cand=28 histPool=5 rss=109MB elapsed=0s
+  dp cap=5320 step 24: kept=186 keys=14 trans=127211 cand=57823 histPool=2461 rss=189MB elapsed=1s
+  dp cap=5320 step 48: kept=236 keys=10 trans=372120 cand=187411 histPool=6947 rss=255MB elapsed=1s
+  dp cap=5320 step 72: kept=228 keys=10 trans=648685 cand=357449 histPool=12008 rss=257MB elapsed=2s
+  dp cap=5320 step 96: kept=140 keys=6 trans=889546 cand=485837 histPool=16279 rss=257MB elapsed=3s
+  dp cap=5320 step 120: kept=254 keys=16 trans=1140869 cand=615897 histPool=20969 rss=258MB elapsed=3s
+  dp cap=5320 step 144: kept=194 keys=10 trans=1392633 cand=747439 histPool=25490 rss=259MB elapsed=4s
+  dp cap=5320 step 168: kept=240 keys=10 trans=1648398 cand=885202 histPool=30200 rss=259MB elapsed=4s
+  dp cap=5320 step 192: kept=192 keys=8 trans=1905648 cand=1020756 histPool=34846 rss=260MB elapsed=5s
+  dp cap=5320 step 216: kept=144 keys=6 trans=2187796 cand=1207824 histPool=39985 rss=262MB elapsed=6s
+  dp cap=5320 step 240: kept=238 keys=14 trans=2496401 cand=1439244 histPool=45807 rss=263MB elapsed=7s
+  dp cap=5320 step 264: kept=220 keys=14 trans=2818780 cand=1693442 histPool=51797 rss=282MB elapsed=8s
+  dp cap=5320 step 287: kept=242 keys=14 trans=3087670 cand=1880683 histPool=56769 rss=285MB elapsed=9s
+  transitions=3087670 candidates=1880683 preTrunc=320292 layers kept: first=1 mid=184 last=242 max=336
+  cap=5320 BEST: score=1.429101006329 final=1.436733623194 ddPpm=5312
+  reconstructed schedule check via fastEval: score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0
+  saved rounds/r18-dp-cap5320.json (48 decisions)

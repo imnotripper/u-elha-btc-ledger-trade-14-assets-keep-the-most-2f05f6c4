@@ -1,0 +1,12 @@
+incumbent strategy.ts: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  incumbent OK (1429517790255)
+rounds/r4-best.json:   score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  r4-best OK (1429517790255)
+rounds/r10-best.json:   score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  r10-best OK (1429339727780 = true engine score)
+dp seed (dpSeed noise=0, feeMult=1): final=1.437271942784 decisions=48
+  dp seed OK (1437271942784 = DP seed final, engine-exact)
+V[0][cash] (backward DP table): 1.437271942582 target=1.437271942784 delta=-202 pico
+  V[0][cash] model delta — the table is exact under the DP model; the pico-exact engine identity is the dp-seed line above (see rounds/beam14-build-note.md)
+beam: width=4000 steps=288 minPerBucket=8 pctGrid=17
+  beam step 24/288: 27147 states, best projected-score proxy=1.435504829412

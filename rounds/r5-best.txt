@@ -1,0 +1,1 @@
+score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=7879217 elapsed=1150s

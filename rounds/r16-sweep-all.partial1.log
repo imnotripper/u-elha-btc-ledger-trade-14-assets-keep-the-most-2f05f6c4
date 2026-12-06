@@ -1,0 +1,126 @@
+round 16 sweepall: K=5000 per (layer,state); final window [1.4365, 1.437272]
+incumbent: score=1.429517790255 final=1.437152633099 ddPpm=5312 | rank1=1.429528558583
+enumerated 20000 complete DP paths (terminal candidates) in 2.6s
+DP top-1 engine: score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 (bound target final=1.437271942784)
+paths with DP final in window: 112 (DP top-1 final=1.437271942836)
+true-scored 112 paths | evals so far: full=113
+raw DP paths above incumbent: 0
+  note: schedule holds >1 asset at 238 steps (largest position used for distance)
+selection replicated: 10 picks
+  pick 1: raw score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 distFromIncumbent=109 steps | matches r15 log: yes
+  pick 2: raw score=1.427209979345 final=1.436541750215 ddPpm=6495 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169442116006 rejected=0 distFromIncumbent=99 steps | matches r15 log: yes
+  pick 3: raw score=1.429175506902 final=1.437257432784 ddPpm=5623 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178144338459 rejected=0 distFromIncumbent=109 steps | matches r15 log: yes
+  pick 4: raw score=1.429138865983 final=1.437220584663 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169491029063 rejected=0 distFromIncumbent=111 steps | matches r15 log: yes
+  pick 5: raw score=1.429124438090 final=1.437206075181 ddPpm=5623 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178127282819 rejected=0 distFromIncumbent=111 steps | matches r15 log: yes
+  pick 6: raw score=1.429101006329 final=1.436733623194 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169466847587 rejected=0 distFromIncumbent=110 steps | matches r15 log: yes
+  pick 7: raw score=1.429086578818 final=1.436719118627 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178100175194 rejected=0 distFromIncumbent=110 steps | matches r15 log: yes
+  pick 8: raw score=1.429069477308 final=1.437150803598 ddPpm=5623 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160904130026 rejected=0 distFromIncumbent=111 steps | matches r15 log: yes
+  pick 9: raw score=1.429055050116 final=1.437136294821 ddPpm=5623 trades=47 (ETH 6, SOL 4, RAY 37) fees=0.169539964468 rejected=0 distFromIncumbent=111 steps | matches r15 log: yes
+  pick 10: raw score=1.429049940181 final=1.436682284309 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169450106830 rejected=0 distFromIncumbent=112 steps | matches r15 log: yes
+remaining paths to polish: 102 (expect 102)
+[seed1] (scored rank 10/112) raw: score=1.429035513187 final=1.436667780262 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178083125941 rejected=0 dpFinal=1.436667780313 | worst DD window: curve 240 -> 242 (steps 239 -> 241) ddPpm=5312 | final>=1.4372: no | dip outside 240-242: no
+  [seed1] sweep start: score=1.429035513187 final=1.436667780262 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178083125941 rejected=0
+  [seed1] sweep final: score=1.429278692014 final=1.436944230190 ddPpm=5334 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170456470742 rejected=1
+  [seed1] lns start: score=1.429278692014 final=1.436944230190 ddPpm=5334 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170456470742 rejected=1
+  [seed1] lns pass 1 done: score=1.429281577882 final=1.436947131535 ddPpm=5334 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168729548626 rejected=1 elapsed=5s
+  [seed1] lns pass 2 done: score=1.429281577882 final=1.436947131535 ddPpm=5334 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168729548626 rejected=1 elapsed=12s
+  [seed1] lns final: score=1.429281577882 final=1.436947131535 ddPpm=5334 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168729548626 rejected=1
+  [seed1] polished best: score=1.429281577882 final=1.436947131535 ddPpm=5334 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168729548626 rejected=1 | beats incumbent: no | beats rank1: no
+  [seed1] progress: 1/102 seeds polished | elapsed=17s
+[seed2] (scored rank 11/112) raw: score=1.428980555824 final=1.436612529380 ddPpm=5312 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160866423953 rejected=0 dpFinal=1.436612529430 | worst DD window: curve 240 -> 242 (steps 239 -> 241) ddPpm=5312 | final>=1.4372: no | dip outside 240-242: no
+  [seed2] sweep start: score=1.428980555824 final=1.436612529380 ddPpm=5312 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160866423953 rejected=0
+  [seed2] sweep final: score=1.429212182280 final=1.436877363749 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160144283377 rejected=1
+  [seed2] lns start: score=1.429212182280 final=1.436877363749 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160144283377 rejected=1
+  [seed2] lns pass 1 done: score=1.429212182280 final=1.436877363749 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160144283377 rejected=1 elapsed=5s
+  [seed2] lns final: score=1.429212182280 final=1.436877363749 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160144283377 rejected=1
+  [seed2] polished best: score=1.429212182280 final=1.436877363749 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160144283377 rejected=1 | beats incumbent: no | beats rank1: no
+  [seed2] progress: 2/102 seeds polished | elapsed=25s
+[seed3] (scored rank 12/112) raw: score=1.428966129529 final=1.436598026036 ddPpm=5312 trades=47 (ETH 6, SOL 4, RAY 37) fees=0.169499023908 rejected=0 dpFinal=1.436598026087 | worst DD window: curve 240 -> 242 (steps 239 -> 241) ddPpm=5312 | final>=1.4372: no | dip outside 240-242: no
+  [seed3] sweep start: score=1.428966129529 final=1.436598026036 ddPpm=5312 trades=47 (ETH 6, SOL 4, RAY 37) fees=0.169499023908 rejected=0
+  [seed3] sweep final: score=1.429216371413 final=1.436849604424 ddPpm=5312 trades=48 (ETH 6, SOL 4, RAY 38) fees=0.161802014805 rejected=1
+  [seed3] lns start: score=1.429216371413 final=1.436849604424 ddPpm=5312 trades=48 (ETH 6, SOL 4, RAY 38) fees=0.161802014805 rejected=1
+  [seed3] lns pass 1 done: score=1.429219257156 final=1.436852505579 ddPpm=5312 trades=47 (ETH 7, SOL 4, RAY 36) fees=0.160075206410 rejected=2 elapsed=5s
+  [seed3] lns pass 2 done: score=1.429219257156 final=1.436852505579 ddPpm=5312 trades=47 (ETH 7, SOL 4, RAY 36) fees=0.160075206410 rejected=2 elapsed=10s
+  [seed3] lns final: score=1.429219257156 final=1.436852505579 ddPpm=5312 trades=47 (ETH 7, SOL 4, RAY 36) fees=0.160075206410 rejected=2
+  [seed3] polished best: score=1.429219257156 final=1.436852505579 ddPpm=5312 trades=47 (ETH 7, SOL 4, RAY 36) fees=0.160075206410 rejected=2 | beats incumbent: no | beats rank1: no
+  [seed3] progress: 3/102 seeds polished | elapsed=38s
+[seed4] (scored rank 13/112) raw: score=1.428928451719 final=1.437008980515 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169491514937 rejected=0 dpFinal=1.437008980564 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed4] sweep start: score=1.428928451719 final=1.437008980515 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169491514937 rejected=0
+  [seed4] sweep final: score=1.429078216779 final=1.436710711927 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168660808910 rejected=0
+  [seed4] lns start: score=1.429078216779 final=1.436710711927 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168660808910 rejected=0
+  [seed4] lns pass 1 done: score=1.429167130519 final=1.436800100543 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168666336553 rejected=0 elapsed=5s
+  [seed4] lns pass 2 done: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 elapsed=10s
+  [seed4] lns pass 3 done: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 elapsed=15s
+  [seed4] lns final: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0
+  [seed4] polished best: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed4] progress: 4/102 seeds polished | elapsed=54s
+[seed5] (scored rank 14/112) raw: score=1.428914025949 final=1.436994473168 ddPpm=5623 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178126497165 rejected=0 dpFinal=1.436994473219 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed5] sweep start: score=1.428914025949 final=1.436994473168 ddPpm=5623 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.178126497165 rejected=0
+  [seed5] sweep final: score=1.429075331322 final=1.436707811059 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170387446898 rejected=0
+  [seed5] lns start: score=1.429075331322 final=1.436707811059 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170387446898 rejected=0
+  [seed5] lns pass 1 done: score=1.429167130519 final=1.436800100543 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168666336553 rejected=0 elapsed=5s
+  [seed5] lns pass 2 done: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 elapsed=10s
+  [seed5] lns pass 3 done: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 elapsed=15s
+  [seed5] lns final: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0
+  [seed5] polished best: score=1.429287425580 final=1.436921038081 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168673815131 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed5] progress: 5/102 seeds polished | elapsed=71s
+[seed6] (scored rank 15/112) raw: score=1.428899285198 final=1.436979649059 ddPpm=5623 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.169501731488 rejected=0 dpFinal=1.436979649111 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed6] sweep start: score=1.428899285198 final=1.436979649059 ddPpm=5623 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.169501731488 rejected=0
+  [seed6] sweep final: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0
+  [seed6] lns start: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0
+  [seed6] lns pass 1 done: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0 elapsed=5s
+  [seed6] lns final: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0
+  [seed6] polished best: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed6] progress: 6/102 seeds polished | elapsed=78s
+[seed7] (scored rank 16/112) raw: score=1.428884859723 final=1.436965142008 ddPpm=5623 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.178136537464 rejected=0 dpFinal=1.436965142062 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed7] sweep start: score=1.428884859723 final=1.436965142008 ddPpm=5623 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.178136537464 rejected=0
+  [seed7] sweep final: score=1.429039087787 final=1.436703340912 ddPpm=5334 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.170466881632 rejected=0
+  [seed7] lns start: score=1.429039087787 final=1.436703340912 ddPpm=5334 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.170466881632 rejected=0
+  [seed7] lns pass 1 done: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0 elapsed=5s
+  [seed7] lns pass 2 done: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0 elapsed=10s
+  [seed7] lns final: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0
+  [seed7] polished best: score=1.429041973172 final=1.436706241772 ddPpm=5334 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.168740249016 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed7] progress: 7/102 seeds polished | elapsed=89s
+[seed8] (scored rank 17/112) raw: score=1.428877391737 final=1.436957631791 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169474770973 rejected=0 dpFinal=1.436957631840 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed8] sweep start: score=1.428877391737 final=1.436957631791 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169474770973 rejected=0
+  [seed8] sweep final: score=1.429027151446 final=1.436659373861 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168644068420 rejected=0
+  [seed8] lns start: score=1.429027151446 final=1.436659373861 ddPpm=5312 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.168644068420 rejected=0
+  [seed8] lns pass 1 done: score=1.429116062007 final=1.436748759282 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168649595022 rejected=0 elapsed=5s
+  [seed8] lns pass 2 done: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 elapsed=10s
+  [seed8] lns pass 3 done: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 elapsed=15s
+  [seed8] lns final: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0
+  [seed8] polished best: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed8] progress: 8/102 seeds polished | elapsed=105s
+[seed9] (scored rank 18/112) raw: score=1.428877391737 final=1.436957631791 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169474770973 rejected=1 dpFinal=1.436943125013 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed9] sweep start: score=1.428877391737 final=1.436957631791 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169474770973 rejected=1
+  [seed9] sweep final: score=1.429024266091 final=1.436656473096 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170370644710 rejected=0
+  [seed9] lns start: score=1.429024266091 final=1.436656473096 ddPpm=5312 trades=49 (ETH 8, SOL 4, RAY 37) fees=0.170370644710 rejected=0
+  [seed9] lns pass 1 done: score=1.429116062007 final=1.436748759282 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168649595022 rejected=0 elapsed=5s
+  [seed9] lns pass 2 done: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 elapsed=10s
+  [seed9] lns pass 3 done: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 elapsed=15s
+  [seed9] lns final: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0
+  [seed9] polished best: score=1.429236352769 final=1.436869692498 ddPpm=5312 trades=50 (ETH 8, SOL 4, RAY 38) fees=0.168657072190 rejected=0 | beats incumbent: no | beats rank1: no
+  [seed9] progress: 9/102 seeds polished | elapsed=122s
+[seed10] (scored rank 19/112) raw: score=1.428848226257 final=1.436928301382 ddPpm=5623 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.169484987864 rejected=0 dpFinal=1.436928301434 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed10] sweep start: score=1.428848226257 final=1.436928301382 ddPpm=5623 trades=48 (ETH 8, SOL 6, RAY 34) fees=0.169484987864 rejected=0
+  [seed10] sweep final: score=1.428997982916 final=1.436630049546 ddPpm=5312 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.168654283188 rejected=0
+  [seed10] lns start: score=1.428997982916 final=1.436630049546 ddPpm=5312 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.168654283188 rejected=0
+  [seed10] lns pass 1 done: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 elapsed=5s
+  [seed10] lns pass 2 done: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 elapsed=10s
+  [seed10] lns final: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1
+  [seed10] polished best: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 | beats incumbent: no | beats rank1: no
+  [seed10] progress: 10/102 seeds polished | elapsed=134s
+[seed11] (scored rank 20/112) raw: score=1.428833801298 final=1.436913794850 ddPpm=5623 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.178119485292 rejected=0 dpFinal=1.436913794903 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed11] sweep start: score=1.428833801298 final=1.436913794850 ddPpm=5623 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.178119485292 rejected=0
+  [seed11] sweep final: score=1.428988023853 final=1.436652003111 ddPpm=5334 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.170450079496 rejected=0
+  [seed11] lns start: score=1.428988023853 final=1.436652003111 ddPpm=5334 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.170450079496 rejected=0
+  [seed11] lns pass 1 done: score=1.428990909134 final=1.436654903865 ddPpm=5334 trades=49 (ETH 8, SOL 6, RAY 35) fees=0.168723508579 rejected=0 elapsed=5s
+  [seed11] lns pass 2 done: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 elapsed=10s
+  [seed11] lns pass 3 done: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 elapsed=15s
+  [seed11] lns final: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1
+  [seed11] polished best: score=1.428997982917 final=1.436630049547 ddPpm=5312 trades=49 (ETH 9, SOL 6, RAY 34) fees=0.168654283188 rejected=1 | beats incumbent: no | beats rank1: no
+  [seed11] progress: 11/102 seeds polished | elapsed=150s
+[seed12] (scored rank 21/112) raw: score=1.428831629634 final=1.436911610905 ddPpm=5623 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.161596497558 rejected=0 dpFinal=1.436911610954 | worst DD window: curve 146 -> 149 (steps 145 -> 148) ddPpm=5623 | final>=1.4372: no | dip outside 240-242: YES
+  [seed12] sweep start: score=1.428831629634 final=1.436911610905 ddPpm=5623 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.161596497558 rejected=0
+  [seed12] sweep final: score=1.428974310852 final=1.436638216564 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160836519178 rejected=0
+  [seed12] lns start: score=1.428974310852 final=1.436638216564 ddPpm=5334 trades=46 (ETH 6, SOL 4, RAY 36) fees=0.160836519178 rejected=0

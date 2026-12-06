@@ -1,0 +1,29 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+DEBUG67 boundary: btc=1043677044947 qty=[4,0,862] pA=[] pSide=[] pSpend=[] pQty=[] latest=[27781592166,1208189697,22424427]
+DEBUG67 postfill: btc=1043677044947 qty=[4,0,862] opens=[27782513551,1208229768,22424427] menuSize=61 hasSell70RAY=false
+DIAG step 67->68: inMenu=false repro=true exactSurvivor=false dominatedByKept=false sameKeyKept=0 layerSize=332 incAction=[{"a":2,"act":2,"pct":70}]
+DIAG step 68->69: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=276 incAction=[{"a":2,"act":1,"pct":100}]
+   dominator: btc=1.043677044947 qty=[4,0,862] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=1.043677044947 qty=[4,0,0] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 69->70: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=331 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 70->71: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=311 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.046817497441 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.046817497441 worst=1.001900417587/1.007207697566
+DIAG step 71->72: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=40 layerSize=361 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG step 72->73: inMenu=true repro=true exactSurvivor=false dominatedByKept=true sameKeyKept=36 layerSize=321 incAction=[]
+   dominator: btc=0.000000000000 qty=[4,0,46535543479897009] peak=1.048317077288 worst=1.001900417587/1.007207697566
+   incumbent: btc=0.000000000000 qty=[4,0,46535543479896147] peak=1.048317077288 worst=1.001900417587/1.007207697566
+DIAG done

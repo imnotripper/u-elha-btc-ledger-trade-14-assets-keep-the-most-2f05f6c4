@@ -1,0 +1,843 @@
+incumbent strategy.ts: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  incumbent OK (1429517790255)
+rounds/r4-best.json:   score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  r4-best OK (1429517790255)
+PHASE 0 — fresh-lineage seeds (no incumbent anywhere)
+  seed dp-exact: score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 decisions=48
+  ** round-10 best [seed:dp-exact]: score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 evals=1 elapsed=25s
+  ** round-10 SCORE best [seed:dp-exact]: score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0 evals=1 elapsed=25s
+  seed dp-noise0: score=1.288526822151 final=1.309292688024 ddPpm=15860 trades=99 (ETH 28, SOL 16, RAY 55) fees=0.325570240421 rejected=0 decisions=99
+  seed dp-noise1: score=1.358312683363 final=1.374603647781 ddPpm=11851 trades=22 (ETH 2, SOL 4, RAY 16) fees=0.076354162590 rejected=0 decisions=22
+  seed dp-noise2: score=0.989642000356 final=1.074437868612 ddPpm=78921 trades=91 (ETH 32, SOL 30, RAY 29) fees=0.269887048225 rejected=0 decisions=91
+  seed dp-noise3: score=1.146757313866 final=1.193220963690 ddPpm=38939 trades=40 (ETH 12, SOL 10, RAY 18) fees=0.125883477799 rejected=0 decisions=40
+  seed dp-noise4: score=0.656210879073 final=0.839961839199 ddPpm=218761 trades=138 (ETH 35, SOL 57, RAY 46) fees=0.359599211639 rejected=3 decisions=141
+  seed dp-noise5: score=0.496926078106 final=0.709823366545 ddPpm=299929 trades=152 (ETH 56, SOL 50, RAY 46) fees=0.360526647071 rejected=13 decisions=165
+  seed pack-strict-a: score=1.157665800416 final=1.215118389208 ddPpm=47281 trades=8 (ETH 2, SOL 4, RAY 2) fees=0.026708885664 rejected=0 decisions=8
+  seed pack-strict-b: score=1.157665800416 final=1.215118389208 ddPpm=47281 trades=8 (ETH 2, SOL 4, RAY 2) fees=0.026708885664 rejected=0 decisions=8
+  seed pack-strict-c: score=1.136716723646 final=1.193129652553 ddPpm=47281 trades=6 (ETH 2, SOL 2, RAY 2) fees=0.019461529764 rejected=0 decisions=6
+  seed pack-overlap-a: score=1.122876561722 final=1.178602631666 ddPpm=47281 trades=16 (ETH 6, SOL 4, RAY 6) fees=0.024074374851 rejected=24 decisions=40
+  seed pack-overlap-b: score=1.100639210311 final=1.155261685930 ddPpm=47281 trades=14 (ETH 4, SOL 2, RAY 8) fees=0.024611054428 rejected=16 decisions=30
+  seed pack-overlap-c: score=1.105518420011 final=1.160383040840 ddPpm=47281 trades=16 (ETH 4, SOL 4, RAY 8) fees=0.026759929874 rejected=16 decisions=32
+  seed pack-overlap-d: score=1.105518420011 final=1.160383040840 ddPpm=47281 trades=16 (ETH 4, SOL 4, RAY 8) fees=0.026759929874 rejected=12 decisions=28
+  seed rand-sprinter-a: score=0.913035746519 final=0.988030569468 ddPpm=75903 trades=35 (ETH 6, SOL 11, RAY 18) fees=0.071145145529 rejected=15 decisions=50
+  seed rand-sprinter-b: score=0.949853407744 final=0.984701522666 ddPpm=35389 trades=22 (ETH 2, SOL 7, RAY 13) fees=0.042055146080 rejected=12 decisions=34
+  seed rand-swing-a: score=0.898099889062 final=0.956413829172 ddPpm=60971 trades=21 (ETH 2, SOL 9, RAY 10) fees=0.035517222728 rejected=25 decisions=46
+  seed rand-swing-b: score=1.065600473085 final=1.093031658676 ddPpm=25096 trades=25 (ETH 13, SOL 4, RAY 8) fees=0.041512713063 rejected=41 decisions=66
+  seed rand-marathon-a: score=0.987513167192 final=1.013367510635 ddPpm=25513 trades=9 (ETH 3, SOL 0, RAY 6) fees=0.016886797461 rejected=17 decisions=26
+  seed rand-marathon-b: score=0.969064017543 final=1.013054429589 ddPpm=43423 trades=18 (ETH 5, SOL 5, RAY 8) fees=0.033109648627 rejected=40 decisions=58
+  seed rand-mixed-a: score=0.881338586764 final=0.964537648378 ddPpm=86257 trades=29 (ETH 20, SOL 2, RAY 7) fees=0.056317325146 rejected=19 decisions=48
+  seed rand-mixed-b: score=0.922733265617 final=0.979020900377 ddPpm=57493 trades=20 (ETH 9, SOL 3, RAY 8) fees=0.038192137422 rejected=40 decisions=60
+  seed incumbent: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  ** round-10 SCORE best [seed:incumbent]: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 evals=23 elapsed=25s
+  seed r6best: score=1.429451182475 final=1.437085669578 ddPpm=5312 trades=61 (ETH 9, SOL 5, RAY 47) fees=0.160897696547 rejected=0 decisions=61
+  seed r7penalized: score=1.429398197654 final=1.436862722150 ddPpm=5195 trades=65 (ETH 11, SOL 6, RAY 48) fees=0.169151443954 rejected=0 decisions=65
+  memetic start #0: score=1.429189935310 final=1.437271942784 ddPpm=5623 trades=48 (ETH 8, SOL 4, RAY 36) fees=0.169507776092 rejected=0
+  memetic start #1: score=1.429189935308 final=1.437271942782 ddPpm=5623 trades=59 (ETH 10, SOL 6, RAY 43) fees=0.169507776092 rejected=0
+PHASE 1 — memetic GA until 1980s
+  gen 1: best=1.429189935310 median=-9.-212789642444 globalBest=1.429189935310 evals=162373 elapsed=40s
+  gen 2: best=1.429189935310 median=-3.-736872873644 globalBest=1.429189935310 evals=162398 elapsed=40s
+  gen 3: best=1.429189935310 median=-4.-183504152653 globalBest=1.429189935310 evals=162423 elapsed=40s
+  gen 4: best=1.429189935310 median=-1.-925099687098 globalBest=1.429189935310 evals=203600 elapsed=44s
+  ** round-10 best [ga-gen5]: score=1.429571672651 final=1.437206803274 ddPpm=5312 trades=62 (ETH 10, SOL 6, RAY 46) fees=0.169500952682 rejected=0 evals=203625 elapsed=44s
+  ** round-10 SCORE best [ga-gen5]: score=1.429571672651 final=1.437206803274 ddPpm=5312 trades=62 (ETH 10, SOL 6, RAY 46) fees=0.169500952682 rejected=0 evals=203625 elapsed=44s
+  gen 5: best=1.429571672651 median=0.-928720349162 globalBest=1.429571672651 evals=203625 elapsed=44s
+  gen 6: best=1.429571672651 median=-1.-354826431272 globalBest=1.429571672651 evals=203650 elapsed=44s
+  gen 7: best=1.429571672651 median=-3.-863064681749 globalBest=1.429571672651 evals=203675 elapsed=44s
+  ** round-10 best [ga-gen8]: score=1.429571672657 final=1.437206803280 ddPpm=5312 trades=58 (ETH 10, SOL 5, RAY 43) fees=0.169500952682 rejected=3 evals=284764 elapsed=51s
+  ** round-10 SCORE best [ga-gen8]: score=1.429571672657 final=1.437206803280 ddPpm=5312 trades=58 (ETH 10, SOL 5, RAY 43) fees=0.169500952682 rejected=3 evals=284764 elapsed=51s
+  gen 8: best=1.429571672657 median=-4.-117921121510 globalBest=1.429571672657 evals=284764 elapsed=51s
+  gen 9: best=1.429571672657 median=-1.-257383199674 globalBest=1.429571672657 evals=284789 elapsed=51s
+  gen 10: best=1.429571672657 median=0.-369680888418 globalBest=1.429571672657 evals=284814 elapsed=51s
+  gen 11: best=1.429571672657 median=0.156394439175 globalBest=1.429571672657 evals=284839 elapsed=51s
+  gen 12: best=1.429571672657 median=-1.-848625434174 globalBest=1.429571672657 evals=325388 elapsed=55s
+  gen 13: best=1.429571672657 median=-1.-410552990038 globalBest=1.429571672657 evals=325413 elapsed=55s
+  gen 14: best=1.429571672657 median=-2.-111551470788 globalBest=1.429571672657 evals=325438 elapsed=55s
+  gen 15: best=1.429571672657 median=-2.-740946913500 globalBest=1.429571672657 evals=325463 elapsed=55s
+  gen 16: diversity injection
+  gen 16: best=1.429571672657 median=-2.-38722796022 globalBest=1.429571672657 evals=366018 elapsed=58s
+  gen 17: best=1.429571672657 median=-3.-925959399007 globalBest=1.429571672657 evals=366043 elapsed=58s
+  gen 18: best=1.429571672657 median=-2.-331360802092 globalBest=1.429571672657 evals=366068 elapsed=58s
+  gen 19: best=1.429571672657 median=-2.-593055336785 globalBest=1.429571672657 evals=366093 elapsed=58s
+  gen 20: best=1.429571672657 median=-1.-737438846966 globalBest=1.429571672657 evals=406642 elapsed=62s
+  gen 21: best=1.429571672657 median=-1.-325165490035 globalBest=1.429571672657 evals=406667 elapsed=62s
+  gen 22: best=1.429571672657 median=-1.-864438028999 globalBest=1.429571672657 evals=406692 elapsed=62s
+  gen 23: best=1.429571672657 median=-1.-505427426754 globalBest=1.429571672657 evals=406717 elapsed=62s
+  gen 24: diversity injection
+  gen 24: best=1.429571672657 median=-1.-754056680106 globalBest=1.429571672657 evals=447272 elapsed=66s
+  gen 25: best=1.429571672657 median=0.-200554228188 globalBest=1.429571672657 evals=447297 elapsed=66s
+  gen 26: best=1.429571672657 median=-1.-726687889921 globalBest=1.429571672657 evals=447322 elapsed=66s
+  gen 27: best=1.429571672657 median=-3.-643309708957 globalBest=1.429571672657 evals=447347 elapsed=66s
+  gen 28: best=1.429571672657 median=0.-529036255603 globalBest=1.429571672657 evals=487896 elapsed=69s
+  gen 29: best=1.429571672657 median=-2.-462209629146 globalBest=1.429571672657 evals=487921 elapsed=69s
+  gen 30: best=1.429571672657 median=-1.-715145197567 globalBest=1.429571672657 evals=487946 elapsed=69s
+  gen 31: best=1.429571672657 median=-1.-750479479067 globalBest=1.429571672657 evals=487971 elapsed=69s
+  gen 32: diversity injection
+  gen 32: best=1.429571672657 median=-1.-550217089415 globalBest=1.429571672657 evals=528526 elapsed=73s
+  gen 33: best=1.429571672657 median=-1.-312357736097 globalBest=1.429571672657 evals=528551 elapsed=73s
+  gen 34: best=1.429571672657 median=-1.-637257377079 globalBest=1.429571672657 evals=528576 elapsed=73s
+  gen 35: best=1.429571672657 median=-3.-456432876783 globalBest=1.429571672657 evals=528601 elapsed=73s
+  gen 36: best=1.429571672657 median=-2.-20167637845 globalBest=1.429571672657 evals=569150 elapsed=76s
+  gen 37: best=1.429571672657 median=-1.-563777746679 globalBest=1.429571672657 evals=569175 elapsed=76s
+  gen 38: best=1.429571672657 median=-1.-206511771861 globalBest=1.429571672657 evals=569200 elapsed=76s
+  gen 39: best=1.429571672657 median=-1.-944917296236 globalBest=1.429571672657 evals=569225 elapsed=76s
+  gen 40: diversity injection
+  gen 40: best=1.429571672657 median=-2.-551296551839 globalBest=1.429571672657 evals=609780 elapsed=80s
+  gen 41: best=1.429571672657 median=-2.-723374325453 globalBest=1.429571672657 evals=609805 elapsed=80s
+  gen 42: best=1.429571672657 median=-3.-205076156430 globalBest=1.429571672657 evals=609830 elapsed=80s
+  gen 43: best=1.429571672657 median=-2.-294787831059 globalBest=1.429571672657 evals=609855 elapsed=80s
+  gen 44: best=1.429571672657 median=-1.-680628077321 globalBest=1.429571672657 evals=650404 elapsed=84s
+  gen 45: best=1.429571672657 median=-2.-347856684703 globalBest=1.429571672657 evals=650429 elapsed=84s
+  gen 46: best=1.429571672657 median=-3.-189300562382 globalBest=1.429571672657 evals=650454 elapsed=84s
+  gen 47: best=1.429571672657 median=-2.-444815594135 globalBest=1.429571672657 evals=650479 elapsed=84s
+  gen 48: diversity injection
+  gen 48: best=1.429571672657 median=-2.-747318169675 globalBest=1.429571672657 evals=691034 elapsed=87s
+  gen 49: best=1.429571672657 median=-2.-615004319092 globalBest=1.429571672657 evals=691059 elapsed=87s
+  gen 50: best=1.429571672657 median=-1.-985182834747 globalBest=1.429571672657 evals=691084 elapsed=87s
+  gen 51: best=1.429571672657 median=-2.-880856002344 globalBest=1.429571672657 evals=691109 elapsed=87s
+  gen 52: best=1.429571672657 median=-1.-135554481190 globalBest=1.429571672657 evals=731658 elapsed=91s
+  gen 53: best=1.429571672657 median=0.-308190907859 globalBest=1.429571672657 evals=731683 elapsed=91s
+  gen 54: best=1.429571672657 median=-2.0-6148340705 globalBest=1.429571672657 evals=731708 elapsed=91s
+  gen 55: best=1.429571672657 median=-3.-200098993187 globalBest=1.429571672657 evals=731733 elapsed=91s
+  gen 56: diversity injection
+  gen 56: best=1.429571672657 median=-2.-403164493319 globalBest=1.429571672657 evals=772288 elapsed=95s
+  gen 57: best=1.429571672657 median=-1.-221134990772 globalBest=1.429571672657 evals=772313 elapsed=95s
+  gen 58: best=1.429571672657 median=-1.-186215983695 globalBest=1.429571672657 evals=772338 elapsed=95s
+  gen 59: best=1.429571672657 median=-2.-495546086626 globalBest=1.429571672657 evals=772363 elapsed=95s
+  gen 60: best=1.429571672657 median=-3.-538909959459 globalBest=1.429571672657 evals=812912 elapsed=98s
+  gen 61: best=1.429571672657 median=-1.-60643592588 globalBest=1.429571672657 evals=812937 elapsed=98s
+  gen 62: best=1.429571672657 median=0.-509529098637 globalBest=1.429571672657 evals=812962 elapsed=98s
+  gen 63: best=1.429571672657 median=0.-607741101117 globalBest=1.429571672657 evals=812987 elapsed=98s
+  gen 64: diversity injection
+  gen 64: best=1.429571672657 median=0.-187046736037 globalBest=1.429571672657 evals=853542 elapsed=102s
+  gen 65: best=1.429571672657 median=-1.-276404807318 globalBest=1.429571672657 evals=853567 elapsed=102s
+  gen 66: best=1.429571672657 median=-2.-128498015522 globalBest=1.429571672657 evals=853592 elapsed=102s
+  gen 67: best=1.429571672657 median=-3.-343511501723 globalBest=1.429571672657 evals=853617 elapsed=102s
+  gen 68: best=1.429571672657 median=-1.-329205786358 globalBest=1.429571672657 evals=894166 elapsed=105s
+  gen 69: best=1.429571672657 median=-2.-706085741433 globalBest=1.429571672657 evals=894191 elapsed=105s
+  gen 70: best=1.429571672657 median=-1.-411159720918 globalBest=1.429571672657 evals=894216 elapsed=105s
+  gen 71: best=1.429571672657 median=0.-220990302733 globalBest=1.429571672657 evals=894241 elapsed=105s
+  gen 72: diversity injection
+  gen 72: best=1.429571672657 median=0.-455795462611 globalBest=1.429571672657 evals=934796 elapsed=109s
+  gen 73: best=1.429571672657 median=-1.-596237572867 globalBest=1.429571672657 evals=934821 elapsed=109s
+  gen 74: best=1.429571672657 median=-2.-294750593191 globalBest=1.429571672657 evals=934846 elapsed=109s
+  gen 75: best=1.429571672657 median=-2.-439293288380 globalBest=1.429571672657 evals=934871 elapsed=109s
+  gen 76: best=1.429571672657 median=-1.-737699854971 globalBest=1.429571672657 evals=975420 elapsed=113s
+  gen 77: best=1.429571672657 median=-1.0-1519195559 globalBest=1.429571672657 evals=975445 elapsed=113s
+  gen 78: best=1.429571672657 median=-1.-188999389766 globalBest=1.429571672657 evals=975470 elapsed=113s
+  gen 79: best=1.429571672657 median=-2.-572884940760 globalBest=1.429571672657 evals=975495 elapsed=113s
+  gen 80: diversity injection
+  gen 80: best=1.429571672657 median=-2.-892483717719 globalBest=1.429571672657 evals=1016050 elapsed=117s
+  gen 81: best=1.429571672657 median=-1.-783443144893 globalBest=1.429571672657 evals=1016075 elapsed=117s
+  gen 82: best=1.429571672657 median=-2.-324958669178 globalBest=1.429571672657 evals=1016100 elapsed=117s
+  gen 83: best=1.429571672657 median=-1.-884132846361 globalBest=1.429571672657 evals=1016125 elapsed=117s
+  gen 84: best=1.429571672657 median=-3.-247042174194 globalBest=1.429571672657 evals=1056674 elapsed=120s
+  gen 85: best=1.429571672657 median=-2.-285365276669 globalBest=1.429571672657 evals=1056699 elapsed=120s
+  gen 86: best=1.429571672657 median=-1.-466253518460 globalBest=1.429571672657 evals=1056724 elapsed=120s
+  gen 87: best=1.429571672657 median=-2.-435179173356 globalBest=1.429571672657 evals=1056749 elapsed=120s
+  gen 88: diversity injection
+  gen 88: best=1.429571672657 median=-1.-185214325899 globalBest=1.429571672657 evals=1097304 elapsed=124s
+  gen 89: best=1.429571672657 median=-2.-768528380950 globalBest=1.429571672657 evals=1097329 elapsed=124s
+  gen 90: best=1.429571672657 median=-2.-583265252967 globalBest=1.429571672657 evals=1097354 elapsed=124s
+  gen 91: best=1.429571672657 median=-1.-447542947512 globalBest=1.429571672657 evals=1097379 elapsed=124s
+  gen 92: best=1.429571672657 median=0.-465654250727 globalBest=1.429571672657 evals=1137928 elapsed=127s
+  gen 93: best=1.429571672657 median=-1.-705991449259 globalBest=1.429571672657 evals=1137953 elapsed=127s
+  gen 94: best=1.429571672657 median=0.-791577102460 globalBest=1.429571672657 evals=1137978 elapsed=127s
+  gen 95: best=1.429571672657 median=-2.-673691534435 globalBest=1.429571672657 evals=1138003 elapsed=127s
+  gen 96: diversity injection
+  gen 96: best=1.429571672657 median=-2.-818935080962 globalBest=1.429571672657 evals=1178558 elapsed=131s
+  gen 97: best=1.429571672657 median=-1.-844398426834 globalBest=1.429571672657 evals=1178583 elapsed=131s
+  gen 98: best=1.429571672657 median=-1.-893025193729 globalBest=1.429571672657 evals=1178608 elapsed=131s
+  gen 99: best=1.429571672657 median=-3.-407318568400 globalBest=1.429571672657 evals=1178633 elapsed=131s
+  gen 100: best=1.429571672657 median=-1.-730164496073 globalBest=1.429571672657 evals=1219182 elapsed=134s
+  gen 101: best=1.429571672657 median=-1.-55224840800 globalBest=1.429571672657 evals=1219207 elapsed=134s
+  gen 102: best=1.429571672657 median=-1.-436181407336 globalBest=1.429571672657 evals=1219232 elapsed=134s
+  gen 103: best=1.429571672657 median=-1.-500813826456 globalBest=1.429571672657 evals=1219257 elapsed=134s
+  gen 104: diversity injection
+  gen 104: best=1.429571672657 median=-1.-485352915397 globalBest=1.429571672657 evals=1259812 elapsed=138s
+  gen 105: best=1.429571672657 median=0.-948508889037 globalBest=1.429571672657 evals=1259837 elapsed=138s
+  gen 106: best=1.429571672657 median=-2.-711355880174 globalBest=1.429571672657 evals=1259862 elapsed=138s
+  gen 107: best=1.429571672657 median=-3.-930774414972 globalBest=1.429571672657 evals=1259887 elapsed=138s
+  gen 108: best=1.429571672657 median=-2.-603530130328 globalBest=1.429571672657 evals=1300436 elapsed=141s
+  gen 109: best=1.429571672657 median=-1.-710666476565 globalBest=1.429571672657 evals=1300461 elapsed=141s
+  gen 110: best=1.429571672657 median=-1.-399175077878 globalBest=1.429571672657 evals=1300486 elapsed=141s
+  gen 111: best=1.429571672657 median=0.-849935895970 globalBest=1.429571672657 evals=1300511 elapsed=141s
+  gen 112: diversity injection
+  gen 112: best=1.429571672657 median=-1.-518990753736 globalBest=1.429571672657 evals=1341066 elapsed=145s
+  gen 113: best=1.429571672657 median=0.-513214583093 globalBest=1.429571672657 evals=1341091 elapsed=145s
+  gen 114: best=1.429571672657 median=-2.-21529595524 globalBest=1.429571672657 evals=1341116 elapsed=145s
+  gen 115: best=1.429571672657 median=-2.-185024425182 globalBest=1.429571672657 evals=1341141 elapsed=145s
+  gen 116: best=1.429571672657 median=-1.-142928659344 globalBest=1.429571672657 evals=1381690 elapsed=149s
+  gen 117: best=1.429571672657 median=-1.-365409688728 globalBest=1.429571672657 evals=1381715 elapsed=149s
+  gen 118: best=1.429571672657 median=-1.-794719340089 globalBest=1.429571672657 evals=1381740 elapsed=149s
+  gen 119: best=1.429571672657 median=-1.-37377928735 globalBest=1.429571672657 evals=1381765 elapsed=149s
+  gen 120: diversity injection
+  gen 120: best=1.429571672657 median=-3.-288051481598 globalBest=1.429571672657 evals=1422320 elapsed=152s
+  gen 121: best=1.429571672657 median=-2.-54500468659 globalBest=1.429571672657 evals=1422345 elapsed=152s
+  gen 122: best=1.429571672657 median=-4.-105303796553 globalBest=1.429571672657 evals=1422370 elapsed=152s
+  gen 123: best=1.429571672657 median=-2.-285694433353 globalBest=1.429571672657 evals=1422395 elapsed=152s
+  gen 124: best=1.429571672657 median=-1.-443894470088 globalBest=1.429571672657 evals=1462944 elapsed=156s
+  gen 125: best=1.429571672657 median=-2.-391889913688 globalBest=1.429571672657 evals=1462969 elapsed=156s
+  gen 126: best=1.429571672657 median=-1.-387033914092 globalBest=1.429571672657 evals=1462994 elapsed=156s
+  gen 127: best=1.429571672657 median=-2.-640664578343 globalBest=1.429571672657 evals=1463019 elapsed=156s
+  gen 128: diversity injection
+  gen 128: best=1.429571672657 median=-2.-812281586377 globalBest=1.429571672657 evals=1503574 elapsed=159s
+  gen 129: best=1.429571672657 median=-2.-451278442489 globalBest=1.429571672657 evals=1503599 elapsed=159s
+  gen 130: best=1.429571672657 median=0.-867015466879 globalBest=1.429571672657 evals=1503624 elapsed=159s
+  gen 131: best=1.429571672657 median=-1.-216858971810 globalBest=1.429571672657 evals=1503649 elapsed=159s
+  gen 132: best=1.429571672657 median=-3.-247086120440 globalBest=1.429571672657 evals=1544198 elapsed=163s
+  gen 133: best=1.429571672657 median=-2.-884131664126 globalBest=1.429571672657 evals=1544223 elapsed=163s
+  gen 134: best=1.429571672657 median=-1.-80358522062 globalBest=1.429571672657 evals=1544248 elapsed=163s
+  gen 135: best=1.429571672657 median=0.-964931454343 globalBest=1.429571672657 evals=1544273 elapsed=163s
+  gen 136: diversity injection
+  gen 136: best=1.429571672657 median=-1.-865196200088 globalBest=1.429571672657 evals=1584828 elapsed=166s
+  gen 137: best=1.429571672657 median=0.-750226651407 globalBest=1.429571672657 evals=1584853 elapsed=166s
+  gen 138: best=1.429571672657 median=0.-364263430351 globalBest=1.429571672657 evals=1584878 elapsed=166s
+  gen 139: best=1.429571672657 median=-2.-27797586887 globalBest=1.429571672657 evals=1584903 elapsed=166s
+  gen 140: best=1.429571672657 median=0.-735489248708 globalBest=1.429571672657 evals=1625452 elapsed=170s
+  gen 141: best=1.429571672657 median=-1.-997310462507 globalBest=1.429571672657 evals=1625477 elapsed=170s
+  gen 142: best=1.429571672657 median=-2.-866052209020 globalBest=1.429571672657 evals=1625502 elapsed=170s
+  gen 143: best=1.429571672657 median=-3.-942934785485 globalBest=1.429571672657 evals=1625527 elapsed=170s
+  gen 144: diversity injection
+  gen 144: best=1.429571672657 median=-2.-661907872405 globalBest=1.429571672657 evals=1666082 elapsed=173s
+  gen 145: best=1.429571672657 median=0.-929226391369 globalBest=1.429571672657 evals=1666107 elapsed=173s
+  gen 146: best=1.429571672657 median=0.-934473030605 globalBest=1.429571672657 evals=1666132 elapsed=173s
+  gen 147: best=1.429571672657 median=-3.-307473339977 globalBest=1.429571672657 evals=1666157 elapsed=173s
+  gen 148: best=1.429571672657 median=-1.-294543191630 globalBest=1.429571672657 evals=1706706 elapsed=177s
+  gen 149: best=1.429571672657 median=-1.-634802912564 globalBest=1.429571672657 evals=1706731 elapsed=177s
+  gen 150: best=1.429571672657 median=-2.-537975192447 globalBest=1.429571672657 evals=1706756 elapsed=177s
+  gen 151: best=1.429571672657 median=-3.-66319372543 globalBest=1.429571672657 evals=1706781 elapsed=177s
+  gen 152: diversity injection
+  gen 152: best=1.429571672657 median=-1.-590331799269 globalBest=1.429571672657 evals=1747336 elapsed=181s
+  gen 153: best=1.429571672657 median=-1.-702519547179 globalBest=1.429571672657 evals=1747361 elapsed=181s
+  gen 154: best=1.429571672657 median=-1.-345343653667 globalBest=1.429571672657 evals=1747386 elapsed=181s
+  gen 155: best=1.429571672657 median=-1.-947349627938 globalBest=1.429571672657 evals=1747411 elapsed=181s
+  gen 156: best=1.429571672657 median=-1.-652495143881 globalBest=1.429571672657 evals=1787960 elapsed=184s
+  gen 157: best=1.429571672657 median=-1.-643643799835 globalBest=1.429571672657 evals=1787985 elapsed=184s
+  gen 158: best=1.429571672657 median=-1.-491773454954 globalBest=1.429571672657 evals=1788010 elapsed=184s
+  gen 159: best=1.429571672657 median=-1.-37668471895 globalBest=1.429571672657 evals=1788035 elapsed=184s
+  gen 160: diversity injection
+  gen 160: best=1.429571672657 median=-3.-934613002014 globalBest=1.429571672657 evals=1828590 elapsed=188s
+  gen 161: best=1.429571672657 median=-2.-562868715419 globalBest=1.429571672657 evals=1828615 elapsed=188s
+  gen 162: best=1.429571672657 median=0.-879457087023 globalBest=1.429571672657 evals=1828640 elapsed=188s
+  gen 163: best=1.429571672657 median=-2.-760487051432 globalBest=1.429571672657 evals=1828665 elapsed=188s
+  gen 164: best=1.429571672657 median=-3.-721390619793 globalBest=1.429571672657 evals=1869214 elapsed=191s
+  gen 165: best=1.429571672657 median=-1.-724516097673 globalBest=1.429571672657 evals=1869239 elapsed=191s
+  gen 166: best=1.429571672657 median=-3.-716335666510 globalBest=1.429571672657 evals=1869264 elapsed=191s
+  gen 167: best=1.429571672657 median=-1.-805305422636 globalBest=1.429571672657 evals=1869289 elapsed=191s
+  gen 168: diversity injection
+  gen 168: best=1.429571672657 median=0.-783363888212 globalBest=1.429571672657 evals=1909844 elapsed=195s
+  gen 169: best=1.429571672657 median=-1.-797183750178 globalBest=1.429571672657 evals=1909869 elapsed=195s
+  gen 170: best=1.429571672657 median=-1.-355842508004 globalBest=1.429571672657 evals=1909894 elapsed=195s
+  gen 171: best=1.429571672657 median=-1.-614354979451 globalBest=1.429571672657 evals=1909919 elapsed=195s
+  gen 172: best=1.429571672657 median=0.166168046204 globalBest=1.429571672657 evals=1950468 elapsed=198s
+  gen 173: best=1.429571672657 median=-2.-141599683304 globalBest=1.429571672657 evals=1950493 elapsed=198s
+  gen 174: best=1.429571672657 median=-1.-794823854731 globalBest=1.429571672657 evals=1950518 elapsed=198s
+  gen 175: best=1.429571672657 median=0.-966041374368 globalBest=1.429571672657 evals=1950543 elapsed=198s
+  gen 176: diversity injection
+  gen 176: best=1.429571672657 median=-1.-800036965033 globalBest=1.429571672657 evals=1991098 elapsed=202s
+  gen 177: best=1.429571672657 median=0.-367714424070 globalBest=1.429571672657 evals=1991123 elapsed=202s
+  gen 178: best=1.429571672657 median=0.-502734741236 globalBest=1.429571672657 evals=1991148 elapsed=202s
+  gen 179: best=1.429571672657 median=0.-985360796896 globalBest=1.429571672657 evals=1991173 elapsed=202s
+  gen 180: best=1.429571672657 median=0.-472129893563 globalBest=1.429571672657 evals=2031722 elapsed=205s
+  gen 181: best=1.429571672657 median=0.-941813754637 globalBest=1.429571672657 evals=2031747 elapsed=205s
+  gen 182: best=1.429571672657 median=-4.-583323811030 globalBest=1.429571672657 evals=2031772 elapsed=205s
+  gen 183: best=1.429571672657 median=-3.-596795320921 globalBest=1.429571672657 evals=2031797 elapsed=205s
+  gen 184: diversity injection
+  gen 184: best=1.429571672657 median=-1.-128594868910 globalBest=1.429571672657 evals=2072352 elapsed=209s
+  gen 185: best=1.429571672657 median=-2.-174676444992 globalBest=1.429571672657 evals=2072377 elapsed=209s
+  gen 186: best=1.429571672657 median=-3.0-6480985416 globalBest=1.429571672657 evals=2072402 elapsed=209s
+  gen 187: best=1.429571672657 median=-3.-728611489828 globalBest=1.429571672657 evals=2072427 elapsed=209s
+  gen 188: best=1.429571672657 median=0.-660955089528 globalBest=1.429571672657 evals=2112976 elapsed=212s
+  gen 189: best=1.429571672657 median=0.-836904784579 globalBest=1.429571672657 evals=2113001 elapsed=212s
+  gen 190: best=1.429571672657 median=-1.-990106250585 globalBest=1.429571672657 evals=2113026 elapsed=212s
+  gen 191: best=1.429571672657 median=-1.-156879541778 globalBest=1.429571672657 evals=2113051 elapsed=212s
+  gen 192: diversity injection
+  gen 192: best=1.429571672657 median=0.-721297782964 globalBest=1.429571672657 evals=2153606 elapsed=216s
+  gen 193: best=1.429571672657 median=-2.-354921295616 globalBest=1.429571672657 evals=2153631 elapsed=216s
+  gen 194: best=1.429571672657 median=-1.-611238038567 globalBest=1.429571672657 evals=2153656 elapsed=216s
+  gen 195: best=1.429571672657 median=0.-774882347803 globalBest=1.429571672657 evals=2153681 elapsed=216s
+  gen 196: best=1.429571672657 median=-1.-551133098638 globalBest=1.429571672657 evals=2194230 elapsed=220s
+  gen 197: best=1.429571672657 median=-1.-704487723774 globalBest=1.429571672657 evals=2194255 elapsed=220s
+  gen 198: best=1.429571672657 median=-1.-863958073700 globalBest=1.429571672657 evals=2194280 elapsed=220s
+  gen 199: best=1.429571672657 median=-2.-438719060589 globalBest=1.429571672657 evals=2194305 elapsed=220s
+  gen 200: diversity injection
+  gen 200: best=1.429571672657 median=-3.-544150667527 globalBest=1.429571672657 evals=2234860 elapsed=223s
+  gen 201: best=1.429571672657 median=-3.-311670610709 globalBest=1.429571672657 evals=2234885 elapsed=223s
+  gen 202: best=1.429571672657 median=-3.-354699060362 globalBest=1.429571672657 evals=2234910 elapsed=223s
+  gen 203: best=1.429571672657 median=-1.-674284971230 globalBest=1.429571672657 evals=2234935 elapsed=223s
+  gen 204: best=1.429571672657 median=-2.-180216433206 globalBest=1.429571672657 evals=2275484 elapsed=227s
+  gen 205: best=1.429571672657 median=-3.-415803946073 globalBest=1.429571672657 evals=2275509 elapsed=227s
+  gen 206: best=1.429571672657 median=-3.-551083738771 globalBest=1.429571672657 evals=2275534 elapsed=227s
+  gen 207: best=1.429571672657 median=-3.-85203615177 globalBest=1.429571672657 evals=2275559 elapsed=227s
+  gen 208: diversity injection
+  gen 208: best=1.429571672657 median=-1.-386509399853 globalBest=1.429571672657 evals=2316114 elapsed=230s
+  gen 209: best=1.429571672657 median=-1.-168155003930 globalBest=1.429571672657 evals=2316139 elapsed=230s
+  gen 210: best=1.429571672657 median=-1.-767387696817 globalBest=1.429571672657 evals=2316164 elapsed=230s
+  gen 211: best=1.429571672657 median=-1.-553343202737 globalBest=1.429571672657 evals=2316189 elapsed=230s
+  gen 212: best=1.429571672657 median=-1.-53380555583 globalBest=1.429571672657 evals=2356738 elapsed=234s
+  gen 213: best=1.429571672657 median=-2.-302918001471 globalBest=1.429571672657 evals=2356763 elapsed=234s
+  gen 214: best=1.429571672657 median=-1.-365551183773 globalBest=1.429571672657 evals=2356788 elapsed=234s
+  gen 215: best=1.429571672657 median=-1.-923611988585 globalBest=1.429571672657 evals=2356813 elapsed=234s
+  gen 216: diversity injection
+  gen 216: best=1.429571672657 median=-1.-270211876738 globalBest=1.429571672657 evals=2397368 elapsed=237s
+  gen 217: best=1.429571672657 median=-3.-729749398563 globalBest=1.429571672657 evals=2397393 elapsed=237s
+  gen 218: best=1.429571672657 median=-1.-556130509008 globalBest=1.429571672657 evals=2397418 elapsed=237s
+  gen 219: best=1.429571672657 median=0.-253810163000 globalBest=1.429571672657 evals=2397443 elapsed=237s
+  gen 220: best=1.429571672657 median=0.-239948299919 globalBest=1.429571672657 evals=2437992 elapsed=241s
+  gen 221: best=1.429571672657 median=-1.-334072416854 globalBest=1.429571672657 evals=2438017 elapsed=241s
+  gen 222: best=1.429571672657 median=-2.-549208359529 globalBest=1.429571672657 evals=2438042 elapsed=241s
+  gen 223: best=1.429571672657 median=-2.-395593332533 globalBest=1.429571672657 evals=2438067 elapsed=241s
+  gen 224: diversity injection
+  gen 224: best=1.429571672657 median=-1.-779734861553 globalBest=1.429571672657 evals=2478622 elapsed=244s
+  gen 225: best=1.429571672657 median=-3.-870846753774 globalBest=1.429571672657 evals=2478647 elapsed=244s
+  gen 226: best=1.429571672657 median=-3.-113421210564 globalBest=1.429571672657 evals=2478672 elapsed=244s
+  gen 227: best=1.429571672657 median=-3.-459058699427 globalBest=1.429571672657 evals=2478697 elapsed=244s
+  gen 228: best=1.429571672657 median=0.-760588469580 globalBest=1.429571672657 evals=2519246 elapsed=248s
+  gen 229: best=1.429571672657 median=0.-515261288692 globalBest=1.429571672657 evals=2519271 elapsed=248s
+  gen 230: best=1.429571672657 median=-2.-766715958033 globalBest=1.429571672657 evals=2519296 elapsed=248s
+  gen 231: best=1.429571672657 median=-1.-753434446523 globalBest=1.429571672657 evals=2519321 elapsed=248s
+  gen 232: diversity injection
+  gen 232: best=1.429571672657 median=-1.-44662663390 globalBest=1.429571672657 evals=2559876 elapsed=251s
+  gen 233: best=1.429571672657 median=-2.-324926177934 globalBest=1.429571672657 evals=2559901 elapsed=251s
+  gen 234: best=1.429571672657 median=-2.-199460047353 globalBest=1.429571672657 evals=2559926 elapsed=251s
+  gen 235: best=1.429571672657 median=-1.-48804409032 globalBest=1.429571672657 evals=2559951 elapsed=251s
+  gen 236: best=1.429571672657 median=0.-294972008633 globalBest=1.429571672657 evals=2600500 elapsed=255s
+  gen 237: best=1.429571672657 median=-1.-577411669197 globalBest=1.429571672657 evals=2600525 elapsed=255s
+  gen 238: best=1.429571672657 median=0.-966356810371 globalBest=1.429571672657 evals=2600550 elapsed=255s
+  gen 239: best=1.429571672657 median=-1.-163009260543 globalBest=1.429571672657 evals=2600575 elapsed=255s
+  gen 240: diversity injection
+  gen 240: best=1.429571672657 median=-1.-294302953385 globalBest=1.429571672657 evals=2641130 elapsed=259s
+  gen 241: best=1.429571672657 median=-2.-78146104477 globalBest=1.429571672657 evals=2641155 elapsed=259s
+  gen 242: best=1.429571672657 median=-3.-662880242898 globalBest=1.429571672657 evals=2641180 elapsed=259s
+  gen 243: best=1.429571672657 median=-2.-575929071677 globalBest=1.429571672657 evals=2641205 elapsed=259s
+  gen 244: best=1.429571672657 median=-3.-15018514937 globalBest=1.429571672657 evals=2681754 elapsed=262s
+  gen 245: best=1.429571672657 median=-1.-634682002073 globalBest=1.429571672657 evals=2681779 elapsed=262s
+  gen 246: best=1.429571672657 median=-2.-633743713257 globalBest=1.429571672657 evals=2681804 elapsed=262s
+  gen 247: best=1.429571672657 median=-2.-832531410421 globalBest=1.429571672657 evals=2681829 elapsed=262s
+  gen 248: diversity injection
+  gen 248: best=1.429571672657 median=-1.-120779193425 globalBest=1.429571672657 evals=2722384 elapsed=266s
+  gen 249: best=1.429571672657 median=0.-997164060189 globalBest=1.429571672657 evals=2722409 elapsed=266s
+  gen 250: best=1.429571672657 median=-1.-550287436651 globalBest=1.429571672657 evals=2722434 elapsed=266s
+  gen 251: best=1.429571672657 median=-1.-82287103581 globalBest=1.429571672657 evals=2722459 elapsed=266s
+  gen 252: best=1.429571672657 median=0.-997164060189 globalBest=1.429571672657 evals=2763008 elapsed=269s
+  gen 253: best=1.429571672657 median=-1.-636263776437 globalBest=1.429571672657 evals=2763033 elapsed=269s
+  gen 254: best=1.429571672657 median=-2.-135034530371 globalBest=1.429571672657 evals=2763058 elapsed=269s
+  gen 255: best=1.429571672657 median=-1.-67535365938 globalBest=1.429571672657 evals=2763083 elapsed=269s
+  gen 256: diversity injection
+  gen 256: best=1.429571672657 median=-1.-920532358082 globalBest=1.429571672657 evals=2803638 elapsed=273s
+  gen 257: best=1.429571672657 median=-2.-776557332806 globalBest=1.429571672657 evals=2803663 elapsed=273s
+  gen 258: best=1.429571672657 median=-4.-209315632582 globalBest=1.429571672657 evals=2803688 elapsed=273s
+  gen 259: best=1.429571672657 median=-4.-141746096768 globalBest=1.429571672657 evals=2803713 elapsed=273s
+  gen 260: best=1.429571672657 median=-2.-111777588694 globalBest=1.429571672657 evals=2844262 elapsed=276s
+  gen 261: best=1.429571672657 median=-2.-312859092201 globalBest=1.429571672657 evals=2844287 elapsed=276s
+  gen 262: best=1.429571672657 median=-1.-816282928724 globalBest=1.429571672657 evals=2844312 elapsed=276s
+  gen 263: best=1.429571672657 median=-3.-586585741094 globalBest=1.429571672657 evals=2844337 elapsed=276s
+  gen 264: diversity injection
+  gen 264: best=1.429571672657 median=-1.-389398162020 globalBest=1.429571672657 evals=2884892 elapsed=280s
+  gen 265: best=1.429571672657 median=-2.-259060515535 globalBest=1.429571672657 evals=2884917 elapsed=280s
+  gen 266: best=1.429571672657 median=-2.-63080985818 globalBest=1.429571672657 evals=2884942 elapsed=280s
+  gen 267: best=1.429571672657 median=0.-534272706729 globalBest=1.429571672657 evals=2884967 elapsed=280s
+  gen 268: best=1.429571672657 median=-1.-321053326825 globalBest=1.429571672657 evals=2925516 elapsed=283s
+  gen 269: best=1.429571672657 median=0.-451837587098 globalBest=1.429571672657 evals=2925541 elapsed=283s
+  gen 270: best=1.429571672657 median=-1.-402538780167 globalBest=1.429571672657 evals=2925566 elapsed=283s
+  gen 271: best=1.429571672657 median=-2.-506934212089 globalBest=1.429571672657 evals=2925591 elapsed=283s
+  gen 272: diversity injection
+  gen 272: best=1.429571672657 median=-2.-913692230358 globalBest=1.429571672657 evals=2966146 elapsed=287s
+  gen 273: best=1.429571672657 median=-1.-972271657079 globalBest=1.429571672657 evals=2966171 elapsed=287s
+  gen 274: best=1.429571672657 median=-1.-90105597602 globalBest=1.429571672657 evals=2966196 elapsed=287s
+  gen 275: best=1.429571672657 median=-2.-643398858424 globalBest=1.429571672657 evals=2966221 elapsed=287s
+  gen 276: best=1.429571672657 median=-1.-575125836166 globalBest=1.429571672657 evals=3006770 elapsed=290s
+  gen 277: best=1.429571672657 median=-2.-719798484958 globalBest=1.429571672657 evals=3006795 elapsed=290s
+  gen 278: best=1.429571672657 median=-2.-598687569634 globalBest=1.429571672657 evals=3006820 elapsed=290s
+  gen 279: best=1.429571672657 median=-1.-973969872942 globalBest=1.429571672657 evals=3006845 elapsed=290s
+  gen 280: diversity injection
+  gen 280: best=1.429571672657 median=-1.-966904120831 globalBest=1.429571672657 evals=3047400 elapsed=294s
+  gen 281: best=1.429571672657 median=-1.-141805853986 globalBest=1.429571672657 evals=3047425 elapsed=294s
+  gen 282: best=1.429571672657 median=-2.-477614735857 globalBest=1.429571672657 evals=3047450 elapsed=294s
+  gen 283: best=1.429571672657 median=-3.-322999755908 globalBest=1.429571672657 evals=3047475 elapsed=294s
+  gen 284: best=1.429571672657 median=-2.-183386962092 globalBest=1.429571672657 evals=3088024 elapsed=298s
+  gen 285: best=1.429571672657 median=-2.-558978092539 globalBest=1.429571672657 evals=3088049 elapsed=298s
+  gen 286: best=1.429571672657 median=-2.-440405573291 globalBest=1.429571672657 evals=3088074 elapsed=298s
+  gen 287: best=1.429571672657 median=-1.-963494531645 globalBest=1.429571672657 evals=3088099 elapsed=298s
+  gen 288: diversity injection
+  gen 288: best=1.429571672657 median=0.-467709949217 globalBest=1.429571672657 evals=3128654 elapsed=301s
+  gen 289: best=1.429571672657 median=-1.-119724818018 globalBest=1.429571672657 evals=3128679 elapsed=301s
+  gen 290: best=1.429571672657 median=-3.-484540019619 globalBest=1.429571672657 evals=3128704 elapsed=301s
+  gen 291: best=1.429571672657 median=-5.-95330176336 globalBest=1.429571672657 evals=3128729 elapsed=301s
+  gen 292: best=1.429571672657 median=-2.-845619494765 globalBest=1.429571672657 evals=3169278 elapsed=305s
+  gen 293: best=1.429571672657 median=-1.-976965192807 globalBest=1.429571672657 evals=3169303 elapsed=305s
+  gen 294: best=1.429571672657 median=-1.-943147560347 globalBest=1.429571672657 evals=3169328 elapsed=305s
+  gen 295: best=1.429571672657 median=-1.-593346793612 globalBest=1.429571672657 evals=3169353 elapsed=305s
+  gen 296: diversity injection
+  gen 296: best=1.429571672657 median=-1.-210423270170 globalBest=1.429571672657 evals=3209908 elapsed=308s
+  gen 297: best=1.429571672657 median=-3.-78662084885 globalBest=1.429571672657 evals=3209933 elapsed=308s
+  gen 298: best=1.429571672657 median=-2.-927051430591 globalBest=1.429571672657 evals=3209958 elapsed=308s
+  gen 299: best=1.429571672657 median=-3.-159016277780 globalBest=1.429571672657 evals=3209983 elapsed=308s
+  gen 300: best=1.429571672657 median=-2.-827356112648 globalBest=1.429571672657 evals=3250532 elapsed=312s
+  gen 301: best=1.429571672657 median=-1.-936821049042 globalBest=1.429571672657 evals=3250557 elapsed=312s
+  gen 302: best=1.429571672657 median=-2.-971148507176 globalBest=1.429571672657 evals=3250582 elapsed=312s
+  gen 303: best=1.429571672657 median=-3.-872591174627 globalBest=1.429571672657 evals=3250607 elapsed=312s
+  gen 304: diversity injection
+  gen 304: best=1.429571672657 median=0.-658143078143 globalBest=1.429571672657 evals=3291162 elapsed=315s
+  gen 305: best=1.429571672657 median=-2.-831271081190 globalBest=1.429571672657 evals=3291187 elapsed=315s
+  gen 306: best=1.429571672657 median=-2.-892483717719 globalBest=1.429571672657 evals=3291212 elapsed=315s
+  gen 307: best=1.429571672657 median=-1.-179587702828 globalBest=1.429571672657 evals=3291237 elapsed=315s
+  gen 308: best=1.429571672657 median=-3.-657226945741 globalBest=1.429571672657 evals=3331786 elapsed=319s
+  gen 309: best=1.429571672657 median=-1.-967462012598 globalBest=1.429571672657 evals=3331811 elapsed=319s
+  gen 310: best=1.429571672657 median=-1.-613004329210 globalBest=1.429571672657 evals=3331836 elapsed=319s
+  gen 311: best=1.429571672657 median=0.-921586422470 globalBest=1.429571672657 evals=3331861 elapsed=319s
+  gen 312: diversity injection
+  gen 312: best=1.429571672657 median=-1.-877181845874 globalBest=1.429571672657 evals=3372416 elapsed=323s
+  gen 313: best=1.429571672657 median=-1.-828068426443 globalBest=1.429571672657 evals=3372441 elapsed=323s
+  gen 314: best=1.429571672657 median=-2.-658851399330 globalBest=1.429571672657 evals=3372466 elapsed=323s
+  gen 315: best=1.429571672657 median=0.-306961450140 globalBest=1.429571672657 evals=3372491 elapsed=323s
+  gen 316: best=1.429571672657 median=0.845300797886 globalBest=1.429571672657 evals=3413040 elapsed=326s
+  gen 317: best=1.429571672657 median=-1.-534922326329 globalBest=1.429571672657 evals=3413065 elapsed=326s
+  gen 318: best=1.429571672657 median=0.-850425842744 globalBest=1.429571672657 evals=3413090 elapsed=326s
+  gen 319: best=1.429571672657 median=-2.-115372287098 globalBest=1.429571672657 evals=3413115 elapsed=326s
+  gen 320: diversity injection
+  gen 320: best=1.429571672657 median=0.-860357927732 globalBest=1.429571672657 evals=3453670 elapsed=330s
+  gen 321: best=1.429571672657 median=-2.-942977014022 globalBest=1.429571672657 evals=3453695 elapsed=330s
+  gen 322: best=1.429571672657 median=0.-656154972532 globalBest=1.429571672657 evals=3453720 elapsed=330s
+  gen 323: best=1.429571672657 median=0.-730247094753 globalBest=1.429571672657 evals=3453745 elapsed=330s
+  gen 324: best=1.429571672657 median=-2.-416063975390 globalBest=1.429571672657 evals=3494294 elapsed=333s
+  gen 325: best=1.429571672657 median=-2.-818429597061 globalBest=1.429571672657 evals=3494319 elapsed=333s
+  gen 326: best=1.429571672657 median=-4.-115637485681 globalBest=1.429571672657 evals=3494344 elapsed=333s
+  gen 327: best=1.429571672657 median=-1.-298039692597 globalBest=1.429571672657 evals=3494369 elapsed=333s
+  gen 328: diversity injection
+  gen 328: best=1.429571672657 median=-2.0-9416591854 globalBest=1.429571672657 evals=3534924 elapsed=337s
+  gen 329: best=1.429571672657 median=-1.-349065554048 globalBest=1.429571672657 evals=3534949 elapsed=337s
+  gen 330: best=1.429571672657 median=-2.-181622867932 globalBest=1.429571672657 evals=3534974 elapsed=337s
+  gen 331: best=1.429571672657 median=0.-823456785107 globalBest=1.429571672657 evals=3534999 elapsed=337s
+  gen 332: best=1.429571672657 median=-2.-520668264910 globalBest=1.429571672657 evals=3575548 elapsed=340s
+  gen 333: best=1.429571672657 median=-1.-162530492956 globalBest=1.429571672657 evals=3575573 elapsed=340s
+  gen 334: best=1.429571672657 median=0.-918051617609 globalBest=1.429571672657 evals=3575598 elapsed=340s
+  gen 335: best=1.429571672657 median=-2.-374256235855 globalBest=1.429571672657 evals=3575623 elapsed=340s
+  gen 336: diversity injection
+  gen 336: best=1.429571672657 median=-2.-219971796934 globalBest=1.429571672657 evals=3616178 elapsed=344s
+  gen 337: best=1.429571672657 median=-2.-65949344734 globalBest=1.429571672657 evals=3616203 elapsed=344s
+  gen 338: best=1.429571672657 median=-2.-234186700851 globalBest=1.429571672657 evals=3616228 elapsed=344s
+  gen 339: best=1.429571672657 median=-5.-61648031668 globalBest=1.429571672657 evals=3616253 elapsed=344s
+  gen 340: best=1.429571672657 median=-2.-527587578151 globalBest=1.429571672657 evals=3656802 elapsed=347s
+  gen 341: best=1.429571672657 median=0.-957166406351 globalBest=1.429571672657 evals=3656827 elapsed=347s
+  gen 342: best=1.429571672657 median=0.-348380271648 globalBest=1.429571672657 evals=3656852 elapsed=347s
+  gen 343: best=1.429571672657 median=-1.-321495528794 globalBest=1.429571672657 evals=3656877 elapsed=347s
+  gen 344: diversity injection
+  gen 344: best=1.429571672657 median=-1.-418250113403 globalBest=1.429571672657 evals=3697432 elapsed=351s
+  gen 345: best=1.429571672657 median=-1.-985906393283 globalBest=1.429571672657 evals=3697457 elapsed=351s
+  gen 346: best=1.429571672657 median=-1.-694401918043 globalBest=1.429571672657 evals=3697482 elapsed=351s
+  gen 347: best=1.429571672657 median=-2.-34307655492 globalBest=1.429571672657 evals=3697507 elapsed=351s
+  gen 348: best=1.429571672657 median=-1.-492388671353 globalBest=1.429571672657 evals=3738056 elapsed=354s
+  gen 349: best=1.429571672657 median=-2.-396172586128 globalBest=1.429571672657 evals=3738081 elapsed=354s
+  gen 350: best=1.429571672657 median=-2.-541395113923 globalBest=1.429571672657 evals=3738106 elapsed=354s
+  gen 351: best=1.429571672657 median=-1.-835194085415 globalBest=1.429571672657 evals=3738131 elapsed=354s
+  gen 352: diversity injection
+  gen 352: best=1.429571672657 median=-1.-990350972498 globalBest=1.429571672657 evals=3778686 elapsed=358s
+  gen 353: best=1.429571672657 median=-1.-995652950849 globalBest=1.429571672657 evals=3778711 elapsed=358s
+  gen 354: best=1.429571672657 median=-1.-543486348661 globalBest=1.429571672657 evals=3778736 elapsed=358s
+  gen 355: best=1.429571672657 median=-1.-828264822419 globalBest=1.429571672657 evals=3778761 elapsed=358s
+  gen 356: best=1.429571672657 median=-1.-152514819403 globalBest=1.429571672657 evals=3819310 elapsed=361s
+  gen 357: best=1.429571672657 median=-1.-647873043118 globalBest=1.429571672657 evals=3819335 elapsed=362s
+  gen 358: best=1.429571672657 median=-2.-269985166957 globalBest=1.429571672657 evals=3819360 elapsed=362s
+  gen 359: best=1.429571672657 median=-3.-578281954992 globalBest=1.429571672657 evals=3819385 elapsed=362s
+  gen 360: diversity injection
+  gen 360: best=1.429571672657 median=-2.-185912859321 globalBest=1.429571672657 evals=3859940 elapsed=365s
+  gen 361: best=1.429571672657 median=-1.-774630890560 globalBest=1.429571672657 evals=3859965 elapsed=365s
+  gen 362: best=1.429571672657 median=-1.-496019641794 globalBest=1.429571672657 evals=3859990 elapsed=365s
+  gen 363: best=1.429571672657 median=-2.-214658907647 globalBest=1.429571672657 evals=3860015 elapsed=365s
+  gen 364: best=1.429571672657 median=-1.-705172872675 globalBest=1.429571672657 evals=3900564 elapsed=369s
+  gen 365: best=1.429571672657 median=0.-871766695461 globalBest=1.429571672657 evals=3900589 elapsed=369s
+  gen 366: best=1.429571672657 median=-2.-153450057670 globalBest=1.429571672657 evals=3900614 elapsed=369s
+  gen 367: best=1.429571672657 median=-1.-415394162288 globalBest=1.429571672657 evals=3900639 elapsed=369s
+  gen 368: diversity injection
+  gen 368: best=1.429571672657 median=0.-677069144036 globalBest=1.429571672657 evals=3941194 elapsed=372s
+  gen 369: best=1.429571672657 median=-2.-273994572809 globalBest=1.429571672657 evals=3941219 elapsed=372s
+  gen 370: best=1.429571672657 median=-2.-375285214301 globalBest=1.429571672657 evals=3941244 elapsed=372s
+  gen 371: best=1.429571672657 median=-2.-177398453275 globalBest=1.429571672657 evals=3941269 elapsed=372s
+  gen 372: best=1.429571672657 median=-2.-55704660027 globalBest=1.429571672657 evals=3981818 elapsed=376s
+  gen 373: best=1.429571672657 median=-1.-251059741820 globalBest=1.429571672657 evals=3981843 elapsed=376s
+  gen 374: best=1.429571672657 median=-2.-593915531618 globalBest=1.429571672657 evals=3981868 elapsed=376s
+  gen 375: best=1.429571672657 median=-1.-353054700311 globalBest=1.429571672657 evals=3981893 elapsed=376s
+  gen 376: diversity injection
+  gen 376: best=1.429571672657 median=-2.-153942926612 globalBest=1.429571672657 evals=4022448 elapsed=379s
+  gen 377: best=1.429571672657 median=-2.-368608685539 globalBest=1.429571672657 evals=4022473 elapsed=379s
+  gen 378: best=1.429571672657 median=-1.-62385785275 globalBest=1.429571672657 evals=4022498 elapsed=379s
+  gen 379: best=1.429571672657 median=-3.-453428212531 globalBest=1.429571672657 evals=4022523 elapsed=379s
+  gen 380: best=1.429571672657 median=-3.-523139964309 globalBest=1.429571672657 evals=4063072 elapsed=383s
+  gen 381: best=1.429571672657 median=-2.-791535214008 globalBest=1.429571672657 evals=4063097 elapsed=383s
+  gen 382: best=1.429571672657 median=-2.-596610275512 globalBest=1.429571672657 evals=4063122 elapsed=383s
+  gen 383: best=1.429571672657 median=-2.-918104786218 globalBest=1.429571672657 evals=4063147 elapsed=383s
+  gen 384: diversity injection
+  gen 384: best=1.429571672657 median=-1.-656225278907 globalBest=1.429571672657 evals=4103702 elapsed=386s
+  gen 385: best=1.429571672657 median=-5.-126107364285 globalBest=1.429571672657 evals=4103727 elapsed=386s
+  gen 386: best=1.429571672657 median=-4.-317484959367 globalBest=1.429571672657 evals=4103752 elapsed=386s
+  gen 387: best=1.429571672657 median=-1.-910797698222 globalBest=1.429571672657 evals=4103777 elapsed=386s
+  gen 388: best=1.429571672657 median=0.-261791413325 globalBest=1.429571672657 evals=4144326 elapsed=390s
+  gen 389: best=1.429571672657 median=-1.0-8103662233 globalBest=1.429571672657 evals=4144351 elapsed=390s
+  gen 390: best=1.429571672657 median=0.-283977413369 globalBest=1.429571672657 evals=4144376 elapsed=390s
+  gen 391: best=1.429571672657 median=-2.-946740319734 globalBest=1.429571672657 evals=4144401 elapsed=390s
+  gen 392: diversity injection
+  gen 392: best=1.429571672657 median=-2.-634706040376 globalBest=1.429571672657 evals=4184956 elapsed=393s
+  gen 393: best=1.429571672657 median=-3.-383174533127 globalBest=1.429571672657 evals=4184981 elapsed=393s
+  gen 394: best=1.429571672657 median=-2.-911496056514 globalBest=1.429571672657 evals=4185006 elapsed=393s
+  gen 395: best=1.429571672657 median=-1.-174699283897 globalBest=1.429571672657 evals=4185031 elapsed=393s
+  gen 396: best=1.429571672657 median=-1.-717328356138 globalBest=1.429571672657 evals=4225580 elapsed=397s
+  gen 397: best=1.429571672657 median=-1.-275840629521 globalBest=1.429571672657 evals=4225605 elapsed=397s
+  gen 398: best=1.429571672657 median=-3.-880962112106 globalBest=1.429571672657 evals=4225630 elapsed=397s
+  gen 399: best=1.429571672657 median=-3.-339729987894 globalBest=1.429571672657 evals=4225655 elapsed=397s
+  gen 400: diversity injection
+  gen 400: best=1.429571672657 median=-2.-60233013149 globalBest=1.429571672657 evals=4266210 elapsed=401s
+  gen 401: best=1.429571672657 median=-3.-48478147246 globalBest=1.429571672657 evals=4266235 elapsed=401s
+  gen 402: best=1.429571672657 median=-1.-342836074078 globalBest=1.429571672657 evals=4266260 elapsed=401s
+  gen 403: best=1.429571672657 median=-3.-993188195131 globalBest=1.429571672657 evals=4266285 elapsed=401s
+  gen 404: best=1.429571672657 median=-1.-924935083425 globalBest=1.429571672657 evals=4306834 elapsed=404s
+  gen 405: best=1.429571672657 median=-2.-647582803133 globalBest=1.429571672657 evals=4306859 elapsed=404s
+  gen 406: best=1.429571672657 median=-2.-436868011061 globalBest=1.429571672657 evals=4306884 elapsed=404s
+  gen 407: best=1.429571672657 median=-2.-630349083469 globalBest=1.429571672657 evals=4306909 elapsed=404s
+  gen 408: diversity injection
+  gen 408: best=1.429571672657 median=-1.-660845952231 globalBest=1.429571672657 evals=4347464 elapsed=408s
+  gen 409: best=1.429571672657 median=-2.-285559574657 globalBest=1.429571672657 evals=4347489 elapsed=408s
+  gen 410: best=1.429571672657 median=-2.-481761454386 globalBest=1.429571672657 evals=4347514 elapsed=408s
+  gen 411: best=1.429571672657 median=-2.-843805613516 globalBest=1.429571672657 evals=4347539 elapsed=408s
+  gen 412: best=1.429571672657 median=-1.-787130318213 globalBest=1.429571672657 evals=4388088 elapsed=411s
+  gen 413: best=1.429571672657 median=0.-341530760903 globalBest=1.429571672657 evals=4388113 elapsed=411s
+  gen 414: best=1.429571672657 median=0.-204232433005 globalBest=1.429571672657 evals=4388138 elapsed=411s
+  gen 415: best=1.429571672657 median=-1.-279030801292 globalBest=1.429571672657 evals=4388163 elapsed=411s
+  gen 416: diversity injection
+  gen 416: best=1.429571672657 median=-1.-24221282574 globalBest=1.429571672657 evals=4428718 elapsed=415s
+  gen 417: best=1.429571672657 median=-1.-434982901081 globalBest=1.429571672657 evals=4428743 elapsed=415s
+  gen 418: best=1.429571672657 median=-2.-320853808177 globalBest=1.429571672657 evals=4428768 elapsed=415s
+  gen 419: best=1.429571672657 median=-2.-870286730710 globalBest=1.429571672657 evals=4428793 elapsed=415s
+  gen 420: best=1.429571672657 median=-1.-801970510464 globalBest=1.429571672657 evals=4469342 elapsed=418s
+  gen 421: best=1.429571672657 median=-3.-698448809011 globalBest=1.429571672657 evals=4469367 elapsed=418s
+  gen 422: best=1.429571672657 median=-2.-647373934578 globalBest=1.429571672657 evals=4469392 elapsed=418s
+  gen 423: best=1.429571672657 median=-1.-725663004994 globalBest=1.429571672657 evals=4469417 elapsed=418s
+  gen 424: diversity injection
+  gen 424: best=1.429571672657 median=-2.-541907077682 globalBest=1.429571672657 evals=4509972 elapsed=422s
+  gen 425: best=1.429571672657 median=-1.-500835497973 globalBest=1.429571672657 evals=4509997 elapsed=422s
+  gen 426: best=1.429571672657 median=-3.-447347401808 globalBest=1.429571672657 evals=4510022 elapsed=422s
+  gen 427: best=1.429571672657 median=-3.-32929848248 globalBest=1.429571672657 evals=4510047 elapsed=422s
+  gen 428: best=1.429571672657 median=-1.-968920865380 globalBest=1.429571672657 evals=4550596 elapsed=425s
+  gen 429: best=1.429571672657 median=-1.-124177251791 globalBest=1.429571672657 evals=4550621 elapsed=425s
+  gen 430: best=1.429571672657 median=-1.-352679488782 globalBest=1.429571672657 evals=4550646 elapsed=425s
+  gen 431: best=1.429571672657 median=-1.-84839753198 globalBest=1.429571672657 evals=4550671 elapsed=425s
+  gen 432: diversity injection
+  gen 432: best=1.429571672657 median=-1.-352478450804 globalBest=1.429571672657 evals=4591226 elapsed=429s
+  gen 433: best=1.429571672657 median=-1.-810092699029 globalBest=1.429571672657 evals=4591251 elapsed=429s
+  gen 434: best=1.429571672657 median=-1.-789587989441 globalBest=1.429571672657 evals=4591276 elapsed=429s
+  gen 435: best=1.429571672657 median=-2.-158693363378 globalBest=1.429571672657 evals=4591301 elapsed=429s
+  gen 436: best=1.429571672657 median=0.-611268883338 globalBest=1.429571672657 evals=4631850 elapsed=432s
+  gen 437: best=1.429571672657 median=-3.-890595724981 globalBest=1.429571672657 evals=4631875 elapsed=432s
+  gen 438: best=1.429571672657 median=-2.-531628908518 globalBest=1.429571672657 evals=4631900 elapsed=432s
+  gen 439: best=1.429571672657 median=-3.-735129274240 globalBest=1.429571672657 evals=4631925 elapsed=432s
+  gen 440: diversity injection
+  gen 440: best=1.429571672657 median=-3.-537667962557 globalBest=1.429571672657 evals=4672480 elapsed=436s
+  gen 441: best=1.429571672657 median=-2.-973017264501 globalBest=1.429571672657 evals=4672505 elapsed=436s
+  gen 442: best=1.429571672657 median=-2.-273265342717 globalBest=1.429571672657 evals=4672530 elapsed=436s
+  gen 443: best=1.429571672657 median=-2.-415294585059 globalBest=1.429571672657 evals=4672555 elapsed=436s
+  gen 444: best=1.429571672657 median=-1.-669491856103 globalBest=1.429571672657 evals=4713104 elapsed=439s
+  gen 445: best=1.429571672657 median=-1.-416322834412 globalBest=1.429571672657 evals=4713129 elapsed=439s
+  gen 446: best=1.429571672657 median=-1.-976976490116 globalBest=1.429571672657 evals=4713154 elapsed=439s
+  gen 447: best=1.429571672657 median=-2.-888625935512 globalBest=1.429571672657 evals=4713179 elapsed=439s
+  gen 448: diversity injection
+  gen 448: best=1.429571672657 median=0.-672345201018 globalBest=1.429571672657 evals=4753734 elapsed=443s
+  gen 449: best=1.429571672657 median=-1.-249136763159 globalBest=1.429571672657 evals=4753759 elapsed=443s
+  gen 450: best=1.429571672657 median=0.-984285128393 globalBest=1.429571672657 evals=4753784 elapsed=443s
+  gen 451: best=1.429571672657 median=-2.-912725533740 globalBest=1.429571672657 evals=4753809 elapsed=443s
+  gen 452: best=1.429571672657 median=-1.-456140524442 globalBest=1.429571672657 evals=4794358 elapsed=446s
+  gen 453: best=1.429571672657 median=-2.-83587236409 globalBest=1.429571672657 evals=4794383 elapsed=446s
+  gen 454: best=1.429571672657 median=-1.-566757410095 globalBest=1.429571672657 evals=4794408 elapsed=446s
+  gen 455: best=1.429571672657 median=-1.-96514107681 globalBest=1.429571672657 evals=4794433 elapsed=446s
+  gen 456: diversity injection
+  gen 456: best=1.429571672657 median=-1.-444532930540 globalBest=1.429571672657 evals=4834988 elapsed=450s
+  gen 457: best=1.429571672657 median=-1.-688052717538 globalBest=1.429571672657 evals=4835013 elapsed=450s
+  gen 458: best=1.429571672657 median=0.-857846929218 globalBest=1.429571672657 evals=4835038 elapsed=450s
+  gen 459: best=1.429571672657 median=-2.-212964379637 globalBest=1.429571672657 evals=4835063 elapsed=450s
+  gen 460: best=1.429571672657 median=-1.-794035114438 globalBest=1.429571672657 evals=4875612 elapsed=453s
+  gen 461: best=1.429571672657 median=-1.-426388921995 globalBest=1.429571672657 evals=4875637 elapsed=453s
+  gen 462: best=1.429571672657 median=-1.-601101047578 globalBest=1.429571672657 evals=4875662 elapsed=453s
+  gen 463: best=1.429571672657 median=-2.-720441754305 globalBest=1.429571672657 evals=4875687 elapsed=453s
+  gen 464: diversity injection
+  gen 464: best=1.429571672657 median=-2.-908127739396 globalBest=1.429571672657 evals=4916242 elapsed=457s
+  gen 465: best=1.429571672657 median=-1.-537788755059 globalBest=1.429571672657 evals=4916267 elapsed=457s
+  gen 466: best=1.429571672657 median=-1.-752080339472 globalBest=1.429571672657 evals=4916292 elapsed=457s
+  gen 467: best=1.429571672657 median=-2.-195456864027 globalBest=1.429571672657 evals=4916317 elapsed=457s
+  gen 468: best=1.429571672657 median=-2.-215047000836 globalBest=1.429571672657 evals=4956866 elapsed=460s
+  gen 469: best=1.429571672657 median=-2.-885648233139 globalBest=1.429571672657 evals=4956891 elapsed=460s
+  gen 470: best=1.429571672657 median=-3.-631050684974 globalBest=1.429571672657 evals=4956916 elapsed=460s
+  gen 471: best=1.429571672657 median=-3.-493430318298 globalBest=1.429571672657 evals=4956941 elapsed=460s
+  gen 472: diversity injection
+  gen 472: best=1.429571672657 median=-3.-206203996741 globalBest=1.429571672657 evals=4997496 elapsed=464s
+  gen 473: best=1.429571672657 median=-2.-444926210516 globalBest=1.429571672657 evals=4997521 elapsed=464s
+  gen 474: best=1.429571672657 median=-3.-852611811923 globalBest=1.429571672657 evals=4997546 elapsed=464s
+  gen 475: best=1.429571672657 median=-2.-380285224043 globalBest=1.429571672657 evals=4997571 elapsed=464s
+  gen 476: best=1.429571672657 median=-3.-146128617867 globalBest=1.429571672657 evals=5038120 elapsed=467s
+  gen 477: best=1.429571672657 median=-2.-924669677654 globalBest=1.429571672657 evals=5038145 elapsed=467s
+  gen 478: best=1.429571672657 median=-1.-430505810514 globalBest=1.429571672657 evals=5038170 elapsed=467s
+  gen 479: best=1.429571672657 median=-1.-235480791465 globalBest=1.429571672657 evals=5038195 elapsed=467s
+  gen 480: diversity injection
+  gen 480: best=1.429571672657 median=-2.-737987924514 globalBest=1.429571672657 evals=5078750 elapsed=471s
+  gen 481: best=1.429571672657 median=-1.-642912433894 globalBest=1.429571672657 evals=5078775 elapsed=471s
+  gen 482: best=1.429571672657 median=-1.-298109671437 globalBest=1.429571672657 evals=5078800 elapsed=471s
+  gen 483: best=1.429571672657 median=-1.-272993892736 globalBest=1.429571672657 evals=5078825 elapsed=471s
+  gen 484: best=1.429571672657 median=-1.-431170794934 globalBest=1.429571672657 evals=5119374 elapsed=475s
+  gen 485: best=1.429571672657 median=-2.-884292779105 globalBest=1.429571672657 evals=5119399 elapsed=475s
+  gen 486: best=1.429571672657 median=-1.-68809188317 globalBest=1.429571672657 evals=5119424 elapsed=475s
+  gen 487: best=1.429571672657 median=-1.-837176104906 globalBest=1.429571672657 evals=5119449 elapsed=475s
+  gen 488: diversity injection
+  gen 488: best=1.429571672657 median=-1.-583313306907 globalBest=1.429571672657 evals=5160004 elapsed=478s
+  gen 489: best=1.429571672657 median=-1.-33448848783 globalBest=1.429571672657 evals=5160029 elapsed=478s
+  gen 490: best=1.429571672657 median=-1.-145918518435 globalBest=1.429571672657 evals=5160054 elapsed=478s
+  gen 491: best=1.429571672657 median=-1.-727351407902 globalBest=1.429571672657 evals=5160079 elapsed=478s
+  gen 492: best=1.429571672657 median=-1.-914671364359 globalBest=1.429571672657 evals=5200628 elapsed=482s
+  gen 493: best=1.429571672657 median=-3.-307559472239 globalBest=1.429571672657 evals=5200653 elapsed=482s
+  gen 494: best=1.429571672657 median=0.-908382569008 globalBest=1.429571672657 evals=5200678 elapsed=482s
+  gen 495: best=1.429571672657 median=0.-623956131231 globalBest=1.429571672657 evals=5200703 elapsed=482s
+  gen 496: diversity injection
+  gen 496: best=1.429571672657 median=-1.-583969014616 globalBest=1.429571672657 evals=5241258 elapsed=486s
+  gen 497: best=1.429571672657 median=-3.-389758315063 globalBest=1.429571672657 evals=5241283 elapsed=486s
+  gen 498: best=1.429571672657 median=-2.-760864060920 globalBest=1.429571672657 evals=5241308 elapsed=486s
+  gen 499: best=1.429571672657 median=-2.-248734098205 globalBest=1.429571672657 evals=5241333 elapsed=486s
+  gen 500: best=1.429571672657 median=-1.-194375259072 globalBest=1.429571672657 evals=5281882 elapsed=490s
+  gen 501: best=1.429571672657 median=-2.-552165214976 globalBest=1.429571672657 evals=5281907 elapsed=490s
+  gen 502: best=1.429571672657 median=-2.-245558042291 globalBest=1.429571672657 evals=5281932 elapsed=490s
+  gen 503: best=1.429571672657 median=-3.-40504151533 globalBest=1.429571672657 evals=5281957 elapsed=490s
+  gen 504: diversity injection
+  gen 504: best=1.429571672657 median=-2.-419377003112 globalBest=1.429571672657 evals=5322512 elapsed=493s
+  gen 505: best=1.429571672657 median=-2.-690949099607 globalBest=1.429571672657 evals=5322537 elapsed=493s
+  gen 506: best=1.429571672657 median=0.-571311848284 globalBest=1.429571672657 evals=5322562 elapsed=493s
+  gen 507: best=1.429571672657 median=-1.-820689049517 globalBest=1.429571672657 evals=5322587 elapsed=493s
+  gen 508: best=1.429571672657 median=0.-675578454028 globalBest=1.429571672657 evals=5363136 elapsed=497s
+  gen 509: best=1.429571672657 median=-1.-917320297216 globalBest=1.429571672657 evals=5363161 elapsed=497s
+  gen 510: best=1.429571672657 median=-1.-814080827733 globalBest=1.429571672657 evals=5363186 elapsed=497s
+  gen 511: best=1.429571672657 median=-2.-123963947971 globalBest=1.429571672657 evals=5363211 elapsed=497s
+  gen 512: diversity injection
+  gen 512: best=1.429571672657 median=-2.-317815585348 globalBest=1.429571672657 evals=5403766 elapsed=501s
+  gen 513: best=1.429571672657 median=-1.-601101047578 globalBest=1.429571672657 evals=5403791 elapsed=501s
+  gen 514: best=1.429571672657 median=-1.-67150588065 globalBest=1.429571672657 evals=5403816 elapsed=501s
+  gen 515: best=1.429571672657 median=-2.-34926903116 globalBest=1.429571672657 evals=5403841 elapsed=501s
+  gen 516: best=1.429571672657 median=-2.-265810679272 globalBest=1.429571672657 evals=5444390 elapsed=504s
+  gen 517: best=1.429571672657 median=-1.-346517892000 globalBest=1.429571672657 evals=5444415 elapsed=504s
+  gen 518: best=1.429571672657 median=-2.-783943366684 globalBest=1.429571672657 evals=5444440 elapsed=504s
+  gen 519: best=1.429571672657 median=-1.-527525312958 globalBest=1.429571672657 evals=5444465 elapsed=504s
+  gen 520: diversity injection
+  gen 520: best=1.429571672657 median=0.-850728558265 globalBest=1.429571672657 evals=5485020 elapsed=508s
+  gen 521: best=1.429571672657 median=-2.-344984995823 globalBest=1.429571672657 evals=5485045 elapsed=508s
+  gen 522: best=1.429571672657 median=-1.-166019577370 globalBest=1.429571672657 evals=5485070 elapsed=508s
+  gen 523: best=1.429571672657 median=-1.-886638372275 globalBest=1.429571672657 evals=5485095 elapsed=508s
+  gen 524: best=1.429571672657 median=0.-753731729366 globalBest=1.429571672657 evals=5525644 elapsed=511s
+  gen 525: best=1.429571672657 median=0.-887316157748 globalBest=1.429571672657 evals=5525669 elapsed=511s
+  gen 526: best=1.429571672657 median=0.-623583357639 globalBest=1.429571672657 evals=5525694 elapsed=511s
+  gen 527: best=1.429571672657 median=-2.-394612637407 globalBest=1.429571672657 evals=5525719 elapsed=511s
+  gen 528: diversity injection
+  gen 528: best=1.429571672657 median=-4.-527644099632 globalBest=1.429571672657 evals=5566274 elapsed=515s
+  gen 529: best=1.429571672657 median=-1.-721285977981 globalBest=1.429571672657 evals=5566299 elapsed=515s
+  gen 530: best=1.429571672657 median=-2.-900672620967 globalBest=1.429571672657 evals=5566324 elapsed=515s
+  gen 531: best=1.429571672657 median=-2.-333489182209 globalBest=1.429571672657 evals=5566349 elapsed=515s
+  gen 532: best=1.429571672657 median=-1.-674478833249 globalBest=1.429571672657 evals=5606898 elapsed=518s
+  gen 533: best=1.429571672657 median=-2.-128015030931 globalBest=1.429571672657 evals=5606923 elapsed=518s
+  gen 534: best=1.429571672657 median=0.-499026085769 globalBest=1.429571672657 evals=5606948 elapsed=518s
+  gen 535: best=1.429571672657 median=-2.-164670576674 globalBest=1.429571672657 evals=5606973 elapsed=518s
+  gen 536: diversity injection
+  gen 536: best=1.429571672657 median=-1.-792874368458 globalBest=1.429571672657 evals=5647528 elapsed=522s
+  gen 537: best=1.429571672657 median=-3.-175589496502 globalBest=1.429571672657 evals=5647553 elapsed=522s
+  gen 538: best=1.429571672657 median=-3.-872849570000 globalBest=1.429571672657 evals=5647578 elapsed=522s
+  gen 539: best=1.429571672657 median=-3.-529100408386 globalBest=1.429571672657 evals=5647603 elapsed=522s
+  gen 540: best=1.429571672657 median=-2.-482179462980 globalBest=1.429571672657 evals=5688152 elapsed=525s
+  gen 541: best=1.429571672657 median=-1.-256443464559 globalBest=1.429571672657 evals=5688177 elapsed=525s
+  gen 542: best=1.429571672657 median=-1.-790844364562 globalBest=1.429571672657 evals=5688202 elapsed=525s
+  gen 543: best=1.429571672657 median=-5.-25647994239 globalBest=1.429571672657 evals=5688227 elapsed=525s
+  gen 544: diversity injection
+  gen 544: best=1.429571672657 median=-1.-573738783809 globalBest=1.429571672657 evals=5728782 elapsed=529s
+  gen 545: best=1.429571672657 median=-1.0-9843069811 globalBest=1.429571672657 evals=5728807 elapsed=529s
+  gen 546: best=1.429571672657 median=-2.-271241413895 globalBest=1.429571672657 evals=5728832 elapsed=529s
+  gen 547: best=1.429571672657 median=-3.-527662709473 globalBest=1.429571672657 evals=5728857 elapsed=529s
+  gen 548: best=1.429571672657 median=-1.-733868943328 globalBest=1.429571672657 evals=5769406 elapsed=533s
+  gen 549: best=1.429571672657 median=-1.-942775432963 globalBest=1.429571672657 evals=5769431 elapsed=533s
+  gen 550: best=1.429571672657 median=-2.-923727790222 globalBest=1.429571672657 evals=5769456 elapsed=533s
+  gen 551: best=1.429571672657 median=-4.-785768992400 globalBest=1.429571672657 evals=5769481 elapsed=533s
+  gen 552: diversity injection
+  gen 552: best=1.429571672657 median=-2.-901894200551 globalBest=1.429571672657 evals=5810036 elapsed=536s
+  gen 553: best=1.429571672657 median=0.-320084903424 globalBest=1.429571672657 evals=5810061 elapsed=536s
+  gen 554: best=1.429571672657 median=0.-504856978669 globalBest=1.429571672657 evals=5810086 elapsed=536s
+  gen 555: best=1.429571672657 median=0.-593304156172 globalBest=1.429571672657 evals=5810111 elapsed=536s
+  gen 556: best=1.429571672657 median=-3.-819480131255 globalBest=1.429571672657 evals=5850660 elapsed=540s
+  gen 557: best=1.429571672657 median=-1.-181146119795 globalBest=1.429571672657 evals=5850685 elapsed=540s
+  gen 558: best=1.429571672657 median=-1.-378220294212 globalBest=1.429571672657 evals=5850710 elapsed=540s
+  gen 559: best=1.429571672657 median=-1.-212235535214 globalBest=1.429571672657 evals=5850735 elapsed=540s
+  gen 560: diversity injection
+  gen 560: best=1.429571672657 median=-1.-953941969593 globalBest=1.429571672657 evals=5891290 elapsed=544s
+  gen 561: best=1.429571672657 median=-2.-748039775287 globalBest=1.429571672657 evals=5891315 elapsed=544s
+  gen 562: best=1.429571672657 median=-3.-479293594675 globalBest=1.429571672657 evals=5891340 elapsed=544s
+  gen 563: best=1.429571672657 median=-2.-463092197417 globalBest=1.429571672657 evals=5891365 elapsed=544s
+  gen 564: best=1.429571672657 median=-2.-491380983637 globalBest=1.429571672657 evals=5931914 elapsed=547s
+  gen 565: best=1.429571672657 median=-2.-884238929883 globalBest=1.429571672657 evals=5931939 elapsed=547s
+  gen 566: best=1.429571672657 median=-1.-546244896568 globalBest=1.429571672657 evals=5931964 elapsed=547s
+  gen 567: best=1.429571672657 median=-1.-482165060584 globalBest=1.429571672657 evals=5931989 elapsed=547s
+  gen 568: diversity injection
+  gen 568: best=1.429571672657 median=-1.-988876096724 globalBest=1.429571672657 evals=5972544 elapsed=551s
+  gen 569: best=1.429571672657 median=-2.-909144081110 globalBest=1.429571672657 evals=5972569 elapsed=551s
+  gen 570: best=1.429571672657 median=0.-484463156565 globalBest=1.429571672657 evals=5972594 elapsed=551s
+  gen 571: best=1.429571672657 median=-1.-707603593852 globalBest=1.429571672657 evals=5972619 elapsed=551s
+  gen 572: best=1.429571672657 median=0.-882239799714 globalBest=1.429571672657 evals=6013168 elapsed=554s
+  gen 573: best=1.429571672657 median=-3.-464164441615 globalBest=1.429571672657 evals=6013193 elapsed=554s
+  gen 574: best=1.429571672657 median=-1.-717005727909 globalBest=1.429571672657 evals=6013218 elapsed=554s
+  gen 575: best=1.429571672657 median=-2.-383252937614 globalBest=1.429571672657 evals=6013243 elapsed=554s
+  gen 576: diversity injection
+  gen 576: best=1.429571672657 median=-1.-825643908361 globalBest=1.429571672657 evals=6053798 elapsed=558s
+  gen 577: best=1.429571672657 median=-1.-517841132579 globalBest=1.429571672657 evals=6053823 elapsed=558s
+  gen 578: best=1.429571672657 median=-2.-425293216279 globalBest=1.429571672657 evals=6053848 elapsed=558s
+  gen 579: best=1.429571672657 median=-1.-802899683958 globalBest=1.429571672657 evals=6053873 elapsed=558s
+  gen 580: best=1.429571672657 median=-3.-356794138197 globalBest=1.429571672657 evals=6094422 elapsed=562s
+  gen 581: best=1.429571672657 median=-4.-115598026157 globalBest=1.429571672657 evals=6094447 elapsed=562s
+  gen 582: best=1.429571672657 median=-1.-758786184409 globalBest=1.429571672657 evals=6094472 elapsed=562s
+  gen 583: best=1.429571672657 median=-1.-812983575410 globalBest=1.429571672657 evals=6094497 elapsed=562s
+  gen 584: diversity injection
+  gen 584: best=1.429571672657 median=-1.-539761392694 globalBest=1.429571672657 evals=6135052 elapsed=565s
+  gen 585: best=1.429571672657 median=-1.-79417148250 globalBest=1.429571672657 evals=6135077 elapsed=565s
+  gen 586: best=1.429571672657 median=-2.-131940829410 globalBest=1.429571672657 evals=6135102 elapsed=565s
+  gen 587: best=1.429571672657 median=-1.-530285498874 globalBest=1.429571672657 evals=6135127 elapsed=565s
+  gen 588: best=1.429571672657 median=-1.-690432579618 globalBest=1.429571672657 evals=6175676 elapsed=569s
+  gen 589: best=1.429571672657 median=-3.-646443321584 globalBest=1.429571672657 evals=6175701 elapsed=569s
+  gen 590: best=1.429571672657 median=-4.-216070049122 globalBest=1.429571672657 evals=6175726 elapsed=569s
+  gen 591: best=1.429571672657 median=-1.-489061268332 globalBest=1.429571672657 evals=6175751 elapsed=569s
+  gen 592: diversity injection
+  gen 592: best=1.429571672657 median=-2.-189399105204 globalBest=1.429571672657 evals=6216306 elapsed=572s
+  gen 593: best=1.429571672657 median=-2.-949488276759 globalBest=1.429571672657 evals=6216331 elapsed=572s
+  gen 594: best=1.429571672657 median=-1.-317354842898 globalBest=1.429571672657 evals=6216356 elapsed=572s
+  gen 595: best=1.429571672657 median=-1.-301901898591 globalBest=1.429571672657 evals=6216381 elapsed=572s
+  gen 596: best=1.429571672657 median=-1.-159764916885 globalBest=1.429571672657 evals=6256930 elapsed=576s
+  gen 597: best=1.429571672657 median=-2.-221964229604 globalBest=1.429571672657 evals=6256955 elapsed=576s
+  gen 598: best=1.429571672657 median=-1.-229513360274 globalBest=1.429571672657 evals=6256980 elapsed=576s
+  gen 599: best=1.429571672657 median=-1.-884212162051 globalBest=1.429571672657 evals=6257005 elapsed=576s
+  gen 600: diversity injection
+  gen 600: best=1.429571672657 median=0.-598731620521 globalBest=1.429571672657 evals=6297560 elapsed=579s
+  gen 601: best=1.429571672657 median=0.-804402425573 globalBest=1.429571672657 evals=6297585 elapsed=579s
+  gen 602: best=1.429571672657 median=-2.-32956031232 globalBest=1.429571672657 evals=6297610 elapsed=579s
+  gen 603: best=1.429571672657 median=-3.-221700534218 globalBest=1.429571672657 evals=6297635 elapsed=579s
+  gen 604: best=1.429571672657 median=-3.-23858766802 globalBest=1.429571672657 evals=6338184 elapsed=583s
+  gen 605: best=1.429571672657 median=-2.-106394696569 globalBest=1.429571672657 evals=6338209 elapsed=583s
+  gen 606: best=1.429571672657 median=-1.-463730049018 globalBest=1.429571672657 evals=6338234 elapsed=583s
+  gen 607: best=1.429571672657 median=-1.-688237718980 globalBest=1.429571672657 evals=6338259 elapsed=583s
+  gen 608: diversity injection
+  gen 608: best=1.429571672657 median=-2.-85447268065 globalBest=1.429571672657 evals=6378814 elapsed=586s
+  gen 609: best=1.429571672657 median=0.-967186925927 globalBest=1.429571672657 evals=6378839 elapsed=586s
+  gen 610: best=1.429571672657 median=-1.-487990937393 globalBest=1.429571672657 evals=6378864 elapsed=586s
+  gen 611: best=1.429571672657 median=-4.-267231496287 globalBest=1.429571672657 evals=6378889 elapsed=586s
+  gen 612: best=1.429571672657 median=-1.-886485890725 globalBest=1.429571672657 evals=6419438 elapsed=590s
+  gen 613: best=1.429571672657 median=-3.-623367557080 globalBest=1.429571672657 evals=6419463 elapsed=590s
+  gen 614: best=1.429571672657 median=-3.-640474851457 globalBest=1.429571672657 evals=6419488 elapsed=590s
+  gen 615: best=1.429571672657 median=-2.-378449258605 globalBest=1.429571672657 evals=6419513 elapsed=590s
+  gen 616: diversity injection
+  gen 616: best=1.429571672657 median=-1.-949278018676 globalBest=1.429571672657 evals=6460068 elapsed=594s
+  gen 617: best=1.429571672657 median=-2.-133871643905 globalBest=1.429571672657 evals=6460093 elapsed=594s
+  gen 618: best=1.429571672657 median=-2.-79918608056 globalBest=1.429571672657 evals=6460118 elapsed=594s
+  gen 619: best=1.429571672657 median=-2.-535657944951 globalBest=1.429571672657 evals=6460143 elapsed=594s
+  gen 620: best=1.429571672657 median=-2.-59372478131 globalBest=1.429571672657 evals=6500692 elapsed=597s
+  gen 621: best=1.429571672657 median=-3.-890808905678 globalBest=1.429571672657 evals=6500717 elapsed=597s
+  gen 622: best=1.429571672657 median=-3.-122193265334 globalBest=1.429571672657 evals=6500742 elapsed=597s
+  gen 623: best=1.429571672657 median=-4.-860383566125 globalBest=1.429571672657 evals=6500767 elapsed=597s
+  gen 624: diversity injection
+  gen 624: best=1.429571672657 median=-1.-434348665047 globalBest=1.429571672657 evals=6541322 elapsed=601s
+  gen 625: best=1.429571672657 median=0.-328904001277 globalBest=1.429571672657 evals=6541347 elapsed=601s
+  gen 626: best=1.429571672657 median=0.-179544038522 globalBest=1.429571672657 evals=6541372 elapsed=601s
+  gen 627: best=1.429571672657 median=0.-909817768635 globalBest=1.429571672657 evals=6541397 elapsed=601s
+  gen 628: best=1.429571672657 median=0.-134874262104 globalBest=1.429571672657 evals=6581946 elapsed=604s
+  gen 629: best=1.429571672657 median=0.-959232968538 globalBest=1.429571672657 evals=6581971 elapsed=604s
+  gen 630: best=1.429571672657 median=0.-837498570803 globalBest=1.429571672657 evals=6581996 elapsed=604s
+  gen 631: best=1.429571672657 median=0.-607240188975 globalBest=1.429571672657 evals=6582021 elapsed=604s
+  gen 632: diversity injection
+  gen 632: best=1.429571672657 median=0.-264843247599 globalBest=1.429571672657 evals=6622576 elapsed=608s
+  gen 633: best=1.429571672657 median=-4.-252547116204 globalBest=1.429571672657 evals=6622601 elapsed=608s
+  gen 634: best=1.429571672657 median=-1.-405421725916 globalBest=1.429571672657 evals=6622626 elapsed=608s
+  gen 635: best=1.429571672657 median=-3.-541506548761 globalBest=1.429571672657 evals=6622651 elapsed=608s
+  gen 636: best=1.429571672657 median=-1.-585956530391 globalBest=1.429571672657 evals=6663200 elapsed=611s
+  gen 637: best=1.429571672657 median=-2.-143096772901 globalBest=1.429571672657 evals=6663225 elapsed=611s
+  gen 638: best=1.429571672657 median=-1.-163349455442 globalBest=1.429571672657 evals=6663250 elapsed=611s
+  gen 639: best=1.429571672657 median=-1.-629467998695 globalBest=1.429571672657 evals=6663275 elapsed=611s
+  gen 640: diversity injection
+  gen 640: best=1.429571672657 median=-2.-502962535897 globalBest=1.429571672657 evals=6703830 elapsed=615s
+  gen 641: best=1.429571672657 median=-2.-859334861115 globalBest=1.429571672657 evals=6703855 elapsed=615s
+  gen 642: best=1.429571672657 median=-3.-479893437575 globalBest=1.429571672657 evals=6703880 elapsed=615s
+  gen 643: best=1.429571672657 median=-3.-167047795477 globalBest=1.429571672657 evals=6703905 elapsed=615s
+  gen 644: best=1.429571672657 median=0.-657308982971 globalBest=1.429571672657 evals=6744454 elapsed=618s
+  gen 645: best=1.429571672657 median=0.-775892593705 globalBest=1.429571672657 evals=6744479 elapsed=618s
+  gen 646: best=1.429571672657 median=-1.-836856498142 globalBest=1.429571672657 evals=6744504 elapsed=618s
+  gen 647: best=1.429571672657 median=0.-221122450050 globalBest=1.429571672657 evals=6744529 elapsed=618s
+  gen 648: diversity injection
+  gen 648: best=1.429571672657 median=-1.-198933771336 globalBest=1.429571672657 evals=6785084 elapsed=622s
+  gen 649: best=1.429571672657 median=0.-121408535102 globalBest=1.429571672657 evals=6785109 elapsed=622s
+  gen 650: best=1.429571672657 median=-2.-202155019667 globalBest=1.429571672657 evals=6785134 elapsed=622s
+  gen 651: best=1.429571672657 median=-2.-788240723986 globalBest=1.429571672657 evals=6785159 elapsed=622s
+  gen 652: best=1.429571672657 median=-1.-73387935081 globalBest=1.429571672657 evals=6825708 elapsed=626s
+  gen 653: best=1.429571672657 median=-3.-118307183826 globalBest=1.429571672657 evals=6825733 elapsed=626s
+  gen 654: best=1.429571672657 median=-4.-681530826320 globalBest=1.429571672657 evals=6825758 elapsed=626s
+  gen 655: best=1.429571672657 median=-3.-141051133440 globalBest=1.429571672657 evals=6825783 elapsed=626s
+  gen 656: diversity injection
+  gen 656: best=1.429571672657 median=-2.-576419398042 globalBest=1.429571672657 evals=6866338 elapsed=629s
+  gen 657: best=1.429571672657 median=-3.-267676902811 globalBest=1.429571672657 evals=6866363 elapsed=629s
+  gen 658: best=1.429571672657 median=0.-854332727377 globalBest=1.429571672657 evals=6866388 elapsed=629s
+  gen 659: best=1.429571672657 median=-1.-217170490281 globalBest=1.429571672657 evals=6866413 elapsed=629s
+  gen 660: best=1.429571672657 median=-2.-962011752527 globalBest=1.429571672657 evals=6906962 elapsed=633s
+  gen 661: best=1.429571672657 median=-2.-679968719216 globalBest=1.429571672657 evals=6906987 elapsed=633s
+  gen 662: best=1.429571672657 median=-3.-681177348169 globalBest=1.429571672657 evals=6907012 elapsed=633s
+  gen 663: best=1.429571672657 median=-2.0-7328325575 globalBest=1.429571672657 evals=6907037 elapsed=633s
+  gen 664: diversity injection
+  gen 664: best=1.429571672657 median=-2.-379790142370 globalBest=1.429571672657 evals=6947592 elapsed=637s
+  gen 665: best=1.429571672657 median=-3.-765270937527 globalBest=1.429571672657 evals=6947617 elapsed=637s
+  gen 666: best=1.429571672657 median=-3.-204691749550 globalBest=1.429571672657 evals=6947642 elapsed=637s
+  gen 667: best=1.429571672657 median=-2.-62158434797 globalBest=1.429571672657 evals=6947667 elapsed=637s
+  gen 668: best=1.429571672657 median=-2.-499122431600 globalBest=1.429571672657 evals=6988216 elapsed=640s
+  gen 669: best=1.429571672657 median=0.-733520685559 globalBest=1.429571672657 evals=6988241 elapsed=640s
+  gen 670: best=1.429571672657 median=-1.-391362767502 globalBest=1.429571672657 evals=6988266 elapsed=640s
+  gen 671: best=1.429571672657 median=0.-980334571421 globalBest=1.429571672657 evals=6988291 elapsed=640s
+  gen 672: diversity injection
+  gen 672: best=1.429571672657 median=-1.-192677172345 globalBest=1.429571672657 evals=7028846 elapsed=644s
+  gen 673: best=1.429571672657 median=0.-192472286078 globalBest=1.429571672657 evals=7028871 elapsed=644s
+  gen 674: best=1.429571672657 median=0.-543427773135 globalBest=1.429571672657 evals=7028896 elapsed=644s
+  gen 675: best=1.429571672657 median=-1.-462065890116 globalBest=1.429571672657 evals=7028921 elapsed=644s
+  gen 676: best=1.429571672657 median=-1.-647360261247 globalBest=1.429571672657 evals=7069470 elapsed=647s
+  gen 677: best=1.429571672657 median=0.-160326132725 globalBest=1.429571672657 evals=7069495 elapsed=647s
+  gen 678: best=1.429571672657 median=0.-650837983909 globalBest=1.429571672657 evals=7069520 elapsed=647s
+  gen 679: best=1.429571672657 median=0.-512439087475 globalBest=1.429571672657 evals=7069545 elapsed=647s
+  gen 680: diversity injection
+  gen 680: best=1.429571672657 median=0.-804105225532 globalBest=1.429571672657 evals=7110100 elapsed=651s
+  gen 681: best=1.429571672657 median=0.-993535672706 globalBest=1.429571672657 evals=7110125 elapsed=651s
+  gen 682: best=1.429571672657 median=-1.-194465860977 globalBest=1.429571672657 evals=7110150 elapsed=651s
+  gen 683: best=1.429571672657 median=0.-561972357335 globalBest=1.429571672657 evals=7110175 elapsed=651s
+  gen 684: best=1.429571672657 median=0.-151420818495 globalBest=1.429571672657 evals=7150724 elapsed=655s
+  gen 685: best=1.429571672657 median=0.133765963748 globalBest=1.429571672657 evals=7150749 elapsed=655s
+  gen 686: best=1.429571672657 median=0.055858824786 globalBest=1.429571672657 evals=7150774 elapsed=655s
+  gen 687: best=1.429571672657 median=0.-418113998633 globalBest=1.429571672657 evals=7150799 elapsed=655s
+  gen 688: diversity injection
+  gen 688: best=1.429571672657 median=-1.-561583794943 globalBest=1.429571672657 evals=7191354 elapsed=659s
+  gen 689: best=1.429571672657 median=-1.-809192663264 globalBest=1.429571672657 evals=7191379 elapsed=659s
+  gen 690: best=1.429571672657 median=-1.-792929863175 globalBest=1.429571672657 evals=7191404 elapsed=659s
+  gen 691: best=1.429571672657 median=0.-406653707082 globalBest=1.429571672657 evals=7191429 elapsed=659s
+  gen 692: best=1.429571672657 median=-1.-455241784979 globalBest=1.429571672657 evals=7231978 elapsed=662s
+  gen 693: best=1.429571672657 median=-1.-25139322921 globalBest=1.429571672657 evals=7232003 elapsed=662s
+  gen 694: best=1.429571672657 median=-1.-193969354052 globalBest=1.429571672657 evals=7232028 elapsed=662s
+  gen 695: best=1.429571672657 median=-2.-402934337917 globalBest=1.429571672657 evals=7232053 elapsed=662s
+  gen 696: diversity injection
+  gen 696: best=1.429571672657 median=-1.-679112423769 globalBest=1.429571672657 evals=7272608 elapsed=666s
+  gen 697: best=1.429571672657 median=-3.-663643119363 globalBest=1.429571672657 evals=7272633 elapsed=666s
+  gen 698: best=1.429571672657 median=-5.-496609049108 globalBest=1.429571672657 evals=7272658 elapsed=666s
+  gen 699: best=1.429571672657 median=-4.-302085688294 globalBest=1.429571672657 evals=7272683 elapsed=666s
+  gen 700: best=1.429571672657 median=-3.-987399226201 globalBest=1.429571672657 evals=7313232 elapsed=670s
+  gen 701: best=1.429571672657 median=0.-966619868464 globalBest=1.429571672657 evals=7313257 elapsed=670s
+  gen 702: best=1.429571672657 median=0.-893448883051 globalBest=1.429571672657 evals=7313282 elapsed=670s
+  gen 703: best=1.429571672657 median=-2.-278508643300 globalBest=1.429571672657 evals=7313307 elapsed=670s
+  gen 704: diversity injection
+  gen 704: best=1.429571672657 median=-2.-560277773707 globalBest=1.429571672657 evals=7353862 elapsed=673s
+  gen 705: best=1.429571672657 median=-3.-644717680751 globalBest=1.429571672657 evals=7353887 elapsed=673s
+  gen 706: best=1.429571672657 median=-1.-899982023169 globalBest=1.429571672657 evals=7353912 elapsed=673s
+  gen 707: best=1.429571672657 median=-2.-234408423962 globalBest=1.429571672657 evals=7353937 elapsed=673s
+  gen 708: best=1.429571672657 median=-3.-14962926413 globalBest=1.429571672657 evals=7394486 elapsed=677s
+  gen 709: best=1.429571672657 median=-2.-789130594596 globalBest=1.429571672657 evals=7394511 elapsed=677s
+  gen 710: best=1.429571672657 median=-2.-114044895381 globalBest=1.429571672657 evals=7394536 elapsed=677s
+  gen 711: best=1.429571672657 median=-2.-199487635479 globalBest=1.429571672657 evals=7394561 elapsed=677s
+  gen 712: diversity injection
+  gen 712: best=1.429571672657 median=-1.-161684779380 globalBest=1.429571672657 evals=7435116 elapsed=680s
+  gen 713: best=1.429571672657 median=-1.-733743326357 globalBest=1.429571672657 evals=7435141 elapsed=680s
+  gen 714: best=1.429571672657 median=-1.-440052047338 globalBest=1.429571672657 evals=7435166 elapsed=680s
+  gen 715: best=1.429571672657 median=-1.-868225993026 globalBest=1.429571672657 evals=7435191 elapsed=680s

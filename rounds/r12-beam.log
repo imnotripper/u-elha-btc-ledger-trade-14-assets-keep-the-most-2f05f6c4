@@ -1,0 +1,27 @@
+incumbent strategy.ts: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  incumbent OK (1429517790255)
+rounds/r4-best.json:   score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  r4-best OK (1429517790255)
+rounds/r10-best.json:   score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  r10-best OK (1429339727780 = true engine score)
+beam: width=4000 steps=288 minPerBucket=8 pctGrid=17
+  beam step 24/288: 25512 states, best current-score proxy=1.002150931851
+  beam step 48/288: 33493 states, best current-score proxy=1.014810222095
+  beam step 72/288: 30916 states, best current-score proxy=1.032375092920
+  beam step 96/288: 32420 states, best current-score proxy=1.043026560082
+  beam step 120/288: 31940 states, best current-score proxy=1.062667048985
+  beam step 144/288: 29107 states, best current-score proxy=1.081093287005
+  beam step 168/288: 30535 states, best current-score proxy=1.104556296888
+  beam step 192/288: 24924 states, best current-score proxy=1.106929123017
+  beam step 216/288: 24566 states, best current-score proxy=1.119295793183
+  beam step 240/288: 29175 states, best current-score proxy=1.196839406846
+  beam step 264/288: 28776 states, best current-score proxy=1.299025832454
+  beam step 288/288: 30353 states, best current-score proxy=1.362658548575
+** round-12 BEAM best: score=1.358580545078 final=1.365688029981 ddPpm=5204 trades=126 fees=0.139757922642 rejected=0 decisions=126
+wrote /home/hatch/workspace/makefun/bots/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4//rounds/r12-beam-best.json
+fastEval cross-check: score=1.358580545078 final=1.365688029981 ddPpm=5204 trades=126 (ETH 25, SOL 33, RAY 68) fees=0.139757922642 rejected=0 decisions=126
+  cross-check MATCH
+beats incumbent: no (0.070937245177 BTC behind)
+beats rank 1 (1.429529): no
+validity mismatches (pre-check vs stepwise): 0
+BEAM DONE: best score=1.358580545078

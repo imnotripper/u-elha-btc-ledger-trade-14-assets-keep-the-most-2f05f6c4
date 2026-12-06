@@ -1,0 +1,40 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+ATTACK A: exact constrained-DD Pareto DP — cap=5312ppm grid=20/22/25/30/35/40/45/50/55/60/64/65/70/75/78/80/85/90/95/100 frontierCap=60 layerCap=12000 budget=25min
+  dp cap=5312 step 0: kept=4 keys=4 trans=61 cand=61 histPool=5 rss=109MB elapsed=0s
+  dp cap=5312 step 24: kept=350 keys=12 trans=517575 cand=189464 histPool=4269 rss=327MB elapsed=2s
+  dp cap=5312 step 48: kept=609 keys=25 trans=1815427 cand=904485 histPool=14176 rss=494MB elapsed=6s
+  dp cap=5312 step 72: kept=455 keys=18 trans=3485972 cand=2003224 histPool=26271 rss=599MB elapsed=11s
+  dp cap=5312 step 96: kept=307 keys=8 trans=4799039 cand=2704802 histPool=35916 rss=600MB elapsed=15s
+  dp cap=5312 step 120: kept=481 keys=22 trans=6038472 cand=3367311 histPool=45145 rss=600MB elapsed=18s
+  dp cap=5312 step 144: kept=402 keys=14 trans=7331138 cand=4053035 histPool=54584 rss=600MB elapsed=21s
+  dp cap=5312 step 168: kept=555 keys=32 trans=8848647 cand=4928805 histPool=66042 rss=600MB elapsed=25s
+  dp cap=5312 step 192: kept=369 keys=13 trans=10433714 cand=5815374 histPool=77507 rss=600MB elapsed=30s
+  dp cap=5312 step 216: kept=332 keys=13 trans=11880336 cand=6741994 histPool=88074 rss=606MB elapsed=34s
+  dp cap=5312 step 240: kept=4217 keys=194 trans=16784139 cand=10431806 histPool=126090 rss=1514MB elapsed=57s
+
+<--- Last few GCs --->
+
+[16471:0x36c05000]   108815 ms: Scavenge (interleaved) 2006.5 (2024.2) -> 2001.4 (2062.9) MB, pooled: 0 MB, 182.49 / 0.00 ms  (average mu = 0.227, current mu = 0.187) allocation failure; 
+[16471:0x36c05000]   110655 ms: Mark-Compact (reduce) 2001.5 (2062.9) -> 2001.3 (2004.2) MB, pooled: 0 MB, 1823.57 / 0.00 ms  (+ 9.2 ms in 2 steps since start of marking, biggest step 5.9 ms, walltime since start of marking 1840 ms) (average mu = 0.231, c
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x942e80  [node]
+ 2: 0x75f71e node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+ 3: 0xc9a1e0  [node]
+ 4: 0xc9a2cf  [node]
+ 5: 0xf3dba5  [node]
+ 6: 0xf3dbd2  [node]
+ 7: 0xf3deca  [node]
+ 8: 0xf4ebca  [node]
+ 9: 0xf52f70  [node]
+10: 0x19f0c41  [node]

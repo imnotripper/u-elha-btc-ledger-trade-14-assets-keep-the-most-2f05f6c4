@@ -1,0 +1,23 @@
+kit u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 dev: verified 17 files
+dataset btc-ledger-01-dev: ETH, SOL, RAY against BTC, 288 steps of 15 minutes, 864 candle lines
+bot /home/hatch/workspace/makefun/bots/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/rounds/grade-r18best @ worktree@643151053b58: 5 entries
+grading: two executions
+u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 dev, driver process
+bot       /home/hatch/workspace/makefun/bots/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/rounds/grade-r18best @ worktree@643151053b58
+status    finished
+score     1429528558576 pBTC  (the rank key: final BTC x (1 - worst drawdown), floored once)
+final BTC 1437163458933 pBTC, worst drawdown 5312 millionths (keep 1234109096216 / 1240700290160)
+trading   69 trades (ETH 11, SOL 6, RAY 52), 0 of 864 decisions rejected, fees 169496693434 pBTC
+bar       met (trades ok)
+cost      unpriced over 0 usage lines (provenance none)
+authored  0.000000000 of 447 counted lines
+eligible  ranked yes, prize no, efficiency no (no_transcripts, cost_unpriced)
+          the grade's alone: where u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4 requires transcripts, the site's transcript gate runs at submission and can still refuse the entry (thinking_reproduces, thinking_revised and the rest); `makefun check --kit . --repo <your repository>` runs that gate over your transcripts, or where the competition takes no transcript upload says each check's bar
+action_log_sha256 9ce3ab1d2bb3cd9d1968e2de372aa0c28cd054913bcb97d7ad7a4e14e815d850
+result_sha256     c1f113a8b61f0e5cc806dea53cd0da05ad6edf186286b8a3b7e98a1d382b10a1
+L1 regrade        reproduced byte for byte
+entry             not a house account's, not a baseline, no transcripts (--house, --baseline and the transcripts are part of the score)
+this result_sha256 cannot equal the server's:
+  - node: the server's grader process runs node v26.13.1, this one node v24.22.1. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores
+note: process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256
+EXIT:0

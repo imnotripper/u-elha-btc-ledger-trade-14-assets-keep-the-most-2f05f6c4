@@ -1,0 +1,1 @@
+score=1.358580545078 final=1.365688029981 ddPpm=5204 trades=126 fees=0.139757922642 rejected=0 decisions=126

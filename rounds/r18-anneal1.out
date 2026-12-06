@@ -1,0 +1,45 @@
+strategy.ts (incumbent): score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r4-best.json: score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0 decisions=64
+  OK — score/final/dd match exactly (score=1.429517790255 final=1.437152633099 ddPpm=5312)
+rounds/r6-best.json: score=1.429219257151 final=1.436852505573 ddPpm=5312 trades=57 (ETH 9, SOL 5, RAY 43) fees=0.160075206410 rejected=0 decisions=61
+  OK — score/final/dd match exactly (score=1.429219257151 final=1.436852505573 ddPpm=5312)
+rounds/r10-best.json: score=1.429339727780 final=1.436973619619 ddPpm=5312 trades=56 (ETH 10, SOL 5, RAY 41) fees=0.168677066685 rejected=2 decisions=61
+  OK — score/final/dd match exactly (score=1.429339727780 final=1.436973619619 ddPpm=5312)
+  suffix evaluator OK — identical to fastEval on 80 split checks
+VALIDATION PASSED
+ATTACK B: anneal seed=incumbent rng=12345 start score=1.429517790255 final=1.437152633099 ddPpm=5312 trades=64 (ETH 11, SOL 6, RAY 47) fees=0.169495664836 rejected=0
+  anneal new best @iter 13520: score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  anneal iter=50000 accepted=33896 pairs=17425 cur=1.429470776533 best=1.429528558575 T=2.5e+7
+  anneal iter=150000 accepted=101604 pairs=52487 cur=1.429519177887 best=1.429528558575 T=1.9e+7
+  anneal iter=350000 accepted=236864 pairs=122541 cur=1.429521342661 best=1.429528558575 T=1.1e+7
+  anneal iter=400000 accepted=270424 pairs=139964 cur=1.429522785843 best=1.429528558575 T=9.2e+6
+  anneal iter=500000 accepted=337553 pairs=174979 cur=1.429524950617 best=1.429528558575 T=6.8e+6
+  anneal iter=550000 accepted=370959 pairs=192351 cur=1.429528558575 best=1.429528558575 T=5.8e+6
+  anneal iter=700000 accepted=471827 pairs=244920 cur=1.429528558575 best=1.429528558575 T=3.8e+6
+  anneal iter=750000 accepted=505426 pairs=262311 cur=1.429528558575 best=1.429528558575 T=3.3e+6
+  anneal iter=850000 accepted=572978 pairs=297300 cur=1.429525672208 best=1.429528558575 T=2.5e+6
+  anneal iter=900000 accepted=606644 pairs=314827 cur=1.429528558575 best=1.429528558575 T=2.1e+6
+  anneal iter=950000 accepted=640168 pairs=332167 cur=1.429528558575 best=1.429528558575 T=1.8e+6
+  anneal iter=1000000 accepted=673909 pairs=349666 cur=1.429528558575 best=1.429528558575 T=1.6e+6
+  anneal iter=1100000 accepted=741376 pairs=384854 cur=1.429528558575 best=1.429528558575 T=1.2e+6
+  anneal iter=1150000 accepted=775021 pairs=402274 cur=1.429528558575 best=1.429528558575 T=1.0e+6
+  anneal iter=1200000 accepted=808684 pairs=419718 cur=1.429528558575 best=1.429528558575 T=9.0e+5
+  anneal iter=1250000 accepted=842386 pairs=437234 cur=1.429528558575 best=1.429528558575 T=7.8e+5
+  anneal iter=1300000 accepted=876131 pairs=454728 cur=1.429528558575 best=1.429528558575 T=6.7e+5
+  anneal iter=1350000 accepted=909790 pairs=472100 cur=1.429528558575 best=1.429528558575 T=5.8e+5
+  anneal iter=1400000 accepted=943294 pairs=489569 cur=1.429528558575 best=1.429528558575 T=5.1e+5
+  anneal iter=1450000 accepted=976860 pairs=507155 cur=1.429528558575 best=1.429528558575 T=4.4e+5
+  anneal iter=1500000 accepted=1010653 pairs=524649 cur=1.429528558575 best=1.429528558575 T=3.8e+5
+  anneal iter=1550000 accepted=1044244 pairs=542131 cur=1.429528558575 best=1.429528558575 T=3.3e+5
+  anneal iter=1650000 accepted=1111773 pairs=577009 cur=1.429528558575 best=1.429528558575 T=2.5e+5
+  anneal iter=1700000 accepted=1145366 pairs=594310 cur=1.429528558575 best=1.429528558575 T=2.1e+5
+  anneal iter=1800000 accepted=1212558 pairs=629397 cur=1.429528558575 best=1.429528558575 T=1.6e+5
+  anneal iter=1850000 accepted=1246214 pairs=647040 cur=1.429528558575 best=1.429528558575 T=1.4e+5
+  anneal iter=1900000 accepted=1279887 pairs=664467 cur=1.429528558575 best=1.429528558575 T=1.2e+5
+  anneal iter=2000000 accepted=1346398 pairs=699408 cur=1.429528558575 best=1.429528558575 T=8.9e+4
+  anneal done: iters=2038099 accepted=1371864 pairMoves=712724 best=score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  hillclimb pass 1: best=score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678
+  anneal+hillclimb FINAL: score=1.429528558575 final=1.437163458932 ddPpm=5312 trades=70 (ETH 12, SOL 6, RAY 52) fees=0.169496693434 rejected=678 (full-eval confirmed)
+  *** ABOVE INCUMBENT — saved rounds/r18-best.json + rounds/r18-best-strategy.ts (grade-local confirmation required)
+EXIT:0
