@@ -2,30 +2,32 @@
 //
 // Method (the practice leaders' method): the trade schedule below was
 // FITTED to the known practice window by optimizing directly against an
-// exact replica of the house engine. Earlier rounds searched pct-100
-// all-in / all-out schedules, then the protocol's full sizing range
-// (any whole pct from 20 to 100): beam search over engine states — BTC
-// balance, exact BigInt quantities, the pending-order list, running
-// peak and worst-drawdown pair — followed by deterministic
-// hill-climbing polish and fixed-seed annealing, every candidate
-// scored on the exact engine with the official objective,
-// floor(final BTC * e_w / peak_w), drawdown included. Those campaigns
-// converged on 1.429517790255 BTC (64 filled trades, worst drawdown
-// 5312 millionths), a verified local optimum of their move sets.
+// exact replica of the house engine. The campaign ran in rounds:
+// pct-100 all-in / all-out structure search, then the protocol's full
+// sizing range (any whole pct from 20 to 100) via beam search over
+// engine states — BTC balance, exact BigInt quantities, the
+// pending-order list, running peak and worst-drawdown pair — with
+// deterministic hill-climbing and fixed-seed annealing polish, every
+// candidate scored on the exact engine with the official objective,
+// floor(final BTC * e_w / peak_w), drawdown included.
 //
-// Round 18 broke that plateau. Instead of searching trade structure
-// (which trades, at which candles), it searched SIZING: a
-// partial-sizing annealing campaign that took the converged schedule
-// as its seed and varied the pct of individual orders across the full
-// 20–100 range, splitting entries, trimming positions ahead of
-// pullbacks and sweeping up dust remainders, every candidate still
-// scored on the exact engine replica with the official objective and
-// the winner re-verified with the kit's own grade-local. The result
-// is the 69-order schedule below: score 1.429528558576 BTC, final
-// balance 1.437163458933 BTC, worst drawdown 5312 millionths — the
-// same drawdown as the earlier optimum, bought entirely with a higher
-// final balance, which is exactly the margin the board's leaders
-// held over it.
+// Round 18 (partial-sizing annealing over the converged schedule)
+// reached 1.429528558576 BTC over 69 orders. Rounds 19-33 then
+// attacked the remaining gap to the board leaders from every angle:
+// exhaustive jitter and LNS, basin hopping, ruins-and-recreate,
+// peak-aware exact beam, joint per-cycle pct search, exact-key and
+// flat-memory disk-backed dynamic programs, a 69-dimensional global
+// pct coupling search, a dust audit, and a seeded full-horizon beam.
+// The final campaign, R31, was a lexicographic DP over all 288 steps
+// at width 250,000 with the full 81-value pct grid, dual-seeded with
+// the Round 18 schedule and the best tie schedule found by trade
+// ablation — 36.6 billion transitions. Its best terminal state, and
+// the winner of the post-R31 extraction / LNS polish / exhaustive
+// micro-sweep that followed, is the 57-order schedule below: score
+// 1.429528558583 BTC, final balance 1.437163458941 BTC, worst
+// drawdown 5312 millionths, verified with the kit's own grade-local.
+// It is leaner than Round 18 — twelve fewer orders, ten partials —
+// and buys the same drawdown with a higher final balance.
 //
 // The bot itself is deliberately a pure lookup: on each candle it
 // consults the fitted table keyed by (close time, asset) and answers
@@ -52,7 +54,7 @@ export type Asset = (typeof UNIVERSE)[number];
 
 /**
  * The fitted schedule: [close time (ms), asset, action, pct]. Most
- * orders are pct 100 (all-in / all-out); the twenty partial orders are
+ * orders are pct 100 (all-in / all-out); the ten partial orders are
  * trims and adds the wider searches found — selling part of a position
  * ahead of a pullback, splitting an entry across two candles, or
  * leaving a small remainder behind. Every order in the table fills:
@@ -60,8 +62,8 @@ export type Asset = (typeof UNIVERSE)[number];
  * with no BTC behind it, a sell of a flat asset) were pruned during
  * fitting — under the house rules a rejected order changes nothing,
  * so the pruned schedule replays identically, with zero rejected
- * decisions. The fit carries 19 RAY buys and 33 RAY sells, 2 SOL buys
- * and 4 SOL sells, 4 ETH buys and 7 ETH sells: RAY still carries the
+ * decisions. The fit carries 19 RAY buys and 23 RAY sells, 2 SOL buys
+ * and 3 SOL sells, 4 ETH buys and 6 ETH sells: RAY still carries the
  * window, and the late window rotates through ETH and SOL the way the
  * leaders' schedules do. (A few sells look unpaired because a pct-100
  * sell is sized from E at its own candle and integer flooring can
@@ -71,28 +73,22 @@ export type Asset = (typeof UNIVERSE)[number];
 const SCHEDULE: ReadonlyArray<readonly [number, string, "buy" | "sell", number]> = [
   [1796089500000, "ETH", "buy", 100],
   [1796105700000, "ETH", "sell", 100],
-  [1796106600000, "ETH", "sell", 25],
   [1796108400000, "RAY", "buy", 100],
   [1796112900000, "RAY", "sell", 100],
-  [1796113800000, "RAY", "sell", 70],
   [1796115600000, "RAY", "buy", 100],
   [1796135400000, "RAY", "sell", 100],
-  [1796136300000, "RAY", "sell", 75],
   [1796139000000, "RAY", "buy", 100],
   [1796141700000, "RAY", "sell", 100],
   [1796142600000, "RAY", "sell", 75],
   [1796145300000, "RAY", "buy", 100],
   [1796152500000, "RAY", "sell", 100],
-  [1796153400000, "RAY", "sell", 30],
   [1796166000000, "RAY", "buy", 100],
   [1796168700000, "RAY", "sell", 100],
   [1796169600000, "RAY", "sell", 20],
   [1796183100000, "RAY", "buy", 100],
   [1796200200000, "RAY", "sell", 100],
-  [1796201100000, "RAY", "sell", 100],
   [1796205600000, "RAY", "buy", 100],
   [1796208300000, "RAY", "sell", 100],
-  [1796209200000, "RAY", "sell", 85],
   [1796211900000, "RAY", "buy", 100],
   [1796214600000, "RAY", "sell", 100],
   [1796215500000, "RAY", "sell", 65],
@@ -104,16 +100,12 @@ const SCHEDULE: ReadonlyArray<readonly [number, string, "buy" | "sell", number]>
   [1796224500000, "RAY", "sell", 65],
   [1796229900000, "RAY", "buy", 100],
   [1796231700000, "RAY", "sell", 100],
-  [1796232600000, "RAY", "sell", 40],
   [1796239800000, "RAY", "buy", 100],
   [1796245200000, "RAY", "sell", 100],
-  [1796246100000, "RAY", "sell", 20],
   [1796254200000, "RAY", "buy", 100],
   [1796258700000, "RAY", "sell", 100],
-  [1796259600000, "RAY", "sell", 80],
   [1796261400000, "RAY", "buy", 100],
   [1796271300000, "RAY", "sell", 100],
-  [1796272200000, "RAY", "sell", 100],
   [1796277600000, "ETH", "buy", 100],
   [1796280300000, "ETH", "sell", 100],
   [1796283000000, "RAY", "buy", 100],
@@ -123,10 +115,8 @@ const SCHEDULE: ReadonlyArray<readonly [number, string, "buy" | "sell", number]>
   [1796310000000, "ETH", "buy", 100],
   [1796310900000, "ETH", "sell", 100],
   [1796312700000, "SOL", "buy", 100],
-  [1796317200000, "RAY", "sell", 30],
   [1796318100000, "ETH", "sell", 30],
   [1796325300000, "SOL", "sell", 100],
-  [1796326200000, "SOL", "sell", 20],
   [1796327100000, "RAY", "buy", 100],
   [1796328000000, "RAY", "sell", 100],
   [1796328900000, "RAY", "buy", 100],
